@@ -1,0 +1,76 @@
+/* Component-level animation helpers; layout & theme tokens live in index.css */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out both;
+}
+
+/* Subtle diagonal sheen for primary AI action buttons */
+.btn-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-120%) skewX(-18deg);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.22),
+    transparent
+  );
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn-sheen:hover::after {
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(120%) skewX(-18deg);
+  }
+}
+
+/* Soft beacon ring for online service indicator */
+.status-beacon {
+  position: relative;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .status-beacon::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 9999px;
+    background: currentColor;
+    opacity: 0.35;
+    animation: statusBeacon 2.2s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+}
+
+@keyframes statusBeacon {
+  0% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  75%, 100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fadeIn {
+    animation: none;
+  }
+}

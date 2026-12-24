@@ -1,0 +1,286 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+  --surface-page: light-dark(#f8fafc, #090d16);
+  --surface-card: light-dark(#ffffff, #111827);
+  --surface-subtle: light-dark(#f1f5f9, #1e293b);
+  --surface-hover: light-dark(#f8fafc, #172033);
+  --border-subtle: light-dark(#e2e8f0, #1f2937);
+  --border-strong: light-dark(#cbd5e1, #334155);
+  --text-primary: light-dark(#0f172a, #f8fafc);
+  --text-secondary: light-dark(#475569, #cbd5e1);
+  --text-muted: light-dark(#64748b, #94a3b8);
+  --accent: light-dark(#4f46e5, #818cf8);
+  --accent-strong: light-dark(#4338ca, #6366f1);
+  --accent-soft: light-dark(#eef2ff, rgba(99, 102, 241, 0.16));
+  --accent-border: light-dark(#c7d2fe, rgba(129, 140, 248, 0.35));
+  --hero-glow: light-dark(
+    radial-gradient(60% 45% at 50% 0%, rgba(99, 102, 241, 0.09), transparent 70%),
+    radial-gradient(60% 45% at 50% 0%, rgba(99, 102, 241, 0.16), transparent 70%)
+  );
+  --progress-bar-track: light-dark(#e2e8f0, rgba(51, 65, 85, 0.75));
+  --progress-bar-fill: linear-gradient(90deg, #4f46e5, #06b6d4);
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--surface-page);
+    background-image: var(--hero-glow);
+    background-repeat: no-repeat;
+    color: var(--text-primary);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Semantic surface helpers */
+.ui-page {
+  background-color: var(--surface-page);
+  color: var(--text-primary);
+}
+
+.ui-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+}
+
+.ui-card-interactive {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.ui-card-interactive:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-border);
+  box-shadow: 0 10px 24px -12px rgba(79, 70, 229, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-card-interactive {
+    transition: none;
+  }
+  .ui-card-interactive:hover {
+    transform: none;
+  }
+}
+
+.ui-subtle {
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+.ui-header {
+  background-color: color-mix(in srgb, var(--surface-card) 88%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.ui-text {
+  color: var(--text-primary);
+}
+
+.ui-text-secondary {
+  color: var(--text-secondary);
+}
+
+.ui-text-muted {
+  color: var(--text-muted);
+}
+
+.ui-border {
+  border-color: var(--border-subtle);
+}
+
+.ui-input {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+}
+
+.ui-input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: -1px;
+}
+
+/* Accessible tab underline indicator (WCAG 1.4.1 non-color indicator via ::after border) */
+.ui-tab {
+  position: relative;
+}
+
+.ui-tab[aria-selected="true"] {
+  color: var(--accent);
+}
+
+.ui-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid var(--accent);
+}
+
+/* Native modal dialog scroll containment & smooth top-layer entry */
+dialog:modal {
+  overscroll-behavior: contain;
+  background-color: var(--surface-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition:
+    opacity 0.22s ease-out,
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    display,
+    overlay;
+  transition-behavior: allow-discrete;
+}
+
+@starting-style {
+  dialog:modal {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(4px);
+  transition:
+    opacity 0.22s ease-out,
+    display,
+    overlay;
+  transition-behavior: allow-discrete;
+}
+
+@starting-style {
+  dialog::backdrop {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog:modal,
+  dialog::backdrop {
+    transition: none;
+  }
+}
+
+/* Crisp keyboard focus indicator for interactive controls */
+:where(button, a, select, input):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Visually hidden live region without display:none */
+.sr-only-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Native <progress> styling (separate browser pseudo-elements per spec) */
+progress.ui-progress {
+  appearance: none;
+  border: 0 solid;
+  overflow: clip;
+  container-type: inline-size;
+  --progress-bar-radius: 1e5px;
+  --progress-bar-indeterminate-size: 32%;
+  --progress-bar-indeterminate-animation-duration: 1.4s;
+  width: 100%;
+  height: 0.5rem;
+  border-radius: var(--progress-bar-radius);
+  background: var(--progress-bar-track);
+  box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  progress.ui-progress {
+    --progress-bar-indeterminate-animation-duration: 10s;
+  }
+}
+
+progress.ui-progress:indeterminate {
+  --progress-bar-animation: ui-progress-indeterminate var(--progress-bar-indeterminate-animation-duration) infinite linear;
+}
+
+progress.ui-progress:dir(rtl) {
+  --progress-bar-animation: ui-progress-indeterminate var(--progress-bar-indeterminate-animation-duration) infinite linear reverse;
+}
+
+progress.ui-progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+progress.ui-progress::-webkit-progress-value {
+  background: var(--progress-bar-fill);
+  border-radius: var(--progress-bar-radius);
+  transition: inline-size 0.3s ease;
+  animation: var(--progress-bar-animation, revert-rule);
+}
+
+progress.ui-progress::-moz-progress-bar {
+  background: var(--progress-bar-fill);
+  border-radius: var(--progress-bar-radius);
+  transition: inline-size 0.3s ease;
+  animation: var(--progress-bar-animation, revert-rule);
+}
+
+@keyframes ui-progress-indeterminate {
+  from, to {
+    inline-size: var(--progress-bar-indeterminate-size);
+    margin-right: auto;
+  }
+  from {
+    translate: -100%;
+  }
+  to {
+    translate: 100cqi;
+  }
+}
+
+/* Custom scrollbars */
+.custom-scrollbar::-webkit-scrollbar,
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track,
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb,
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 102, 241, 0.6);
+}

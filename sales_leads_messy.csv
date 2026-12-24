@@ -1,0 +1,57 @@
+lead_name,company,title,email,phone,domain,country
+Rahul Kumar,Microsoft Corp,Software Engineer,rahul.kumar@microsoft.com,+91 9876543210,microsoft.com,India
+Priya Sharma,Google LLC,Data Analyst,priya.sharma@gmail.com,+91 9876543211,google.com,IN
+Arun Patel,Amazon Inc,Business Analyst,arun.patel@amazon.com,+91 9876543212,amazon.com,India
+Sneha Rao,Infosys Ltd,Project Manager,not-an-email,+91 9876543213,infosys.com,INDIA
+Karthik Singh,TCS,Developer,karthik.singh@tcs.com,+91 9876543214,tcs.com,India
+Anita Joseph,Accenture,HR Manager,anita.joseph@accenture.com,,accenture.com,USA
+David Wilson,IBM Corp,Team Lead,david.wilson@ibm.com,+1-555-123-4567,ibm.com,United States
+Rahul Kumar,Microsoft Corp,Software Engineer,rahul.kumar@microsoft.com,,microsoft.com,India
+Priya Sharma,Google LLC,Data Analyst,priya.sharma@gmail.com,+91 9876543211,google.com,IN
+Arun Patel,Microsoft Corporation,Business Analyst,arun.patel@amazon.com,+91 9876543212,amazon.com,India
+Sneha Rao,Infosys Ltd,Project Manager,sneha.rao@infosys.com,+91 9876543213,infosys.com,INDIA
+Karthik Singh,TCS,Developer,not-an-email,+91 9876543214,tcs.com,India
+Anita Joseph,Accenture,HR Manager,anita.joseph@accenture.com,,accenture.com,USA
+David Wilson,IBM Corp,Team Lead,david.wilson@ibm.com,+1-555-123-4567,ibm.com,india
+Rahul Kumar,Microsoft Corp,Software Engineer,rahul.kumar@microsoft.com,+91 9876543210,microsoft.com,India
+Priya Sharma,Google LLC,Data Analyst,priya.sharma@gmail.com,+91 9876543211,google.com,IN
+Arun Patel,Amazon Inc,Business Analyst,arun.patel@amazon.com,+91 9876543212,amazon.com,India
+Sneha Rao,Infosys Ltd,Project Manager,sneha.rao@infosys.com,+91 9876543213,goggle.com,INDIA
+Karthik Singh,TCS,Developer,karthik.singh@tcs.com,+91 9876543214,tcs.com,India
+Anita Joseph,Accenture,HR Manager,anita.joseph@accenture.com,,accenture.com,USA
+David Wilson,IBM Corp,Team Lead,david.wilson@ibm.com,+1-555-123-4567,ibm.com,United States
+Rahul Kumar,Microsoft Corp,Software Engineer,rahul.kumar@microsoft.com,,microsoft.com,India
+Priya Sharma,Google LLC,Data Analyst,priya.sharma@gmail.com,+91 9876543211,google.com,IN
+Arun Patel,Amazon Inc,Business Analyst,arun.patel@amazon.com,+91 9876543212,amazon.com,India
+Sneha Rao,Infosys Ltd,Project Manager,sneha.rao@infosys.com,+91 9876543213,infosys.com,INDIA
+Karthik Singh,TCS,Developer,not-an-email,+91 9876543214,tcs.com,India
+Anita Joseph,Accenture,HR Manager,anita.joseph@accenture.com,,accenture.com,USA
+David Wilson,IBM Corp,Team Lead,david.wilson@ibm.com,+1-555-123-4567,ibm.com,United States
+Rahul Kumar,Microsoft Corp,Software Engineer,rahul.kumar@microsoft.com,+91 9876543210,microsoft.com,India
+Priya Sharma,Google LLC,Data Analyst,priya.sharma@gmail.com,+91 9876543211,google.com,IN
+Arun Patel,Microsoft Corporation,Business Analyst,arun.patel@amazon.com,+91 9876543212,amazon.com,India
+Sneha Rao,Infosys Ltd,Project Manager,sneha.rao@infosys.com,+91 9876543213,infosys.com,INDIA
+Karthik Singh,TCS,Developer,karthik.singh@tcs.com,+91 9876543214,tcs.com,India
+Anita Joseph,Accenture,HR Manager,anita.joseph@accenture.com,,accenture.com,USA
+David Wilson,IBM Corp,Team Lead,david.wilson@ibm.com,+1-555-123-4567,ibm.com,United States
+Rahul Kumar,Microsoft Corp,Software Engineer,rahul.kumar@microsoft.com,+91 9876543210,microsoft.com,india
+Priya Sharma,Google LLC,Data Analyst,priya.sharma@gmail.com,+91 9876543211,google.com,IN
+Arun Patel,Amazon Inc,Business Analyst,arun.patel@amazon.com,+91 9876543212,amazon.com,India
+Sneha Rao,Infosys Ltd,Project Manager,not-an-email,+91 9876543213,infosys.com,INDIA
+Karthik Singh,TCS,Developer,karthik.singh@tcs.com,+91 9876543214,tcs.com,India
+Anita Joseph,Accenture,HR Manager,anita.joseph@accenture.com,,goggle.com,USA
+David Wilson,IBM Corp,Team Lead,david.wilson@ibm.com,+1-555-123-4567,ibm.com,United States
+Rahul Kumar,Microsoft Corp,Software Engineer,rahul.kumar@microsoft.com,+91 9876543210,microsoft.com,India
+Priya Sharma,Google LLC,Data Analyst,priya.sharma@gmail.com,+91 9876543211,google.com,IN
+Arun Patel,Amazon Inc,Business Analyst,arun.patel@amazon.com,,amazon.com,India
+Sneha Rao,Infosys Ltd,Project Manager,sneha.rao@infosys.com,+91 9876543213,infosys.com,INDIA
+Karthik Singh,TCS,Developer,karthik.singh@tcs.com,+91 9876543214,tcs.com,India
+Anita Joseph,Accenture,HR Manager,anita.joseph@accenture.com,,accenture.com,USA
+David Wilson,IBM Corp,Team Lead,david.wilson@ibm.com,+1-555-123-4567,ibm.com,United States
+Rahul Kumar,Microsoft Corp,Software Engineer,rahul.kumar@microsoft.com,+91 9876543210,microsoft.com,India
+Priya Sharma,Google LLC,Data Analyst,priya.sharma@gmail.com,+91 9876543211,google.com,IN
+Arun Patel,Microsoft Corporation,Business Analyst,arun.patel@amazon.com,+91 9876543212,amazon.com,India
+Sneha Rao,Infosys Ltd,Project Manager,sneha.rao@infosys.com,+91 9876543213,infosys.com,INDIA
+Karthik Singh,TCS,Developer,karthik.singh@tcs.com,+91 9876543214,tcs.com,India
+Anita Joseph,Accenture,HR Manager,anita.joseph@accenture.com,,accenture.com,USA
+David Wilson,IBM Corp,Team Lead,david.wilson@ibm.com,+1-555-123-4567,ibm.com,United States

@@ -1,0 +1,1501 @@
+record_code,employee_alias,department_unit,order_date,renewal_date,unit_price,response_rate_pct,tenure_years,flag_active,priority_band,language_pref,channel_source,metric_score,audit_note
+q0378,User_0000,  Marketing ,TBD,,N/A,unknown,,unknown,high,,CM,#N/A,Batch 0
+REC-100001,User_0001,Engineering,2024-02-02,2025-02-02,22.49,6.0,1.0,Yes,Medium,Turkish,LinkedIn,51,Batch 1
+REC-100002,User_0002,Marketing,2024-03-03,2025-03-03,24.99,7.0,1.5,Yes,Low,Spanish,Email Campaign,52,Batch 2
+REC-100003,User_0003,Operations,2024-04-04,2025-04-04,27.49,8.0,2.0,Yes,High,German,Webinar,53,Batch 3
+REC-100004,User_0004,Finance,2024-05-05,2025-05-05,29.99,9.0,2.5,No,Medium,English,CRM,54,Batch 4
+REC-100005,User_0005,Support,2024-06-06,2025-06-06,32.49,10.0,3.0,Yes,Low,Turkish,LinkedIn,55,Batch 5
+REC-100006,User_0006,Sales,2024-07-07,2025-07-07,34.99,11.0,3.5,Yes,High,Spanish,Email Campaign,56,Batch 6
+REC-100007,User_0007,Engineering,2024-08-08,2025-08-08,37.49,12.0,4.0,Yes,Medium,German,Webinar,57,Batch 7
+REC-100008,User_0008,Marketing,2024-09-09,2025-09-09,39.99,13.0,4.5,No,Low,English,CRM,58,Batch 8
+REC-100009,User_0009,Operations,2024-10-10,2025-10-10,42.49,14.0,5.0,Yes,High,Turkish,LinkedIn,59,Batch 9
+REC-100010,User_0010,Finance,2024-11-11,2025-11-11,44.99,15.0,5.5,Yes,Medium,Spanish,Email Campaign,60,Batch 0
+REC-100011,User_0011,Support,2024-12-12,2025-12-12,47.49,16.0,6.0,Yes,Low,German,Webinar,61,Batch 1
+REC-100012,User_0012,Sales,2024-01-13,2025-01-13,49.99,17.0,6.5,No,High,English,CRM,62,Batch 2
+REC-100013,User_0013,Engineering,2024-02-14,2025-02-14,52.49,15%,7.0,Yes,Medium,Turkish,LinkedIn,63,Batch 3
+REC-100014,User_0014,Marketing,2024-03-15,2025-03-15,error,19.0,7.5,Yes,Low,Spanish,Email Campaign,64,Batch 4
+REC-100015,User_0015,Operations,04/15/2024,2025-04-16,57.49,20.0,0.5,Yes,High,German,Webinar,65,Batch 5
+REC-100016,User_0016,Finance,2024-05-17,2025-05-17,59.99,21.0,1.0,No,Medium,English,CRM,66,Batch 6
+REC-100017,User_0017,Support,2024-06-18,2025-06-18,62.49,22.0,1.5,Yes,Low,Turkish,LinkedIn,67,Batch 7
+REC-100018,User_0018,Sales,2024-07-19,2025-07-19,64.99,23.0,N/A,Yes,High,Spanish,Email Campaign,68,Batch 8
+REC-100019,User_0019,Engineering,2024-08-20,2025-08-20,67.49,24.0,2.5,Yes,Medium,German,Webinar,69,Batch 9
+REC-100020,User_0020,Marketing,2024-09-21,,69.99,25.0,3.0,No,Low,English,CRM,70,Batch 0
+REC-100021,User_0021,Operations,2024-10-22,2025-10-22,72.49,26.0,3.5,Yes,High,Turkish,LinkedIn,71,Batch 1
+REC-100022,User_0022,Finance,2024-11-23,2025-11-23,74.99,27.0,4.0,unknown,Medium,Spanish,Email Campaign,72,Batch 2
+REC-100023,User_0023,Support,2024-12-24,2025-12-24,77.49,28.0,4.5,Yes,Low,German,Webinar,73,Batch 3
+REC-100024,User_0024,Enginering,2024-01-25,2025-01-25,79.99,29.0,5.0,No,High,English,CRM,74,Batch 4
+REC-100025,User_0025,Engineering,2024-02-26,2025-02-26,82.49,30.0,5.5,Yes,Medium,Turkish,LinkedIn,75,Batch 5
+REC-100026,User_0026,Marketing,2024-03-27,2025-03-27,84.99,15%,6.0,Yes, Low ,Spanish,Email Campaign,76,Batch 6
+REC-100027,User_0027,Operations,2024-04-28,2025-04-28,87.49,32.0,6.5,Yes,High,German,crm,77,Batch 7
+REC-100028,User_0028,Finance,2024-05-01,2025-05-01,free,33.0,7.0,No,Medium,english,CRM,78,Batch 8
+REC-100029,User_0029,Support,2024-06-02,2025-06-02,92.49,34.0,7.5,Yes,Low,Turkish,LinkedIn,79,Batch 9
+REC-100030,User_0030,Sales,TBD,2025-07-03,94.99,35.0,0.5,Yes,High,Spanish,Email Campaign,,Batch 0
+REC-100031,User_0031,Engineering,2024-08-04,2025-08-04,97.49,36.0,1.0,Yes,Medium,German,Webinar,81,Batch 1
+REC-100032,User_0032,Marketing,2024-09-05,2025-09-05,99.99,37.0,1.5,No,Low,English,CRM,82,Batch 2
+REC-100033,User_0033,Operations,2024-10-06,2025-10-06,102.49,38.0,2.0,Yes,High,Turkish,LinkedIn,83,Batch 3
+REC-100034,User_0034,Finance,2024-11-07,2025-11-07,104.99,39.0,2.5,Yes,Medium,Spanish,Email Campaign,84,Batch 4
+1000001,User_0035,Support,2024-12-08,2025-12-08,107.49,40.0,3.0,Yes,Low,German,Webinar,85,Batch 5
+REC-100036,User_0036,Sales,2024-01-09,2025-01-09,109.99,41.0,,No,High,English,CRM,86,Batch 6
+REC-100037,User_0037,Engineering,2024-02-10,2025-02-10,112.49,42.0,4.0,Yes,Medium,Turkish,LinkedIn,87,Batch 7
+REC-100038,User_0038,Marketing,2024-03-11,2025-03-11,114.99,43.0,4.5,Yes,Low,Spanish,Email Campaign,88,Batch 8
+REC-100039,User_0039,Operations,2024-04-12,2025-04-12,117.49,20%,5.0,Yes,High,German,Webinar,89,Batch 9
+REC-100040,User_0040,Finance,2024-05-13,,119.99,45.0,5.5,No,Medium,English,CRM,90,Batch 0
+REC-100041,User_0041,Support,2024-06-14,2025-06-14,122.49,46.0,6.0,Yes,Low,Turkish,LinkedIn,91,Batch 1
+REC-100042,User_0042,Sales,2024-07-15,2025-07-15,$49.99,47.0,6.5,Yes,High,Spanish,Email Campaign,92,Batch 2
+REC-100043,User_0043,Engineering,2024-08-16,2025-08-16,127.49,48.0,7.0,Yes,Medium,German,Webinar,93,Batch 3
+REC-100044,User_0044,Marketing,2024-09-17,2025-09-17,129.99,49.0,7.5,YES,Low,English,CRM,94,Batch 4
+REC-100045,User_0045,Operations,not-a-date,2025-10-18,132.49,50.0,0.5,Yes,High,Turkish,LinkedIn,95,Batch 5
+REC-100046,User_0046,Finance,2024-11-19,2025-11-19,134.99,51.0,1.0,Yes,Medium,Spanish,Email Campaign,96,Batch 6
+REC-100047,User_0047,Support,2024-12-20,2025-12-20,137.49,52.0,1.5,Yes,Low,German,Webinar,97,Batch 7
+REC-100048,User_0048,sales,2024-01-21,2025-01-21,139.99,53.0,2.0,No,High,English,CRM,98,Batch 8
+REC-100049,User_0049,Engineering,2024-02-22,2025-02-22,142.49,54.0,2.5,Yes,Medium,Turkish,LinkedIn,99,Batch 9
+REC-100050,User_0050,Marketing,2024-03-23,2025-03-23,144.99,55.0,3.0,Yes,Low,Spanish,Email Campaign,50,Batch 0
+REC-100051,User_0051,Operations,2024-04-24,2025-04-24,147.49,56.0,3.5,Yes,High,German,Webinar,51,Batch 1
+REC-100052,User_0052,Finance,2024-05-25,2025-05-25,149.99,20%,4.0,No, Low ,English,CRM,52,Batch 2
+REC-100053,User_0053,Support,2024-06-26,2025-06-26,152.49,58.0,4.5,Yes,Low,Turkish,LinkedIn,53,Batch 3
+REC-100054,User_0054,Sales,2024-07-27,2025-07-27,154.99,59.0,N/A,Yes,High,Spanish,RM,54,Batch 4
+REC-100055,User_0055,Engineering,2024-08-28,2025-08-28,157.49,60.0,5.5,Yes,Medium,German,Webinar,55,Batch 5
+REC-100056,User_0056,Marketing,2024-09-01,2025-09-01,,61.0,6.0,No,Low,,CRM,56,Batch 6
+REC-100057,User_0057,Operations,2024-10-02,2025-10-02,162.49,62.0,6.5,Yes,High,Turkish,LinkedIn,57,Batch 7
+REC-100058,User_0058,Finance,2024-11-03,2025-11-03,164.99,63.0,7.0,Yes,Medium,Spanish,Email Campaign,58,Batch 8
+REC-100059,User_0059,Support,2024-12-04,2025-12-04,167.49,64.0,7.5,Yes,Low,German,Webinar,59,Batch 9
+REC-100060,User_0060,Sales,not-a-date,05/20/2025,169.99,65.0,0.5,No,High,English,CRM,,Batch 0
+REC-100061,User_0061,Engineering,2024-02-06,2025-02-06,172.49,66.0,1.0,Yes,Medium,Turkish,LinkedIn,61,Batch 1
+REC-100062,User_0062,Marketing,2024-03-07,2025-03-07,174.99,67.0,1.5,Yes,Low,Spanish,Email Campaign,62,Batch 2
+REC-100063,User_0063,Operations,2024-04-08,2025-04-08,177.49,68.0,2.0,Yes,High,German,Webinar,63,Batch 3
+REC-100064,User_0064,Finance,2024-05-09,2025-05-09,179.99,69.0,2.5,No,Medium,English,CRM,64,Batch 4
+REC-100065,User_0065,Support,2024-06-10,2025-06-10,182.49,,3.0,Yes,Low,Turkish,LinkedIn,65,Batch 5
+REC-100066,User_0066,Sales,2024-07-11,2025-07-11,184.99,71.0,3.5,no,High,Spanish,Email Campaign,66,Batch 6
+REC-100067,User_0067,Engineering,2024-08-12,2025-08-12,187.49,72.0,4.0,Yes,Medium,German,Webinar,67,Batch 7
+REC-100068,User_0068,Marketing,2024-09-13,2025-09-13,189.99,73.0,4.5,No,Low,English,CRM,68,Batch 8
+REC-100069,User_0069,Operations,2024-10-14,2025-10-14,192.49,74.0,5.0,Yes,High,Turkish,LinkedIn,69,Batch 9
+BAD,User_0070,Finance,2024-11-15,2025-11-15,error,75.0,5.5,Yes,Medium,Spanish,Email Campaign,70,Batch 0
+REC-100071,User_0071,Support,2024-12-16,2025-12-16,197.49,76.0,6.0,Yes,Low,German,Webinar,71,Batch 1
+REC-100072,User_0072,,2024-01-17,2025-01-17,199.99,77.0,two,No,High,English,CRM,72,Batch 2
+REC-100073,User_0073,Engineering,2024-02-18,2025-02-18,202.49,78.0,7.0,Yes,Medium,Turkish,LinkedIn,73,Batch 3
+REC-100074,User_0074,Marketing,2024-03-19,2025-03-19,204.99,79.0,7.5,Yes,Low,Spanish,Email Campaign,74,Batch 4
+REC-100075,User_0075,Operations,04/15/2024,2025-04-20,207.49,80.0,0.5,Yes,High,German,Webinar,75,Batch 5
+REC-100076,User_0076,Finance,2024-05-21,2025-05-21,209.99,81.0,1.0,No,Medium,English,CRM,76,Batch 6
+REC-100077,User_0077,Support,2024-06-22,2025-06-22,212.49,82.0,1.5,Yes,Low,Turkish,LinkedIn,77,Batch 7
+REC-100078,User_0078,Sales,2024-07-23,2025-07-23,214.99,15%,2.0,Yes,Medum,Spanish,Email Campaign,78,Batch 8
+REC-100079,User_0079,Engineering,2024-08-24,2025-08-24,217.49,84.0,2.5,Yes,Medium,German,Webinar,79,Batch 9
+REC-100080,User_0080,Marketing,2024-09-25,unknown,219.99,85.0,3.0,No,Low,English,CRM,80,Batch 0
+REC-100081,User_0081,Operations,2024-10-26,2025-10-26,222.49,86.0,3.5,Yes,High,Turkish,crm,81,Batch 1
+REC-100082,User_0082,Finance,2024-11-27,2025-11-27,224.99,87.0,4.0,Yes,Medium,Spanish,Email Campaign,82,Batch 2
+REC-100083,User_0083,Support,2024-12-28,2025-12-28,227.49,88.0,4.5,Yes,Low,German,Webinar,83,Batch 3
+REC-100084,User_0084,Sales,2024-01-01,2025-01-01,error,89.0,5.0,No,High,TURKISH,CRM,84,Batch 4
+REC-100085,User_0085,Engineering,2024-02-02,2025-02-02,232.49,5.0,5.5,Yes,Medium,Turkish,LinkedIn,85,Batch 5
+REC-100086,User_0086,Marketing,2024-03-03,2025-03-03,234.99,6.0,6.0,Yes,Low,Spanish,Email Campaign,86,Batch 6
+REC-100087,User_0087,Operations,2024-04-04,2025-04-04,237.49,7.0,6.5,Yes,High,German,Webinar,87,Batch 7
+REC-100088,User_0088,Finance,2024-05-05,2025-05-05,239.99,8.0,7.0,maybe,Medium,English,CRM,88,Batch 8
+REC-100089,User_0089,Support,2024-06-06,2025-06-06,242.49,9.0,7.5,Yes,Low,Turkish,LinkedIn,89,Batch 9
+REC-100090,User_0090,Sales,not-a-date,2025-07-07,244.99,10.0,-,Yes,High,Spanish,Email Campaign,,Batch 0
+REC-100091,User_0091,Engineering,2024-08-08,2025-08-08,247.49,20%,1.0,Yes,Medium,German,Webinar,91,Batch 1
+REC-100092,User_0092,Marketing,2024-09-09,2025-09-09,249.99,12.0,1.5,No,Low,English,CRM,92,Batch 2
+REC-100093,User_0093,Operations,2024-10-10,2025-10-10,252.49,13.0,2.0,Yes,High,Turkish,LinkedIn,93,Batch 3
+REC-100094,User_0094,Finance,2024-11-11,2025-11-11,254.99,14.0,2.5,Yes,Medium,Spanish,Email Campaign,94,Batch 4
+REC-100095,User_0095,Support,2024-12-12,2025-12-12,257.49,15.0,3.0,Yes,Low,German,Webinar,95,Batch 5
+REC-100096,User_0096,SALES,2024-01-13,2025-01-13,259.99,16.0,3.5,No,High,English,CRM,96,Batch 6
+REC-100097,User_0097,Engineering,2024-02-14,2025-02-14,262.49,17.0,4.0,Yes,Medium,Turkish,LinkedIn,97,Batch 7
+REC-100098,User_0098,Marketing,2024-03-15,2025-03-15,N/A,18.0,4.5,Yes,Low,Spanish,Email Campaign,98,Batch 8
+REC-100099,User_0099,Operations,2024-04-16,2025-04-16,267.49,19.0,5.0,Yes,High,German,Webinar,99,Batch 9
+REC-100100,User_0100,Finance,2024-05-17,05/20/2025,19.99,20.0,5.5,No,Medium,English,CRM,50,Batch 0
+REC-100101,User_0101,Support,2024-06-18,2025-06-18,22.49,21.0,6.0,Yes,Low,Turkish,LinkedIn,51,Batch 1
+REC-100102,User_0102,Sales,2024-07-19,2025-07-19,24.99,22.0,6.5,Yes,High,Spanish,Email Campaign,52,Batch 2
+REC-100103,User_0103,Engineering,2024-08-20,2025-08-20,27.49,23.0,7.0,Yes,Medium,German,Webinar,53,Batch 3
+REC-100104,User_0104,Marketing,2024-09-21,2025-09-21,29.99,unknown,7.5,No,Medum,English,CRM,54,Batch 4
+q0378,User_0105,Operations,not-a-date,2025-10-22,32.49,25.0,0.5,Yes,High,Turkish,LinkedIn,55,Batch 5
+REC-100106,User_0106,Finance,2024-11-23,2025-11-23,34.99,26.0,1.0,Yes,Medium,Spanish,Email Campaign,56,Batch 6
+REC-100107,User_0107,Support,2024-12-24,2025-12-24,37.49,27.0,1.5,Yes,Low,German,Webinar,57,Batch 7
+REC-100108,User_0108,Sales,2024-01-25,2025-01-25,39.99,28.0,-,No,High,English,CM,58,Batch 8
+REC-100109,User_0109,Engineering,2024-02-26,2025-02-26,42.49,29.0,2.5,Yes,Medium,Turkish,LinkedIn,59,Batch 9
+REC-100110,User_0110,Marketing,2024-03-27,2025-03-27,44.99,30.0,3.0,,Low,Spanish,Email Campaign,60,Batch 0
+REC-100111,User_0111,Operations,2024-04-28,2025-04-28,47.49,31.0,3.5,Yes,High,German,Webinar,61,Batch 1
+REC-100112,User_0112,Finance,2024-05-01,2025-05-01,error,32.0,4.0,No,Medium,english,CRM,62,Batch 2
+REC-100113,User_0113,Support,2024-06-02,2025-06-02,52.49,33.0,4.5,Yes,Low,Turkish,LinkedIn,63,Batch 3
+REC-100114,User_0114,Sales,2024-07-03,2025-07-03,54.99,34.0,5.0,Yes,High,Spanish,Email Campaign,64,Batch 4
+REC-100115,User_0115,Engineering,2024-08-04,2025-08-04,57.49,35.0,5.5,Yes,Medium,German,Webinar,65,Batch 5
+REC-100116,User_0116,Marketing,2024-09-05,2025-09-05,59.99,36.0,6.0,No,Low,English,CRM,66,Batch 6
+REC-100117,User_0117,Operations,2024-10-06,2025-10-06,62.49,15%,6.5,Yes,High,Turkish,LinkedIn,67,Batch 7
+REC-100118,User_0118,Finance,2024-11-07,2025-11-07,64.99,38.0,7.0,Yes,Medium,Spanish,Email Campaign,68,Batch 8
+REC-100119,User_0119,Support,2024-12-08,2025-12-08,67.49,39.0,7.5,Yes,Low,German,Webinar,69,Batch 9
+REC-100120,User_0120,SALES,unknown,unknown,69.99,40.0,0.5,No,High,English,CRM,#N/A,Batch 0
+REC-100121,User_0121,Engineering,2024-02-10,2025-02-10,72.49,41.0,1.0,Yes,Medium,Turkish,LinkedIn,71,Batch 1
+REC-100122,User_0122,Marketing,2024-03-11,2025-03-11,74.99,42.0,1.5,Yes,Low,Spanish,Email Campaign,72,Batch 2
+REC-100123,User_0123,Operations,2024-04-12,2025-04-12,77.49,43.0,2.0,Yes,High,German,Webinar,73,Batch 3
+REC-100124,User_0124,Finance,2024-05-13,2025-05-13,79.99,44.0,2.5,No,Medium,English,CRM,74,Batch 4
+REC-100125,User_0125,Support,2024-06-14,2025-06-14,82.49,45.0,3.0,Yes,Low,Turkish,LinkedIn,75,Batch 5
+REC-100126,User_0126,Sales,2024-07-15,2025-07-15,,46.0,-,Yes,High,Spanish,Email Campaign,76,Batch 6
+REC-100127,User_0127,Engineering,2024-08-16,2025-08-16,87.49,47.0,4.0,Yes,Medium,German,Webinar,77,Batch 7
+REC-100128,User_0128,Marketing,2024-09-17,2025-09-17,89.99,48.0,4.5,No,Low,English,CRM,78,Batch 8
+REC-100129,User_0129,Operations,2024-10-18,2025-10-18,92.49,49.0,5.0,Yes,High,Turkish,LinkedIn,79,Batch 9
+REC-100130,User_0130,Finance,2024-11-19,2025-11-19,94.99,,5.5,Yes,high,Spanish,Email Campaign,80,Batch 0
+REC-100131,User_0131,Support,2024-12-20,2025-12-20,97.49,51.0,6.0,Yes,Low,German,Webinar,81,Batch 1
+REC-100132,User_0132,Sales,2024-01-21,2025-01-21,99.99,52.0,6.5,YES,High,English,CRM,82,Batch 2
+REC-100133,User_0133,Engineering,2024-02-22,2025-02-22,102.49,53.0,7.0,Yes,Medium,Turkish,LinkedIn,83,Batch 3
+REC-100134,User_0134,Marketing,2024-03-23,2025-03-23,104.99,54.0,7.5,Yes,Low,Spanish,Email Campaign,84,Batch 4
+REC-100135,User_0135,Operations,not-a-date,2025-04-24,107.49,55.0,0.5,Yes,High,German,RM,85,Batch 5
+REC-100136,User_0136,Finance,2024-05-25,2025-05-25,109.99,56.0,1.0,No,Medium,English,CRM,86,Batch 6
+REC-100137,User_0137,Support,2024-06-26,2025-06-26,112.49,57.0,1.5,Yes,Low,Turkish,LinkedIn,87,Batch 7
+REC-100138,User_0138,Sales,2024-07-27,2025-07-27,114.99,58.0,2.0,Yes,High,Spanish,Email Campaign,88,Batch 8
+REC-100139,User_0139,Engineering,2024-08-28,2025-08-28,117.49,59.0,2.5,Yes,Medium,German,Webinar,89,Batch 9
+q0378,User_0140,Marketing,2024-09-01,invalid_dt,$49.99,60.0,3.0,No,Low,Englsh,CRM,90,Batch 0
+REC-100141,User_0141,Operations,2024-10-02,2025-10-02,122.49,61.0,3.5,Yes,High,Turkish,LinkedIn,91,Batch 1
+REC-100142,User_0142,Finance,2024-11-03,2025-11-03,124.99,62.0,4.0,Yes,Medium,Spanish,Email Campaign,92,Batch 2
+REC-100143,User_0143,Support,2024-12-04,2025-12-04,127.49,unknown,4.5,Yes,Low,German,Webinar,93,Batch 3
+REC-100144,User_0144,SALES,2024-01-05,2025-01-05,129.99,64.0,-,No,High,English,CRM,94,Batch 4
+REC-100145,User_0145,Engineering,2024-02-06,2025-02-06,132.49,65.0,5.5,Yes,Medium,Turkish,LinkedIn,95,Batch 5
+REC-100146,User_0146,Marketing,2024-03-07,2025-03-07,134.99,66.0,6.0,Yes,Low,Spanish,Email Campaign,96,Batch 6
+REC-100147,User_0147,Operations,2024-04-08,2025-04-08,137.49,67.0,6.5,Yes,High,German,Webinar,97,Batch 7
+REC-100148,User_0148,Finance,2024-05-09,2025-05-09,139.99,68.0,7.0,No,Medium,English,CRM,98,Batch 8
+REC-100149,User_0149,Support,2024-06-10,2025-06-10,142.49,69.0,7.5,Yes,Low,Turkish,LinkedIn,99,Batch 9
+REC-100150,User_0150,Sales,not-a-date,2025-07-11,144.99,70.0,0.5,Yes,High,Spanish,Email Campaign,,Batch 0
+REC-100151,User_0151,Engineering,2024-08-12,2025-08-12,147.49,71.0,1.0,Yes,Medium,German,Webinar,51,Batch 1
+REC-100152,User_0152,Marketing,2024-09-13,2025-09-13,149.99,72.0,1.5,No,Low,English,CRM,52,Batch 2
+REC-100153,User_0153,Operations,2024-10-14,2025-10-14,152.49,73.0,2.0,Yes,High,Turkish,LinkedIn,53,Batch 3
+REC-100154,User_0154,Finance,2024-11-15,2025-11-15,,74.0,2.5,no,Medium,Spanish,Email Campaign,54,Batch 4
+REC-100155,User_0155,Support,2024-12-16,2025-12-16,157.49,75.0,3.0,Yes,Low,German,Webinar,55,Batch 5
+REC-100156,User_0156,Sales,2024-01-17,2025-01-17,159.99,,3.5,No,Medum,English,CRM,56,Batch 6
+REC-100157,User_0157,Engineering,2024-02-18,2025-02-18,162.49,77.0,4.0,Yes,Medium,Turkish,LinkedIn,57,Batch 7
+REC-100158,User_0158,Marketing,2024-03-19,2025-03-19,164.99,78.0,4.5,Yes,Low,Spanish,Email Campaign,58,Batch 8
+REC-100159,User_0159,Operations,2024-04-20,2025-04-20,167.49,79.0,5.0,Yes,High,German,Webinar,59,Batch 9
+REC-100160,User_0160,Finance,2024-05-21,,169.99,80.0,5.5,No,Medium,English,CRM,60,Batch 0
+REC-100161,User_0161,Support,2024-06-22,2025-06-22,172.49,81.0,6.0,Yes,Low,Turkish,LinkedIn,61,Batch 1
+REC-100162,User_0162,Sales,2024-07-23,2025-07-23,174.99,82.0,N/A,Yes,High,Spanish,CM,62,Batch 2
+REC-100163,User_0163,Engineering,2024-08-24,2025-08-24,177.49,83.0,7.0,Yes,Medium,German,Webinar,63,Batch 3
+REC-100164,User_0164,Marketing,2024-09-25,2025-09-25,179.99,84.0,7.5,No,Low,English,CRM,64,Batch 4
+REC-100165,User_0165,Operations,not-a-date,2025-10-26,182.49,85.0,0.5,Yes,High,Turkish,LinkedIn,65,Batch 5
+REC-100166,User_0166,Finance,2024-11-27,2025-11-27,184.99,86.0,1.0,Yes,Medium,Spanish,Email Campaign,66,Batch 6
+REC-100167,User_0167,Support,2024-12-28,2025-12-28,187.49,87.0,1.5,Yes,Low,German,Webinar,67,Batch 7
+REC-100168,User_0168,SALES,2024-01-01,2025-01-01,error,88.0,2.0,No,High,urkish,CRM,68,Batch 8
+REC-100169,User_0169,Engineering,2024-02-02,2025-02-02,192.49,,2.5,Yes,Medium,Turkish,LinkedIn,69,Batch 9
+REC-100170,User_0170,Marketing,2024-03-03,2025-03-03,194.99,5.0,3.0,Yes,Low,Spanish,Email Campaign,70,Batch 0
+REC-100171,User_0171,Operations,2024-04-04,2025-04-04,197.49,6.0,3.5,Yes,High,German,Webinar,71,Batch 1
+REC-100172,User_0172,Finance,2024-05-05,2025-05-05,199.99,7.0,4.0,No,Medium,English,CRM,72,Batch 2
+REC-100173,User_0173,Support,2024-06-06,2025-06-06,202.49,8.0,4.5,Yes,Low,Turkish,LinkedIn,73,Batch 3
+REC-100174,User_0174,Sales,2024-07-07,2025-07-07,204.99,9.0,5.0,Yes,High,Spanish,Email Campaign,74,Batch 4
+BAD,User_0175,Engineering,2024-08-08,2025-08-08,207.49,10.0,5.5,Yes,Medium,German,Webinar,75,Batch 5
+REC-100176,User_0176,Marketing,2024-09-09,2025-09-09,209.99,11.0,6.0,no,Low,English,CRM,76,Batch 6
+REC-100177,User_0177,Operations,2024-10-10,2025-10-10,212.49,12.0,6.5,Yes,High,Turkish,LinkedIn,77,Batch 7
+REC-100178,User_0178,Finance,2024-11-11,2025-11-11,214.99,13.0,7.0,Yes,Medium,Spanish,Email Campaign,78,Batch 8
+REC-100179,User_0179,Support,2024-12-12,2025-12-12,217.49,14.0,7.5,Yes,Low,German,Webinar,79,Batch 9
+REC-100180,User_0180,Sales,TBD,invalid_dt,219.99,15.0,N/A,No,High,English,CRM,high,Batch 0
+REC-100181,User_0181,Engineering,2024-02-14,2025-02-14,222.49,16.0,1.0,Yes,Medium,Turkish,LinkedIn,81,Batch 1
+REC-100182,User_0182,Marketing,2024-03-15,2025-03-15,error,unknown,1.5,Yes,HIGH,Spanish,Email Campaign,82,Batch 2
+REC-100183,User_0183,Operations,2024-04-16,2025-04-16,227.49,18.0,2.0,Yes,High,German,Webinar,83,Batch 3
+REC-100184,User_0184,Finance,2024-05-17,2025-05-17,229.99,19.0,2.5,No,Medium,English,CRM,84,Batch 4
+REC-100185,User_0185,Support,2024-06-18,2025-06-18,232.49,20.0,3.0,Yes,Low,Turkish,LinkedIn,85,Batch 5
+REC-100186,User_0186,Sales,2024-07-19,2025-07-19,234.99,21.0,3.5,Yes,High,Spanish,Email Campaign,86,Batch 6
+REC-100187,User_0187,Engineering,2024-08-20,2025-08-20,237.49,22.0,4.0,Yes,Medium,German,Webinar,87,Batch 7
+REC-100188,User_0188,Marketing,2024-09-21,2025-09-21,239.99,23.0,4.5,No,Low,English,CRM,88,Batch 8
+REC-100189,User_0189,Operations,2024-10-22,2025-10-22,242.49,24.0,5.0,Yes,High,Turkish,,89,Batch 9
+REC-100190,User_0190,Finance,2024-11-23,2025-11-23,244.99,25.0,5.5,Yes,Medium,Spanish,Email Campaign,90,Batch 0
+REC-100191,User_0191,Support,2024-12-24,2025-12-24,247.49,26.0,6.0,Yes,Low,German,Webinar,91,Batch 1
+REC-100192,User_0192,SALES,2024-01-25,2025-01-25,249.99,27.0,6.5,No,High,English,CRM,92,Batch 2
+REC-100193,User_0193,Engineering,2024-02-26,2025-02-26,252.49,28.0,7.0,Yes,Medium,Turkish,LinkedIn,93,Batch 3
+REC-100194,User_0194,Marketing,2024-03-27,2025-03-27,254.99,29.0,7.5,Yes,Low,Spanish,Email Campaign,94,Batch 4
+REC-100195,User_0195,Operations,TBD,2025-04-28,257.49,,0.5,Yes,High,German,Webinar,95,Batch 5
+REC-100196,User_0196,Finance,2024-05-01,2025-05-01,N/A,31.0,1.0,No,Medium,urkish,CRM,96,Batch 6
+REC-100197,User_0197,Support,2024-06-02,2025-06-02,262.49,32.0,1.5,Yes,Low,Turkish,LinkedIn,97,Batch 7
+REC-100198,User_0198,Sales,2024-07-03,2025-07-03,264.99,33.0,N/A,YES,High,Spanish,Email Campaign,98,Batch 8
+REC-100199,User_0199,Engineering,2024-08-04,2025-08-04,267.49,34.0,2.5,Yes,Medium,German,Webinar,99,Batch 9
+REC-100200,User_0200,Marketing,2024-09-05,unknown,19.99,35.0,3.0,No,Low,English,CRM,50,Batch 0
+REC-100201,User_0201,Operations,2024-10-06,2025-10-06,22.49,36.0,3.5,Yes,High,Turkish,LinkedIn,51,Batch 1
+REC-100202,User_0202,Finance,2024-11-07,2025-11-07,24.99,37.0,4.0,Yes,Medium,Spanish,Email Campaign,52,Batch 2
+REC-100203,User_0203,Support,2024-12-08,2025-12-08,27.49,38.0,4.5,Yes,Low,German,Webinar,53,Batch 3
+REC-100204,User_0204,Sales,2024-01-09,2025-01-09,29.99,39.0,5.0,No,High,English,CRM,54,Batch 4
+REC-100205,User_0205,Engineering,2024-02-10,2025-02-10,32.49,40.0,5.5,Yes,Medium,Turkish,LinkedIn,55,Batch 5
+REC-100206,User_0206,Marketing,2024-03-11,2025-03-11,34.99,41.0,6.0,Yes,Low,Spanish,Email Campaign,56,Batch 6
+REC-100207,User_0207,Operations,2024-04-12,2025-04-12,37.49,42.0,6.5,Yes,High,German,Webinar,57,Batch 7
+REC-100208,User_0208,Finance,2024-05-13,2025-05-13,39.99,unknown,7.0,No,high,English,CRM,58,Batch 8
+REC-100209,User_0209,Support,2024-06-14,2025-06-14,42.49,44.0,7.5,Yes,Low,Turkish,LinkedIn,59,Batch 9
+BAD,User_0210,Sales,04/15/2024,2025-07-15,$49.99,45.0,0.5,Yes,High,Spanish,Email Campaign,,Batch 0
+REC-100211,User_0211,Engineering,2024-08-16,2025-08-16,47.49,46.0,1.0,Yes,Medium,German,Webinar,61,Batch 1
+REC-100212,User_0212,Marketing,2024-09-17,2025-09-17,49.99,47.0,1.5,No,Low,English,CRM,62,Batch 2
+REC-100213,User_0213,Operations,2024-10-18,2025-10-18,52.49,48.0,2.0,Yes,High,Turkish,LinkedIn,63,Batch 3
+REC-100214,User_0214,Finance,2024-11-19,2025-11-19,54.99,49.0,2.5,Yes,Medium,Spanish,Email Campaign,64,Batch 4
+REC-100215,User_0215,Support,2024-12-20,2025-12-20,57.49,50.0,3.0,Yes,Low,German,Webinar,65,Batch 5
+REC-100216,User_0216,SALES,2024-01-21,2025-01-21,59.99,51.0,,No,High,English,,66,Batch 6
+REC-100217,User_0217,Engineering,2024-02-22,2025-02-22,62.49,52.0,4.0,Yes,Medium,Turkish,LinkedIn,67,Batch 7
+REC-100218,User_0218,Marketing,2024-03-23,2025-03-23,64.99,53.0,4.5,Yes,Low,Spanish,Email Campaign,68,Batch 8
+REC-100219,User_0219,Operations,2024-04-24,2025-04-24,67.49,54.0,5.0,Yes,High,German,Webinar,69,Batch 9
+REC-100220,User_0220,Finance,2024-05-25,invalid_dt,69.99,55.0,5.5,YES,Medium,English,CRM,70,Batch 0
+REC-100221,User_0221,Support,2024-06-26,2025-06-26,72.49,20%,6.0,Yes,Low,Turkish,LinkedIn,71,Batch 1
+REC-100222,User_0222,Sales,2024-07-27,2025-07-27,74.99,57.0,6.5,Yes,High,Spanish,Email Campaign,72,Batch 2
+REC-100223,User_0223,Engineering,2024-08-28,2025-08-28,77.49,58.0,7.0,Yes,Medium,German,Webinar,73,Batch 3
+REC-100224,User_0224,Marketing,2024-09-01,2025-09-01,N/A,59.0,7.5,No,Low,Trkish,CRM,74,Batch 4
+REC-100225,User_0225,Operations,not-a-date,2025-10-02,82.49,60.0,0.5,Yes,High,Turkish,LinkedIn,75,Batch 5
+REC-100226,User_0226,Finance,2024-11-03,2025-11-03,84.99,61.0,1.0,Yes,Medium,Spanish,Email Campaign,76,Batch 6
+REC-100227,User_0227,Support,2024-12-04,2025-12-04,87.49,62.0,1.5,Yes,Low,German,Webinar,77,Batch 7
+REC-100228,User_0228,Sales,2024-01-05,2025-01-05,89.99,63.0,2.0,No,High,English,CRM,78,Batch 8
+REC-100229,User_0229,Engineering,2024-02-06,2025-02-06,92.49,64.0,2.5,Yes,Medium,Turkish,LinkedIn,79,Batch 9
+REC-100230,User_0230,Marketing,2024-03-07,2025-03-07,94.99,65.0,3.0,Yes,Low,Spanish,Email Campaign,80,Batch 0
+REC-100231,User_0231,Operations,2024-04-08,2025-04-08,97.49,66.0,3.5,Yes,High,German,Webinar,81,Batch 1
+REC-100232,User_0232,Finance,2024-05-09,2025-05-09,99.99,67.0,4.0,No,Medium,English,CRM,82,Batch 2
+REC-100233,User_0233,Support,2024-06-10,2025-06-10,102.49,68.0,4.5,Yes,Low,Turkish,LinkedIn,83,Batch 3
+REC-100234,User_0234,Sales,2024-07-11,2025-07-11,104.99,15%,-,Yes,high,Spanish,Email Campaign,84,Batch 4
+REC-100235,User_0235,Engineering,2024-08-12,2025-08-12,107.49,70.0,5.5,Yes,Medium,German,Webinar,85,Batch 5
+REC-100236,User_0236,Marketing,2024-09-13,2025-09-13,109.99,71.0,6.0,No,Low,English,CRM,86,Batch 6
+REC-100237,User_0237,Operations,2024-10-14,2025-10-14,112.49,72.0,6.5,Yes,High,Turkish,LinkedIn,87,Batch 7
+REC-100238,User_0238,Finance,2024-11-15,2025-11-15,,73.0,7.0,Yes,Medium,Spanish,Email Campaign,88,Batch 8
+REC-100239,User_0239,Support,2024-12-16,2025-12-16,117.49,74.0,7.5,Yes,Low,German,Webinar,89,Batch 9
+REC-100240,User_0240,sales,2024-13-45,invalid_dt,119.99,75.0,0.5,No,High,English,CRM,,Batch 0
+REC-100241,User_0241,Engineering,2024-02-18,2025-02-18,122.49,76.0,1.0,Yes,Medium,Turkish,LinkedIn,91,Batch 1
+REC-100242,User_0242,Marketing,2024-03-19,2025-03-19,124.99,77.0,1.5,unknown,Low,Spanish,Email Campaign,92,Batch 2
+REC-100243,User_0243,Operations,2024-04-20,2025-04-20,127.49,78.0,2.0,Yes,High,German,RM,93,Batch 3
+REC-100244,User_0244,Finance,2024-05-21,2025-05-21,129.99,79.0,2.5,No,Medium,English,CRM,94,Batch 4
+BAD,User_0245,Support,2024-06-22,2025-06-22,132.49,80.0,3.0,Yes,Low,Turkish,LinkedIn,95,Batch 5
+REC-100246,User_0246,Sales,2024-07-23,2025-07-23,134.99,81.0,3.5,Yes,High,Spanish,Email Campaign,96,Batch 6
+REC-100247,User_0247,Engineering,2024-08-24,2025-08-24,137.49,unknown,4.0,Yes,Medium,German,Webinar,97,Batch 7
+REC-100248,User_0248,Marketing,2024-09-25,2025-09-25,139.99,83.0,4.5,No,Low,English,CRM,98,Batch 8
+REC-100249,User_0249,Operations,2024-10-26,2025-10-26,142.49,84.0,5.0,Yes,High,Turkish,LinkedIn,99,Batch 9
+REC-100250,User_0250,Finance,2024-11-27,2025-11-27,144.99,85.0,5.5,Yes,Medium,Spanish,Email Campaign,50,Batch 0
+REC-100251,User_0251,Support,2024-12-28,2025-12-28,147.49,86.0,6.0,Yes,Low,German,Webinar,51,Batch 1
+REC-100252,User_0252,Sales,2024-01-01,2025-01-01,$49.99,87.0,,No,High,TURKISH,CRM,52,Batch 2
+REC-100253,User_0253,Engineering,2024-02-02,2025-02-02,152.49,88.0,7.0,Yes,Medium,Turkish,LinkedIn,53,Batch 3
+REC-100254,User_0254,Marketing,2024-03-03,2025-03-03,154.99,89.0,7.5,Yes,Low,Spanish,Email Campaign,54,Batch 4
+REC-100255,User_0255,Operations,unknown,2025-04-04,157.49,5.0,0.5,Yes,High,German,Webinar,55,Batch 5
+REC-100256,User_0256,Finance,2024-05-05,2025-05-05,159.99,6.0,1.0,No,Medium,English,CRM,56,Batch 6
+REC-100257,User_0257,Support,2024-06-06,2025-06-06,162.49,7.0,1.5,Yes,Low,Turkish,LinkedIn,57,Batch 7
+REC-100258,User_0258,Sales,2024-07-07,2025-07-07,164.99,8.0,2.0,Yes,High,Spanish,Email Campaign,58,Batch 8
+REC-100259,User_0259,Engineering,2024-08-08,2025-08-08,167.49,9.0,2.5,Yes,Medium,German,Webinar,59,Batch 9
+REC-100260,User_0260,Marketing,2024-09-09,unknown,169.99,,3.0,No,Medum,English,CRM,60,Batch 0
+REC-100261,User_0261,Operations,2024-10-10,2025-10-10,172.49,11.0,3.5,Yes,High,Turkish,LinkedIn,61,Batch 1
+REC-100262,User_0262,Finance,2024-11-11,2025-11-11,174.99,12.0,4.0,Yes,Medium,Spanish,Email Campaign,62,Batch 2
+REC-100263,User_0263,Support,2024-12-12,2025-12-12,177.49,13.0,4.5,Yes,Low,German,Webinar,63,Batch 3
+REC-100264,User_0264,Enginering,2024-01-13,2025-01-13,179.99,14.0,5.0,maybe,High,English,CRM,64,Batch 4
+REC-100265,User_0265,Engineering,2024-02-14,2025-02-14,182.49,15.0,5.5,Yes,Medium,Turkish,LinkedIn,65,Batch 5
+REC-100266,User_0266,Marketing,2024-03-15,2025-03-15,$49.99,16.0,6.0,Yes,Low,Spanish,Email Campaign,66,Batch 6
+REC-100267,User_0267,Operations,2024-04-16,2025-04-16,187.49,17.0,6.5,Yes,High,German,Webinar,67,Batch 7
+REC-100268,User_0268,Finance,2024-05-17,2025-05-17,189.99,18.0,7.0,No,Medium,English,CRM,68,Batch 8
+REC-100269,User_0269,Support,2024-06-18,2025-06-18,192.49,19.0,7.5,Yes,Low,Turkish,LinkedIn,69,Batch 9
+REC-100270,User_0270,Sales,2024-13-45,2025-07-19,194.99,20.0,two,Yes,High,Spanish,Linkein,,Batch 0
+REC-100271,User_0271,Engineering,2024-08-20,2025-08-20,197.49,21.0,1.0,Yes,Medium,German,Webinar,71,Batch 1
+REC-100272,User_0272,Marketing,2024-09-21,2025-09-21,199.99,22.0,1.5,No,Low,English,CRM,72,Batch 2
+REC-100273,User_0273,Operations,2024-10-22,2025-10-22,202.49,unknown,2.0,Yes,High,Turkish,LinkedIn,73,Batch 3
+REC-100274,User_0274,Finance,2024-11-23,2025-11-23,204.99,24.0,2.5,Yes,Medium,Spanish,Email Campaign,74,Batch 4
+REC-100275,User_0275,Support,2024-12-24,2025-12-24,207.49,25.0,3.0,Yes,Low,German,Webinar,75,Batch 5
+REC-100276,User_0276,Sales,2024-01-25,2025-01-25,209.99,26.0,3.5,No,High,English,CRM,76,Batch 6
+REC-100277,User_0277,Engineering,2024-02-26,2025-02-26,212.49,27.0,4.0,Yes,Medium,Turkish,LinkedIn,77,Batch 7
+REC-100278,User_0278,Marketing,2024-03-27,2025-03-27,214.99,28.0,4.5,Yes,Low,Spanish,Email Campaign,78,Batch 8
+REC-100279,User_0279,Operations,2024-04-28,2025-04-28,217.49,29.0,5.0,Yes,High,German,Webinar,79,Batch 9
+BAD,User_0280,Finance,2024-05-01,,N/A,30.0,5.5,No,Medium,TURKISH,CRM,80,Batch 0
+REC-100281,User_0281,Support,2024-06-02,2025-06-02,222.49,31.0,6.0,Yes,Low,Turkish,LinkedIn,81,Batch 1
+REC-100282,User_0282,Sales,2024-07-03,2025-07-03,224.99,32.0,6.5,Yes,High,Spanish,Email Campaign,82,Batch 2
+REC-100283,User_0283,Engineering,2024-08-04,2025-08-04,227.49,33.0,7.0,Yes,Medium,German,Webinar,83,Batch 3
+REC-100284,User_0284,Marketing,2024-09-05,2025-09-05,229.99,34.0,7.5,No,Low,English,CRM,84,Batch 4
+REC-100285,User_0285,Operations,unknown,2025-10-06,232.49,35.0,0.5,Yes,High,Turkish,LinkedIn,85,Batch 5
+REC-100286,User_0286,Finance,2024-11-07,2025-11-07,234.99,,1.0,maybe,Medum,Spanish,Email Campaign,86,Batch 6
+REC-100287,User_0287,Support,2024-12-08,2025-12-08,237.49,37.0,1.5,Yes,Low,German,Webinar,87,Batch 7
+REC-100288,User_0288,SALES,2024-01-09,2025-01-09,239.99,38.0,-,No,High,English,CRM,88,Batch 8
+REC-100289,User_0289,Engineering,2024-02-10,2025-02-10,242.49,39.0,2.5,Yes,Medium,Turkish,LinkedIn,89,Batch 9
+REC-100290,User_0290,Marketing,2024-03-11,2025-03-11,244.99,40.0,3.0,Yes,Low,Spanish,Email Campaign,90,Batch 0
+REC-100291,User_0291,Operations,2024-04-12,2025-04-12,247.49,41.0,3.5,Yes,High,German,Webinar,91,Batch 1
+REC-100292,User_0292,Finance,2024-05-13,2025-05-13,249.99,42.0,4.0,No,Medium,English,CRM,92,Batch 2
+REC-100293,User_0293,Support,2024-06-14,2025-06-14,252.49,43.0,4.5,Yes,Low,Turkish,LinkedIn,93,Batch 3
+REC-100294,User_0294,Sales,2024-07-15,2025-07-15,error,44.0,5.0,Yes,High,Spanish,Email Campaign,94,Batch 4
+REC-100295,User_0295,Engineering,2024-08-16,2025-08-16,257.49,45.0,5.5,Yes,Medium,German,Webinar,95,Batch 5
+REC-100296,User_0296,Marketing,2024-09-17,2025-09-17,259.99,46.0,6.0,No,Low,English,CRM,96,Batch 6
+REC-100297,User_0297,Operations,2024-10-18,2025-10-18,262.49,47.0,6.5,Yes,High,Turkish,RM,97,Batch 7
+REC-100298,User_0298,Finance,2024-11-19,2025-11-19,264.99,48.0,7.0,Yes,Medium,Spanish,Email Campaign,98,Batch 8
+REC-100299,User_0299,Support,2024-12-20,2025-12-20,267.49,,7.5,Yes,Low,German,Webinar,99,Batch 9
+REC-100300,User_0300,Sales,04/15/2024,unknown,19.99,50.0,0.5,No,High,English,CRM,high,Batch 0
+REC-100301,User_0301,Engineering,2024-02-22,2025-02-22,22.49,51.0,1.0,Yes,Medium,Turkish,LinkedIn,51,Batch 1
+REC-100302,User_0302,Marketing,2024-03-23,2025-03-23,24.99,52.0,1.5,Yes,Low,Spanish,Email Campaign,52,Batch 2
+REC-100303,User_0303,Operations,2024-04-24,2025-04-24,27.49,53.0,2.0,Yes,High,German,Webinar,53,Batch 3
+REC-100304,User_0304,Finance,2024-05-25,2025-05-25,29.99,54.0,2.5,No,Medium,English,CRM,54,Batch 4
+REC-100305,User_0305,Support,2024-06-26,2025-06-26,32.49,55.0,3.0,Yes,Low,Turkish,LinkedIn,55,Batch 5
+REC-100306,User_0306,Sales,2024-07-27,2025-07-27,34.99,56.0,two,Yes,High,Spanish,Email Campaign,56,Batch 6
+REC-100307,User_0307,Engineering,2024-08-28,2025-08-28,37.49,57.0,4.0,Yes,Medium,German,Webinar,57,Batch 7
+REC-100308,User_0308,Marketing,2024-09-01,2025-09-01,N/A,58.0,4.5,unknown,Low,TURKISH,CRM,58,Batch 8
+REC-100309,User_0309,Operations,2024-10-02,2025-10-02,42.49,59.0,5.0,Yes,High,Turkish,LinkedIn,59,Batch 9
+REC-100310,User_0310,Finance,2024-11-03,2025-11-03,44.99,60.0,5.5,Yes,Medium,Spanish,Email Campaign,60,Batch 0
+REC-100311,User_0311,Support,2024-12-04,2025-12-04,47.49,61.0,6.0,Yes,Low,German,Webinar,61,Batch 1
+REC-100312,User_0312,sales,2024-01-05,2025-01-05,49.99,20%,6.5,No,high,English,CRM,62,Batch 2
+REC-100313,User_0313,Engineering,2024-02-06,2025-02-06,52.49,63.0,7.0,Yes,Medium,Turkish,LinkedIn,63,Batch 3
+REC-100314,User_0314,Marketing,2024-03-07,2025-03-07,54.99,64.0,7.5,Yes,Low,Spanish,Email Campaign,64,Batch 4
+q0378,User_0315,Operations,not-a-date,2025-04-08,57.49,65.0,0.5,Yes,High,German,Webinar,65,Batch 5
+REC-100316,User_0316,Finance,2024-05-09,2025-05-09,59.99,66.0,1.0,No,Medium,English,CRM,66,Batch 6
+REC-100317,User_0317,Support,2024-06-10,2025-06-10,62.49,67.0,1.5,Yes,Low,Turkish,LinkedIn,67,Batch 7
+REC-100318,User_0318,Sales,2024-07-11,2025-07-11,64.99,68.0,2.0,Yes,High,Spanish,Email Campaign,68,Batch 8
+REC-100319,User_0319,Engineering,2024-08-12,2025-08-12,67.49,69.0,2.5,Yes,Medium,German,Webinar,69,Batch 9
+REC-100320,User_0320,Marketing,2024-09-13,invalid_dt,69.99,70.0,3.0,No,Low,English,CRM,70,Batch 0
+REC-100321,User_0321,Operations,2024-10-14,2025-10-14,72.49,71.0,3.5,Yes,High,Turkish,LinkedIn,71,Batch 1
+REC-100322,User_0322,Finance,2024-11-15,2025-11-15,,72.0,4.0,Yes,Medium,Spanish,Email Campaign,72,Batch 2
+REC-100323,User_0323,Support,2024-12-16,2025-12-16,77.49,73.0,4.5,Yes,Low,German,Webinar,73,Batch 3
+REC-100324,User_0324,Sales,2024-01-17,2025-01-17,79.99,74.0,,No,High,English,,74,Batch 4
+REC-100325,User_0325,Engineering,2024-02-18,2025-02-18,82.49,15%,5.5,Yes,Medium,Turkish,LinkedIn,75,Batch 5
+REC-100326,User_0326,Marketing,2024-03-19,2025-03-19,84.99,76.0,6.0,Yes,Low,Spanish,Email Campaign,76,Batch 6
+REC-100327,User_0327,Operations,2024-04-20,2025-04-20,87.49,77.0,6.5,Yes,High,German,Webinar,77,Batch 7
+REC-100328,User_0328,Finance,2024-05-21,2025-05-21,89.99,78.0,7.0,No,Medium,English,CRM,78,Batch 8
+REC-100329,User_0329,Support,2024-06-22,2025-06-22,92.49,79.0,7.5,Yes,Low,Turkish,LinkedIn,79,Batch 9
+REC-100330,User_0330,Sales,not-a-date,2025-07-23,94.99,80.0,0.5,maybe,High,Spanish,Email Campaign,#N/A,Batch 0
+REC-100331,User_0331,Engineering,2024-08-24,2025-08-24,97.49,81.0,1.0,Yes,Medium,German,Webinar,81,Batch 1
+REC-100332,User_0332,Marketing,2024-09-25,2025-09-25,99.99,82.0,1.5,No,Low,English,CRM,82,Batch 2
+REC-100333,User_0333,Operations,2024-10-26,2025-10-26,102.49,83.0,2.0,Yes,High,Turkish,LinkedIn,83,Batch 3
+REC-100334,User_0334,Finance,2024-11-27,2025-11-27,104.99,84.0,2.5,Yes,Medium,Spanish,Email Campaign,84,Batch 4
+REC-100335,User_0335,Support,2024-12-28,2025-12-28,107.49,85.0,3.0,Yes,Low,German,Webinar,85,Batch 5
+REC-100336,User_0336,Enginering,2024-01-01,2025-01-01,,86.0,3.5,No,High,Trkish,CRM,86,Batch 6
+REC-100337,User_0337,Engineering,2024-02-02,2025-02-02,112.49,87.0,4.0,Yes,Medium,Turkish,LinkedIn,87,Batch 7
+REC-100338,User_0338,Marketing,2024-03-03,2025-03-03,114.99,20%,4.5,Yes,Medum,Spanish,Email Campaign,88,Batch 8
+REC-100339,User_0339,Operations,2024-04-04,2025-04-04,117.49,89.0,5.0,Yes,High,German,Webinar,89,Batch 9
+REC-100340,User_0340,Finance,2024-05-05,unknown,119.99,5.0,5.5,No,Medium,English,CRM,90,Batch 0
+REC-100341,User_0341,Support,2024-06-06,2025-06-06,122.49,6.0,6.0,Yes,Low,Turkish,LinkedIn,91,Batch 1
+REC-100342,User_0342,Sales,2024-07-07,2025-07-07,124.99,7.0,,Yes,High,Spanish,Email Campaign,92,Batch 2
+REC-100343,User_0343,Engineering,2024-08-08,2025-08-08,127.49,8.0,7.0,Yes,Medium,German,Webinar,93,Batch 3
+REC-100344,User_0344,Marketing,2024-09-09,2025-09-09,129.99,9.0,7.5,No,Low,English,CRM,94,Batch 4
+REC-100345,User_0345,Operations,not-a-date,2025-10-10,132.49,10.0,0.5,Yes,High,Turkish,LinkedIn,95,Batch 5
+REC-100346,User_0346,Finance,2024-11-11,2025-11-11,134.99,11.0,1.0,Yes,Medium,Spanish,Email Campaign,96,Batch 6
+REC-100347,User_0347,Support,2024-12-12,2025-12-12,137.49,12.0,1.5,Yes,Low,German,Webinar,97,Batch 7
+REC-100348,User_0348,Sales,2024-01-13,2025-01-13,139.99,13.0,2.0,No,High,English,CRM,98,Batch 8
+REC-100349,User_0349,Engineering,2024-02-14,2025-02-14,142.49,14.0,2.5,Yes,Medium,Turkish,LinkedIn,99,Batch 9
+1000001,User_0350,Marketing,2024-03-15,2025-03-15,N/A,15.0,3.0,Yes,Low,Spanish,Email Campaign,50,Batch 0
+REC-100351,User_0351,Operations,2024-04-16,2025-04-16,147.49,20%,3.5,Yes,High,German,RM,51,Batch 1
+REC-100352,User_0352,Finance,2024-05-17,2025-05-17,149.99,17.0,4.0,,Medium,English,CRM,52,Batch 2
+REC-100353,User_0353,Support,2024-06-18,2025-06-18,152.49,18.0,4.5,Yes,Low,Turkish,LinkedIn,53,Batch 3
+REC-100354,User_0354,Sales,2024-07-19,2025-07-19,154.99,19.0,5.0,Yes,High,Spanish,Email Campaign,54,Batch 4
+REC-100355,User_0355,Engineering,2024-08-20,2025-08-20,157.49,20.0,5.5,Yes,Medium,German,Webinar,55,Batch 5
+REC-100356,User_0356,Marketing,2024-09-21,2025-09-21,159.99,21.0,6.0,No,Low,English,CRM,56,Batch 6
+REC-100357,User_0357,Operations,2024-10-22,2025-10-22,162.49,22.0,6.5,Yes,High,Turkish,LinkedIn,57,Batch 7
+REC-100358,User_0358,Finance,2024-11-23,2025-11-23,164.99,23.0,7.0,Yes,Medium,Spanish,Email Campaign,58,Batch 8
+REC-100359,User_0359,Support,2024-12-24,2025-12-24,167.49,24.0,7.5,Yes,Low,German,Webinar,59,Batch 9
+REC-100360,User_0360,  Marketing ,2024-13-45,05/20/2025,169.99,25.0,,No,High,English,CRM,TBD,Batch 0
+REC-100361,User_0361,Engineering,2024-02-26,2025-02-26,172.49,26.0,1.0,Yes,Medium,Turkish,LinkedIn,61,Batch 1
+REC-100362,User_0362,Marketing,2024-03-27,2025-03-27,174.99,27.0,1.5,Yes,Low,Spanish,Email Campaign,62,Batch 2
+REC-100363,User_0363,Operations,2024-04-28,2025-04-28,177.49,28.0,2.0,Yes,High,German,Webinar,63,Batch 3
+REC-100364,User_0364,Finance,2024-05-01,2025-05-01,$49.99,,2.5,No,HIGH,,CRM,64,Batch 4
+REC-100365,User_0365,Support,2024-06-02,2025-06-02,182.49,30.0,3.0,Yes,Low,Turkish,LinkedIn,65,Batch 5
+REC-100366,User_0366,Sales,2024-07-03,2025-07-03,184.99,31.0,3.5,Yes,High,Spanish,Email Campaign,66,Batch 6
+REC-100367,User_0367,Engineering,2024-08-04,2025-08-04,187.49,32.0,4.0,Yes,Medium,German,Webinar,67,Batch 7
+REC-100368,User_0368,Marketing,2024-09-05,2025-09-05,189.99,33.0,4.5,No,Low,English,CRM,68,Batch 8
+REC-100369,User_0369,Operations,2024-10-06,2025-10-06,192.49,34.0,5.0,Yes,High,Turkish,LinkedIn,69,Batch 9
+REC-100370,User_0370,Finance,2024-11-07,2025-11-07,194.99,35.0,5.5,Yes,Medium,Spanish,Email Campaign,70,Batch 0
+REC-100371,User_0371,Support,2024-12-08,2025-12-08,197.49,36.0,6.0,Yes,Low,German,Webinar,71,Batch 1
+REC-100372,User_0372,Sales,2024-01-09,2025-01-09,199.99,37.0,6.5,No,High,English,CRM,72,Batch 2
+REC-100373,User_0373,Engineering,2024-02-10,2025-02-10,202.49,38.0,7.0,Yes,Medium,Turkish,LinkedIn,73,Batch 3
+REC-100374,User_0374,Marketing,2024-03-11,2025-03-11,204.99,39.0,7.5,YES,Low,Spanish,Email Campaign,74,Batch 4
+REC-100375,User_0375,Operations,TBD,2025-04-12,207.49,40.0,0.5,Yes,High,German,Webinar,75,Batch 5
+REC-100376,User_0376,Finance,2024-05-13,2025-05-13,209.99,41.0,1.0,No,Medium,English,CRM,76,Batch 6
+REC-100377,User_0377,Support,2024-06-14,2025-06-14,212.49,20%,1.5,Yes,Low,Turkish,LinkedIn,77,Batch 7
+REC-100378,User_0378,Sales,2024-07-15,2025-07-15,$49.99,43.0,N/A,Yes,High,Spanish,CM,78,Batch 8
+REC-100379,User_0379,Engineering,2024-08-16,2025-08-16,217.49,44.0,2.5,Yes,Medium,German,Webinar,79,Batch 9
+REC-100380,User_0380,Marketing,2024-09-17,unknown,219.99,45.0,3.0,No,Low,English,CRM,80,Batch 0
+REC-100381,User_0381,Operations,2024-10-18,2025-10-18,222.49,46.0,3.5,Yes,High,Turkish,LinkedIn,81,Batch 1
+REC-100382,User_0382,Finance,2024-11-19,2025-11-19,224.99,47.0,4.0,Yes,Medium,Spanish,Email Campaign,82,Batch 2
+REC-100383,User_0383,Support,2024-12-20,2025-12-20,227.49,48.0,4.5,Yes,Low,German,Webinar,83,Batch 3
+REC-100384,User_0384,,2024-01-21,2025-01-21,229.99,49.0,5.0,No,High,English,CRM,84,Batch 4
+1000001,User_0385,Engineering,2024-02-22,2025-02-22,232.49,50.0,5.5,Yes,Medium,Turkish,LinkedIn,85,Batch 5
+REC-100386,User_0386,Marketing,2024-03-23,2025-03-23,234.99,51.0,6.0,Yes,Low,Spanish,Email Campaign,86,Batch 6
+REC-100387,User_0387,Operations,2024-04-24,2025-04-24,237.49,52.0,6.5,Yes,High,German,Webinar,87,Batch 7
+REC-100388,User_0388,Finance,2024-05-25,2025-05-25,239.99,53.0,7.0,No,Medium,English,CRM,88,Batch 8
+REC-100389,User_0389,Support,2024-06-26,2025-06-26,242.49,54.0,7.5,Yes,Low,Turkish,LinkedIn,89,Batch 9
+REC-100390,User_0390,Sales,04/15/2024,2025-07-27,244.99,15%,0.5,Yes,high,Spanish,Email Campaign,TBD,Batch 0
+REC-100391,User_0391,Engineering,2024-08-28,2025-08-28,247.49,56.0,1.0,Yes,Medium,German,Webinar,91,Batch 1
+REC-100392,User_0392,Marketing,2024-09-01,2025-09-01,N/A,57.0,1.5,No,Low,urkish,CRM,92,Batch 2
+REC-100393,User_0393,Operations,2024-10-02,2025-10-02,252.49,58.0,2.0,Yes,High,Turkish,LinkedIn,93,Batch 3
+REC-100394,User_0394,Finance,2024-11-03,2025-11-03,254.99,59.0,2.5,Yes,Medium,Spanish,Email Campaign,94,Batch 4
+REC-100395,User_0395,Support,2024-12-04,2025-12-04,257.49,60.0,3.0,Yes,Low,German,Webinar,95,Batch 5
+REC-100396,User_0396,Sales,2024-01-05,2025-01-05,259.99,61.0,two,no,High,English,CRM,96,Batch 6
+REC-100397,User_0397,Engineering,2024-02-06,2025-02-06,262.49,62.0,4.0,Yes,Medium,Turkish,LinkedIn,97,Batch 7
+REC-100398,User_0398,Marketing,2024-03-07,2025-03-07,264.99,63.0,4.5,Yes,Low,Spanish,Email Campaign,98,Batch 8
+REC-100399,User_0399,Operations,2024-04-08,2025-04-08,267.49,64.0,5.0,Yes,High,German,Webinar,99,Batch 9
+REC-100400,User_0400,Finance,2024-05-09,unknown,19.99,65.0,5.5,No,Medium,English,CRM,50,Batch 0
+REC-100401,User_0401,Support,2024-06-10,2025-06-10,22.49,66.0,6.0,Yes,Low,Turkish,LinkedIn,51,Batch 1
+REC-100402,User_0402,Sales,2024-07-11,2025-07-11,24.99,67.0,6.5,Yes,High,Spanish,Email Campaign,52,Batch 2
+REC-100403,User_0403,Engineering,2024-08-12,2025-08-12,27.49,15%,7.0,Yes,Medium,German,Webinar,53,Batch 3
+REC-100404,User_0404,Marketing,2024-09-13,2025-09-13,29.99,69.0,7.5,No,Low,English,CRM,54,Batch 4
+REC-100405,User_0405,Operations,TBD,2025-10-14,32.49,70.0,0.5,Yes,High,Turkish,RM,55,Batch 5
+REC-100406,User_0406,Finance,2024-11-15,2025-11-15,free,71.0,1.0,Yes,Medium,Spanish,Email Campaign,56,Batch 6
+REC-100407,User_0407,Support,2024-12-16,2025-12-16,37.49,72.0,1.5,Yes,Low,German,Webinar,57,Batch 7
+REC-100408,User_0408,SALES,2024-01-17,2025-01-17,39.99,73.0,2.0,No,High,English,CRM,58,Batch 8
+REC-100409,User_0409,Engineering,2024-02-18,2025-02-18,42.49,74.0,2.5,Yes,Medium,Turkish,LinkedIn,59,Batch 9
+REC-100410,User_0410,Marketing,2024-03-19,2025-03-19,44.99,75.0,3.0,Yes,Low,Spanish,Email Campaign,60,Batch 0
+REC-100411,User_0411,Operations,2024-04-20,2025-04-20,47.49,76.0,3.5,Yes,High,German,Webinar,61,Batch 1
+REC-100412,User_0412,Finance,2024-05-21,2025-05-21,49.99,77.0,4.0,No,Medium,English,CRM,62,Batch 2
+REC-100413,User_0413,Support,2024-06-22,2025-06-22,52.49,78.0,4.5,Yes,Low,Turkish,LinkedIn,63,Batch 3
+REC-100414,User_0414,Sales,2024-07-23,2025-07-23,54.99,79.0,two,Yes,High,Spanish,Email Campaign,64,Batch 4
+REC-100415,User_0415,Engineering,2024-08-24,2025-08-24,57.49,80.0,5.5,Yes,Medium,German,Webinar,65,Batch 5
+REC-100416,User_0416,Marketing,2024-09-25,2025-09-25,59.99,15%,6.0,No,HIGH,English,CRM,66,Batch 6
+REC-100417,User_0417,Operations,2024-10-26,2025-10-26,62.49,82.0,6.5,Yes,High,Turkish,LinkedIn,67,Batch 7
+REC-100418,User_0418,Finance,2024-11-27,2025-11-27,64.99,83.0,7.0,no,Medium,Spanish,Email Campaign,68,Batch 8
+REC-100419,User_0419,Support,2024-12-28,2025-12-28,67.49,84.0,7.5,Yes,Low,German,Webinar,69,Batch 9
+1000001,User_0420,Sales,TBD,invalid_dt,$49.99,85.0,0.5,No,High,urkish,CRM,,Batch 0
+REC-100421,User_0421,Engineering,2024-02-02,2025-02-02,72.49,86.0,1.0,Yes,Medium,Turkish,LinkedIn,71,Batch 1
+REC-100422,User_0422,Marketing,2024-03-03,2025-03-03,74.99,87.0,1.5,Yes,Low,Spanish,Email Campaign,72,Batch 2
+REC-100423,User_0423,Operations,2024-04-04,2025-04-04,77.49,88.0,2.0,Yes,High,German,Webinar,73,Batch 3
+REC-100424,User_0424,Finance,2024-05-05,2025-05-05,79.99,89.0,2.5,No,Medium,English,CRM,74,Batch 4
+REC-100425,User_0425,Support,2024-06-06,2025-06-06,82.49,5.0,3.0,Yes,Low,Turkish,LinkedIn,75,Batch 5
+REC-100426,User_0426,Sales,2024-07-07,2025-07-07,84.99,6.0,3.5,Yes,High,Spanish,Email Campaign,76,Batch 6
+REC-100427,User_0427,Engineering,2024-08-08,2025-08-08,87.49,7.0,4.0,Yes,Medium,German,Webinar,77,Batch 7
+REC-100428,User_0428,Marketing,2024-09-09,2025-09-09,89.99,8.0,4.5,No,Low,English,CRM,78,Batch 8
+REC-100429,User_0429,Operations,2024-10-10,2025-10-10,92.49,20%,5.0,Yes,High,Turkish,LinkedIn,79,Batch 9
+REC-100430,User_0430,Finance,2024-11-11,2025-11-11,94.99,10.0,5.5,Yes,Medium,Spanish,Email Campaign,80,Batch 0
+REC-100431,User_0431,Support,2024-12-12,2025-12-12,97.49,11.0,6.0,Yes,Low,German,Webinar,81,Batch 1
+REC-100432,User_0432,Enginering,2024-01-13,2025-01-13,99.99,12.0,-,No,High,English,,82,Batch 2
+REC-100433,User_0433,Engineering,2024-02-14,2025-02-14,102.49,13.0,7.0,Yes,Medium,Turkish,LinkedIn,83,Batch 3
+REC-100434,User_0434,Marketing,2024-03-15,2025-03-15,$49.99,14.0,7.5,Yes,Low,Spanish,Email Campaign,84,Batch 4
+REC-100435,User_0435,Operations,04/15/2024,2025-04-16,107.49,15.0,0.5,Yes,High,German,Webinar,85,Batch 5
+REC-100436,User_0436,Finance,2024-05-17,2025-05-17,109.99,16.0,1.0,No,Medium,English,CRM,86,Batch 6
+REC-100437,User_0437,Support,2024-06-18,2025-06-18,112.49,17.0,1.5,Yes,Low,Turkish,LinkedIn,87,Batch 7
+REC-100438,User_0438,Sales,2024-07-19,2025-07-19,114.99,18.0,2.0,Yes,High,Spanish,Email Campaign,88,Batch 8
+REC-100439,User_0439,Engineering,2024-08-20,2025-08-20,117.49,19.0,2.5,Yes,Medium,German,Webinar,89,Batch 9
+REC-100440,User_0440,Marketing,2024-09-21,,119.99,20.0,3.0,unknown,Low,English,CRM,90,Batch 0
+REC-100441,User_0441,Operations,2024-10-22,2025-10-22,122.49,21.0,3.5,Yes,High,Turkish,LinkedIn,91,Batch 1
+REC-100442,User_0442,Finance,2024-11-23,2025-11-23,124.99,unknown,4.0,Yes,HIGH,Spanish,Email Campaign,92,Batch 2
+REC-100443,User_0443,Support,2024-12-24,2025-12-24,127.49,23.0,4.5,Yes,Low,German,Webinar,93,Batch 3
+REC-100444,User_0444,Sales,2024-01-25,2025-01-25,129.99,24.0,5.0,No,High,English,CRM,94,Batch 4
+REC-100445,User_0445,Engineering,2024-02-26,2025-02-26,132.49,25.0,5.5,Yes,Medium,Turkish,LinkedIn,95,Batch 5
+REC-100446,User_0446,Marketing,2024-03-27,2025-03-27,134.99,26.0,6.0,Yes,Low,Spanish,Email Campaign,96,Batch 6
+REC-100447,User_0447,Operations,2024-04-28,2025-04-28,137.49,27.0,6.5,Yes,High,German,Webinar,97,Batch 7
+REC-100448,User_0448,Finance,2024-05-01,2025-05-01,error,28.0,7.0,No,Medium,english,CRM,98,Batch 8
+REC-100449,User_0449,Support,2024-06-02,2025-06-02,142.49,29.0,7.5,Yes,Low,Turkish,LinkedIn,99,Batch 9
+REC-100450,User_0450,Sales,unknown,2025-07-03,144.99,30.0,two,Yes,High,Spanish,Email Campaign,,Batch 0
+REC-100451,User_0451,Engineering,2024-08-04,2025-08-04,147.49,31.0,1.0,Yes,Medium,German,Webinar,51,Batch 1
+REC-100452,User_0452,Marketing,2024-09-05,2025-09-05,149.99,32.0,1.5,No,Low,English,CRM,52,Batch 2
+REC-100453,User_0453,Operations,2024-10-06,2025-10-06,152.49,33.0,2.0,Yes,High,Turkish,LinkedIn,53,Batch 3
+REC-100454,User_0454,Finance,2024-11-07,2025-11-07,154.99,34.0,2.5,Yes,Medium,Spanish,Email Campaign,54,Batch 4
+q0378,User_0455,Support,2024-12-08,2025-12-08,157.49,20%,3.0,Yes,Low,German,Webinar,55,Batch 5
+REC-100456,User_0456,SALES,2024-01-09,2025-01-09,159.99,36.0,3.5,No,High,English,CRM,56,Batch 6
+REC-100457,User_0457,Engineering,2024-02-10,2025-02-10,162.49,37.0,4.0,Yes,Medium,Turkish,LinkedIn,57,Batch 7
+REC-100458,User_0458,Marketing,2024-03-11,2025-03-11,164.99,38.0,4.5,Yes,Low,Spanish,Email Campaign,58,Batch 8
+REC-100459,User_0459,Operations,2024-04-12,2025-04-12,167.49,39.0,5.0,Yes,High,German,Linkein,59,Batch 9
+REC-100460,User_0460,Finance,2024-05-13,,169.99,40.0,5.5,No,Medium,English,CRM,60,Batch 0
+REC-100461,User_0461,Support,2024-06-14,2025-06-14,172.49,41.0,6.0,Yes,Low,Turkish,LinkedIn,61,Batch 1
+REC-100462,User_0462,Sales,2024-07-15,2025-07-15,error,42.0,6.5,maybe,High,Spanish,Email Campaign,62,Batch 2
+REC-100463,User_0463,Engineering,2024-08-16,2025-08-16,177.49,43.0,7.0,Yes,Medium,German,Webinar,63,Batch 3
+REC-100464,User_0464,Marketing,2024-09-17,2025-09-17,179.99,44.0,7.5,No,Low,English,CRM,64,Batch 4
+REC-100465,User_0465,Operations,not-a-date,2025-10-18,182.49,45.0,0.5,Yes,High,Turkish,LinkedIn,65,Batch 5
+REC-100466,User_0466,Finance,2024-11-19,2025-11-19,184.99,46.0,1.0,Yes,Medium,Spanish,Email Campaign,66,Batch 6
+REC-100467,User_0467,Support,2024-12-20,2025-12-20,187.49,47.0,1.5,Yes,Low,German,Webinar,67,Batch 7
+REC-100468,User_0468,Sales,2024-01-21,2025-01-21,189.99,,two,No,HIGH,English,CRM,68,Batch 8
+REC-100469,User_0469,Engineering,2024-02-22,2025-02-22,192.49,49.0,2.5,Yes,Medium,Turkish,LinkedIn,69,Batch 9
+REC-100470,User_0470,Marketing,2024-03-23,2025-03-23,194.99,50.0,3.0,Yes,Low,Spanish,Email Campaign,70,Batch 0
+REC-100471,User_0471,Operations,2024-04-24,2025-04-24,197.49,51.0,3.5,Yes,High,German,Webinar,71,Batch 1
+REC-100472,User_0472,Finance,2024-05-25,2025-05-25,199.99,52.0,4.0,No,Medium,English,CRM,72,Batch 2
+REC-100473,User_0473,Support,2024-06-26,2025-06-26,202.49,53.0,4.5,Yes,Low,Turkish,LinkedIn,73,Batch 3
+REC-100474,User_0474,Sales,2024-07-27,2025-07-27,204.99,54.0,5.0,Yes,High,Spanish,Email Campaign,74,Batch 4
+REC-100475,User_0475,Engineering,2024-08-28,2025-08-28,207.49,55.0,5.5,Yes,Medium,German,Webinar,75,Batch 5
+REC-100476,User_0476,Marketing,2024-09-01,2025-09-01,N/A,56.0,6.0,No,Low,english,CRM,76,Batch 6
+REC-100477,User_0477,Operations,2024-10-02,2025-10-02,212.49,57.0,6.5,Yes,High,Turkish,LinkedIn,77,Batch 7
+REC-100478,User_0478,Finance,2024-11-03,2025-11-03,214.99,58.0,7.0,Yes,Medium,Spanish,Email Campaign,78,Batch 8
+REC-100479,User_0479,Support,2024-12-04,2025-12-04,217.49,59.0,7.5,Yes,Low,German,Webinar,79,Batch 9
+REC-100480,User_0480,sales,unknown,05/20/2025,219.99,60.0,0.5,No,High,English,CRM,,Batch 0
+REC-100481,User_0481,Engineering,2024-02-06,2025-02-06,222.49,unknown,1.0,Yes,Medium,Turkish,LinkedIn,81,Batch 1
+REC-100482,User_0482,Marketing,2024-03-07,2025-03-07,224.99,62.0,1.5,Yes,Low,Spanish,Email Campaign,82,Batch 2
+REC-100483,User_0483,Operations,2024-04-08,2025-04-08,227.49,63.0,2.0,Yes,High,German,Webinar,83,Batch 3
+REC-100484,User_0484,Finance,2024-05-09,2025-05-09,229.99,64.0,2.5,unknown,Medium,English,CRM,84,Batch 4
+REC-100485,User_0485,Support,2024-06-10,2025-06-10,232.49,65.0,3.0,Yes,Low,Turkish,LinkedIn,85,Batch 5
+REC-100486,User_0486,Sales,2024-07-11,2025-07-11,234.99,66.0,N/A,Yes,High,Spanish,Linkein,86,Batch 6
+REC-100487,User_0487,Engineering,2024-08-12,2025-08-12,237.49,67.0,4.0,Yes,Medium,German,Webinar,87,Batch 7
+REC-100488,User_0488,Marketing,2024-09-13,2025-09-13,239.99,68.0,4.5,No,Low,English,CRM,88,Batch 8
+REC-100489,User_0489,Operations,2024-10-14,2025-10-14,242.49,69.0,5.0,Yes,High,Turkish,LinkedIn,89,Batch 9
+BAD,User_0490,Finance,2024-11-15,2025-11-15,,70.0,5.5,Yes,Medium,Spanish,Email Campaign,90,Batch 0
+REC-100491,User_0491,Support,2024-12-16,2025-12-16,247.49,71.0,6.0,Yes,Low,German,Webinar,91,Batch 1
+REC-100492,User_0492,Sales,2024-01-17,2025-01-17,249.99,72.0,6.5,No,High,English,CRM,92,Batch 2
+REC-100493,User_0493,Engineering,2024-02-18,2025-02-18,252.49,73.0,7.0,Yes,Medium,Turkish,LinkedIn,93,Batch 3
+REC-100494,User_0494,Marketing,2024-03-19,2025-03-19,254.99,,7.5,Yes,HIGH,Spanish,Email Campaign,94,Batch 4
+REC-100495,User_0495,Operations,04/15/2024,2025-04-20,257.49,75.0,0.5,Yes,High,German,Webinar,95,Batch 5
+REC-100496,User_0496,Finance,2024-05-21,2025-05-21,259.99,76.0,1.0,No,Medium,English,CRM,96,Batch 6
+REC-100497,User_0497,Support,2024-06-22,2025-06-22,262.49,77.0,1.5,Yes,Low,Turkish,LinkedIn,97,Batch 7
+REC-100498,User_0498,Sales,2024-07-23,2025-07-23,264.99,78.0,2.0,Yes,High,Spanish,Email Campaign,98,Batch 8
+REC-100499,User_0499,Engineering,2024-08-24,2025-08-24,267.49,79.0,2.5,Yes,Medium,German,Webinar,99,Batch 9
+REC-100500,User_0500,Marketing,2024-09-25,unknown,19.99,80.0,3.0,No,Low,English,CRM,50,Batch 0
+REC-100501,User_0501,Operations,2024-10-26,2025-10-26,22.49,81.0,3.5,Yes,High,Turkish,LinkedIn,51,Batch 1
+REC-100502,User_0502,Finance,2024-11-27,2025-11-27,24.99,82.0,4.0,Yes,Medium,Spanish,Email Campaign,52,Batch 2
+REC-100503,User_0503,Support,2024-12-28,2025-12-28,27.49,83.0,4.5,Yes,Low,German,Webinar,53,Batch 3
+REC-100504,User_0504,sales,2024-01-01,2025-01-01,error,84.0,,No,High,Englsh,CRM,54,Batch 4
+REC-100505,User_0505,Engineering,2024-02-02,2025-02-02,32.49,85.0,5.5,Yes,Medium,Turkish,LinkedIn,55,Batch 5
+REC-100506,User_0506,Marketing,2024-03-03,2025-03-03,34.99,86.0,6.0,no,Low,Spanish,Email Campaign,56,Batch 6
+REC-100507,User_0507,Operations,2024-04-04,2025-04-04,37.49,,6.5,Yes,High,German,Webinar,57,Batch 7
+REC-100508,User_0508,Finance,2024-05-05,2025-05-05,39.99,88.0,7.0,No,Medium,English,CRM,58,Batch 8
+REC-100509,User_0509,Support,2024-06-06,2025-06-06,42.49,89.0,7.5,Yes,Low,Turkish,LinkedIn,59,Batch 9
+REC-100510,User_0510,Sales,not-a-date,2025-07-07,44.99,5.0,0.5,Yes,High,Spanish,Email Campaign,#N/A,Batch 0
+REC-100511,User_0511,Engineering,2024-08-08,2025-08-08,47.49,6.0,1.0,Yes,Medium,German,Webinar,61,Batch 1
+REC-100512,User_0512,Marketing,2024-09-09,2025-09-09,49.99,7.0,1.5,No,Low,English,CRM,62,Batch 2
+REC-100513,User_0513,Operations,2024-10-10,2025-10-10,52.49,8.0,2.0,Yes,High,Turkish,crm,63,Batch 3
+REC-100514,User_0514,Finance,2024-11-11,2025-11-11,54.99,9.0,2.5,Yes,Medium,Spanish,Email Campaign,64,Batch 4
+REC-100515,User_0515,Support,2024-12-12,2025-12-12,57.49,10.0,3.0,Yes,Low,German,Webinar,65,Batch 5
+REC-100516,User_0516,Sales,2024-01-13,2025-01-13,59.99,11.0,3.5,No,High,English,CRM,66,Batch 6
+REC-100517,User_0517,Engineering,2024-02-14,2025-02-14,62.49,12.0,4.0,Yes,Medium,Turkish,LinkedIn,67,Batch 7
+REC-100518,User_0518,Marketing,2024-03-15,2025-03-15,N/A,13.0,4.5,Yes,Low,Spanish,Email Campaign,68,Batch 8
+REC-100519,User_0519,Operations,2024-04-16,2025-04-16,67.49,14.0,5.0,Yes,High,German,Webinar,69,Batch 9
+REC-100520,User_0520,Finance,2024-05-17,,69.99,unknown,5.5,No,Medum,English,CRM,70,Batch 0
+REC-100521,User_0521,Support,2024-06-18,2025-06-18,72.49,16.0,6.0,Yes,Low,Turkish,LinkedIn,71,Batch 1
+REC-100522,User_0522,Sales,2024-07-19,2025-07-19,74.99,17.0,N/A,Yes,High,Spanish,Email Campaign,72,Batch 2
+REC-100523,User_0523,Engineering,2024-08-20,2025-08-20,77.49,18.0,7.0,Yes,Medium,German,Webinar,73,Batch 3
+REC-100524,User_0524,Marketing,2024-09-21,2025-09-21,79.99,19.0,7.5,No,Low,English,CRM,74,Batch 4
+1000001,User_0525,Operations,not-a-date,2025-10-22,82.49,20.0,0.5,Yes,High,Turkish,LinkedIn,75,Batch 5
+REC-100526,User_0526,Finance,2024-11-23,2025-11-23,84.99,21.0,1.0,Yes,Medium,Spanish,Email Campaign,76,Batch 6
+REC-100527,User_0527,Support,2024-12-24,2025-12-24,87.49,22.0,1.5,Yes,Low,German,Webinar,77,Batch 7
+REC-100528,User_0528,SALES,2024-01-25,2025-01-25,89.99,23.0,2.0,maybe,High,English,CRM,78,Batch 8
+REC-100529,User_0529,Engineering,2024-02-26,2025-02-26,92.49,24.0,2.5,Yes,Medium,Turkish,LinkedIn,79,Batch 9
+REC-100530,User_0530,Marketing,2024-03-27,2025-03-27,94.99,25.0,3.0,Yes,Low,Spanish,Email Campaign,80,Batch 0
+REC-100531,User_0531,Operations,2024-04-28,2025-04-28,97.49,26.0,3.5,Yes,High,German,Webinar,81,Batch 1
+REC-100532,User_0532,Finance,2024-05-01,2025-05-01,$49.99,27.0,4.0,No,Medium,TURKISH,CRM,82,Batch 2
+REC-100533,User_0533,Support,2024-06-02,2025-06-02,102.49,,4.5,Yes,Low,Turkish,LinkedIn,83,Batch 3
+REC-100534,User_0534,Sales,2024-07-03,2025-07-03,104.99,29.0,5.0,Yes,High,Spanish,Email Campaign,84,Batch 4
+REC-100535,User_0535,Engineering,2024-08-04,2025-08-04,107.49,30.0,5.5,Yes,Medium,German,Webinar,85,Batch 5
+REC-100536,User_0536,Marketing,2024-09-05,2025-09-05,109.99,31.0,6.0,No,Low,English,CRM,86,Batch 6
+REC-100537,User_0537,Operations,2024-10-06,2025-10-06,112.49,32.0,6.5,Yes,High,Turkish,LinkedIn,87,Batch 7
+REC-100538,User_0538,Finance,2024-11-07,2025-11-07,114.99,33.0,7.0,Yes,Medium,Spanish,Email Campaign,88,Batch 8
+REC-100539,User_0539,Support,2024-12-08,2025-12-08,117.49,34.0,7.5,Yes,Low,German,Webinar,89,Batch 9
+REC-100540,User_0540,Sales,04/15/2024,invalid_dt,119.99,35.0,-,No,High,English,,high,Batch 0
+REC-100541,User_0541,Engineering,2024-02-10,2025-02-10,122.49,36.0,1.0,Yes,Medium,Turkish,LinkedIn,91,Batch 1
+REC-100542,User_0542,Marketing,2024-03-11,2025-03-11,124.99,37.0,1.5,Yes,Low,Spanish,Email Campaign,92,Batch 2
+REC-100543,User_0543,Operations,2024-04-12,2025-04-12,127.49,38.0,2.0,Yes,High,German,Webinar,93,Batch 3
+REC-100544,User_0544,Finance,2024-05-13,2025-05-13,129.99,39.0,2.5,No,Medium,English,CRM,94,Batch 4
+REC-100545,User_0545,Support,2024-06-14,2025-06-14,132.49,40.0,3.0,Yes,Low,Turkish,LinkedIn,95,Batch 5
+REC-100546,User_0546,Sales,2024-07-15,2025-07-15,,unknown,3.5,Yes,HIGH,Spanish,Email Campaign,96,Batch 6
+REC-100547,User_0547,Engineering,2024-08-16,2025-08-16,137.49,42.0,4.0,Yes,Medium,German,Webinar,97,Batch 7
+REC-100548,User_0548,Marketing,2024-09-17,2025-09-17,139.99,43.0,4.5,No,Low,English,CRM,98,Batch 8
+REC-100549,User_0549,Operations,2024-10-18,2025-10-18,142.49,44.0,5.0,Yes,High,Turkish,LinkedIn,99,Batch 9
+REC-100550,User_0550,Finance,2024-11-19,2025-11-19,144.99,45.0,5.5,unknown,Medium,Spanish,Email Campaign,50,Batch 0
+REC-100551,User_0551,Support,2024-12-20,2025-12-20,147.49,46.0,6.0,Yes,Low,German,Webinar,51,Batch 1
+REC-100552,User_0552,  Marketing ,2024-01-21,2025-01-21,149.99,47.0,6.5,No,High,English,CRM,52,Batch 2
+REC-100553,User_0553,Engineering,2024-02-22,2025-02-22,152.49,48.0,7.0,Yes,Medium,Turkish,LinkedIn,53,Batch 3
+REC-100554,User_0554,Marketing,2024-03-23,2025-03-23,154.99,49.0,7.5,Yes,Low,Spanish,Email Campaign,54,Batch 4
+REC-100555,User_0555,Operations,not-a-date,2025-04-24,157.49,50.0,0.5,Yes,High,German,Webinar,55,Batch 5
+REC-100556,User_0556,Finance,2024-05-25,2025-05-25,159.99,51.0,1.0,No,Medium,English,CRM,56,Batch 6
+REC-100557,User_0557,Support,2024-06-26,2025-06-26,162.49,52.0,1.5,Yes,Low,Turkish,LinkedIn,57,Batch 7
+REC-100558,User_0558,Sales,2024-07-27,2025-07-27,164.99,53.0,two,Yes,High,Spanish,Email Campaign,58,Batch 8
+REC-100559,User_0559,Engineering,2024-08-28,2025-08-28,167.49,unknown,2.5,Yes,Medium,German,Webinar,59,Batch 9
+BAD,User_0560,Marketing,2024-09-01,invalid_dt,N/A,55.0,3.0,No,Low,TURKISH,CRM,60,Batch 0
+REC-100561,User_0561,Operations,2024-10-02,2025-10-02,172.49,56.0,3.5,Yes,High,Turkish,LinkedIn,61,Batch 1
+REC-100562,User_0562,Finance,2024-11-03,2025-11-03,174.99,57.0,4.0,Yes,Medium,Spanish,Email Campaign,62,Batch 2
+REC-100563,User_0563,Support,2024-12-04,2025-12-04,177.49,58.0,4.5,Yes,Low,German,Webinar,63,Batch 3
+REC-100564,User_0564,Sales,2024-01-05,2025-01-05,179.99,59.0,5.0,No,High,English,CRM,64,Batch 4
+REC-100565,User_0565,Engineering,2024-02-06,2025-02-06,182.49,60.0,5.5,Yes,Medium,Turkish,LinkedIn,65,Batch 5
+REC-100566,User_0566,Marketing,2024-03-07,2025-03-07,184.99,61.0,6.0,Yes,Low,Spanish,Email Campaign,66,Batch 6
+REC-100567,User_0567,Operations,2024-04-08,2025-04-08,187.49,62.0,6.5,Yes,High,German,,67,Batch 7
+REC-100568,User_0568,Finance,2024-05-09,2025-05-09,189.99,63.0,7.0,No,Medium,English,CRM,68,Batch 8
+REC-100569,User_0569,Support,2024-06-10,2025-06-10,192.49,64.0,7.5,Yes,Low,Turkish,LinkedIn,69,Batch 9
+REC-100570,User_0570,Sales,TBD,2025-07-11,194.99,65.0,0.5,Yes,High,Spanish,Email Campaign,TBD,Batch 0
+REC-100571,User_0571,Engineering,2024-08-12,2025-08-12,197.49,66.0,1.0,Yes,Medium,German,Webinar,71,Batch 1
+REC-100572,User_0572,Marketing,2024-09-13,2025-09-13,199.99,15%,1.5,unknown,high,English,CRM,72,Batch 2
+REC-100573,User_0573,Operations,2024-10-14,2025-10-14,202.49,68.0,2.0,Yes,High,Turkish,LinkedIn,73,Batch 3
+REC-100574,User_0574,Finance,2024-11-15,2025-11-15,$49.99,69.0,2.5,Yes,Medium,Spanish,Email Campaign,74,Batch 4
+REC-100575,User_0575,Support,2024-12-16,2025-12-16,207.49,70.0,3.0,Yes,Low,German,Webinar,75,Batch 5
+REC-100576,User_0576,,2024-01-17,2025-01-17,209.99,71.0,N/A,No,High,English,CRM,76,Batch 6
+REC-100577,User_0577,Engineering,2024-02-18,2025-02-18,212.49,72.0,4.0,Yes,Medium,Turkish,LinkedIn,77,Batch 7
+REC-100578,User_0578,Marketing,2024-03-19,2025-03-19,214.99,73.0,4.5,Yes,Low,Spanish,Email Campaign,78,Batch 8
+REC-100579,User_0579,Operations,2024-04-20,2025-04-20,217.49,74.0,5.0,Yes,High,German,Webinar,79,Batch 9
+REC-100580,User_0580,Finance,2024-05-21,invalid_dt,219.99,75.0,5.5,No,Medium,English,CRM,80,Batch 0
+REC-100581,User_0581,Support,2024-06-22,2025-06-22,222.49,76.0,6.0,Yes,Low,Turkish,LinkedIn,81,Batch 1
+REC-100582,User_0582,Sales,2024-07-23,2025-07-23,224.99,77.0,6.5,Yes,High,Spanish,Email Campaign,82,Batch 2
+REC-100583,User_0583,Engineering,2024-08-24,2025-08-24,227.49,78.0,7.0,Yes,Medium,German,Webinar,83,Batch 3
+REC-100584,User_0584,Marketing,2024-09-25,2025-09-25,229.99,79.0,7.5,No,Low,English,CRM,84,Batch 4
+REC-100585,User_0585,Operations,04/15/2024,2025-10-26,232.49,unknown,0.5,Yes,High,Turkish,LinkedIn,85,Batch 5
+REC-100586,User_0586,Finance,2024-11-27,2025-11-27,234.99,81.0,1.0,Yes,Medium,Spanish,Email Campaign,86,Batch 6
+REC-100587,User_0587,Support,2024-12-28,2025-12-28,237.49,82.0,1.5,Yes,Low,German,Webinar,87,Batch 7
+REC-100588,User_0588,Sales,2024-01-01,2025-01-01,,83.0,2.0,No,High,urkish,CRM,88,Batch 8
+REC-100589,User_0589,Engineering,2024-02-02,2025-02-02,242.49,84.0,2.5,Yes,Medium,Turkish,LinkedIn,89,Batch 9
+REC-100590,User_0590,Marketing,2024-03-03,2025-03-03,244.99,85.0,3.0,Yes,Low,Spanish,Email Campaign,90,Batch 0
+REC-100591,User_0591,Operations,2024-04-04,2025-04-04,247.49,86.0,3.5,Yes,High,German,Webinar,91,Batch 1
+REC-100592,User_0592,Finance,2024-05-05,2025-05-05,249.99,87.0,4.0,No,Medium,English,CRM,92,Batch 2
+REC-100593,User_0593,Support,2024-06-06,2025-06-06,252.49,88.0,4.5,Yes,Low,Turkish,LinkedIn,93,Batch 3
+REC-100594,User_0594,Sales,2024-07-07,2025-07-07,254.99,89.0,,,High,Spanish,,94,Batch 4
+BAD,User_0595,Engineering,2024-08-08,2025-08-08,257.49,5.0,5.5,Yes,Medium,German,Webinar,95,Batch 5
+REC-100596,User_0596,Marketing,2024-09-09,2025-09-09,259.99,6.0,6.0,No,Low,English,CRM,96,Batch 6
+REC-100597,User_0597,Operations,2024-10-10,2025-10-10,262.49,7.0,6.5,Yes,High,Turkish,LinkedIn,97,Batch 7
+REC-100598,User_0598,Finance,2024-11-11,2025-11-11,264.99,20%,7.0,Yes,Medum,Spanish,Email Campaign,98,Batch 8
+REC-100599,User_0599,Support,2024-12-12,2025-12-12,267.49,9.0,7.5,Yes,Low,German,Webinar,99,Batch 9
+REC-100600,User_0600,  Marketing ,04/15/2024,unknown,19.99,10.0,0.5,No,High,English,CRM,,Batch 0
+REC-100601,User_0601,Engineering,2024-02-14,2025-02-14,22.49,11.0,1.0,Yes,Medium,Turkish,LinkedIn,51,Batch 1
+REC-100602,User_0602,Marketing,2024-03-15,2025-03-15,N/A,12.0,1.5,Yes,Low,Spanish,Email Campaign,52,Batch 2
+REC-100603,User_0603,Operations,2024-04-16,2025-04-16,27.49,13.0,2.0,Yes,High,German,Webinar,53,Batch 3
+REC-100604,User_0604,Finance,2024-05-17,2025-05-17,29.99,14.0,2.5,No,Medium,English,CRM,54,Batch 4
+REC-100605,User_0605,Support,2024-06-18,2025-06-18,32.49,15.0,3.0,Yes,Low,Turkish,LinkedIn,55,Batch 5
+REC-100606,User_0606,Sales,2024-07-19,2025-07-19,34.99,16.0,3.5,Yes,High,Spanish,Email Campaign,56,Batch 6
+REC-100607,User_0607,Engineering,2024-08-20,2025-08-20,37.49,17.0,4.0,Yes,Medium,German,Webinar,57,Batch 7
+REC-100608,User_0608,Marketing,2024-09-21,2025-09-21,39.99,18.0,4.5,No,Low,English,CRM,58,Batch 8
+REC-100609,User_0609,Operations,2024-10-22,2025-10-22,42.49,19.0,5.0,Yes,High,Turkish,LinkedIn,59,Batch 9
+REC-100610,User_0610,Finance,2024-11-23,2025-11-23,44.99,20.0,5.5,Yes,Medium,Spanish,Email Campaign,60,Batch 0
+REC-100611,User_0611,Support,2024-12-24,2025-12-24,47.49,unknown,6.0,Yes,Low,German,Webinar,61,Batch 1
+REC-100612,User_0612,Sales,2024-01-25,2025-01-25,49.99,22.0,two,No,High,English,CRM,62,Batch 2
+REC-100613,User_0613,Engineering,2024-02-26,2025-02-26,52.49,23.0,7.0,Yes,Medium,Turkish,LinkedIn,63,Batch 3
+REC-100614,User_0614,Marketing,2024-03-27,2025-03-27,54.99,24.0,7.5,Yes,Low,Spanish,Email Campaign,64,Batch 4
+REC-100615,User_0615,Operations,unknown,2025-04-28,57.49,25.0,0.5,Yes,High,German,Webinar,65,Batch 5
+REC-100616,User_0616,Finance,2024-05-01,2025-05-01,free,26.0,1.0,,Medium,,CRM,66,Batch 6
+REC-100617,User_0617,Support,2024-06-02,2025-06-02,62.49,27.0,1.5,Yes,Low,Turkish,LinkedIn,67,Batch 7
+REC-100618,User_0618,Sales,2024-07-03,2025-07-03,64.99,28.0,2.0,Yes,High,Spanish,Email Campaign,68,Batch 8
+REC-100619,User_0619,Engineering,2024-08-04,2025-08-04,67.49,29.0,2.5,Yes,Medium,German,Webinar,69,Batch 9
+REC-100620,User_0620,Marketing,2024-09-05,,69.99,30.0,3.0,No,Low,English,CRM,70,Batch 0
+REC-100621,User_0621,Operations,2024-10-06,2025-10-06,72.49,31.0,3.5,Yes,High,Turkish,crm,71,Batch 1
+REC-100622,User_0622,Finance,2024-11-07,2025-11-07,74.99,32.0,4.0,Yes,Medium,Spanish,Email Campaign,72,Batch 2
+REC-100623,User_0623,Support,2024-12-08,2025-12-08,77.49,33.0,4.5,Yes,Low,German,Webinar,73,Batch 3
+REC-100624,User_0624,SALES,2024-01-09,2025-01-09,79.99,15%,5.0,No,HIGH,English,CRM,74,Batch 4
+REC-100625,User_0625,Engineering,2024-02-10,2025-02-10,82.49,35.0,5.5,Yes,Medium,Turkish,LinkedIn,75,Batch 5
+REC-100626,User_0626,Marketing,2024-03-11,2025-03-11,84.99,36.0,6.0,Yes,Low,Spanish,Email Campaign,76,Batch 6
+REC-100627,User_0627,Operations,2024-04-12,2025-04-12,87.49,37.0,6.5,Yes,High,German,Webinar,77,Batch 7
+REC-100628,User_0628,Finance,2024-05-13,2025-05-13,89.99,38.0,7.0,No,Medium,English,CRM,78,Batch 8
+REC-100629,User_0629,Support,2024-06-14,2025-06-14,92.49,39.0,7.5,Yes,Low,Turkish,LinkedIn,79,Batch 9
+BAD,User_0630,Sales,TBD,2025-07-15,free,40.0,,Yes,High,Spanish,Email Campaign,#N/A,Batch 0
+REC-100631,User_0631,Engineering,2024-08-16,2025-08-16,97.49,41.0,1.0,Yes,Medium,German,Webinar,81,Batch 1
+REC-100632,User_0632,Marketing,2024-09-17,2025-09-17,99.99,42.0,1.5,No,Low,English,CRM,82,Batch 2
+REC-100633,User_0633,Operations,2024-10-18,2025-10-18,102.49,43.0,2.0,Yes,High,Turkish,LinkedIn,83,Batch 3
+REC-100634,User_0634,Finance,2024-11-19,2025-11-19,104.99,44.0,2.5,Yes,Medium,Spanish,Email Campaign,84,Batch 4
+REC-100635,User_0635,Support,2024-12-20,2025-12-20,107.49,45.0,3.0,Yes,Low,German,Webinar,85,Batch 5
+REC-100636,User_0636,Sales,2024-01-21,2025-01-21,109.99,46.0,3.5,No,High,English,CRM,86,Batch 6
+REC-100637,User_0637,Engineering,2024-02-22,2025-02-22,112.49,,4.0,Yes,Medium,Turkish,LinkedIn,87,Batch 7
+REC-100638,User_0638,Marketing,2024-03-23,2025-03-23,114.99,48.0,4.5,no,Low,Spanish,Email Campaign,88,Batch 8
+REC-100639,User_0639,Operations,2024-04-24,2025-04-24,117.49,49.0,5.0,Yes,High,German,Webinar,89,Batch 9
+REC-100640,User_0640,Finance,2024-05-25,unknown,119.99,50.0,5.5,No,Medium,English,CRM,90,Batch 0
+REC-100641,User_0641,Support,2024-06-26,2025-06-26,122.49,51.0,6.0,Yes,Low,Turkish,LinkedIn,91,Batch 1
+REC-100642,User_0642,Sales,2024-07-27,2025-07-27,124.99,52.0,6.5,Yes,High,Spanish,Email Campaign,92,Batch 2
+REC-100643,User_0643,Engineering,2024-08-28,2025-08-28,127.49,53.0,7.0,Yes,Medium,German,Webinar,93,Batch 3
+REC-100644,User_0644,Marketing,2024-09-01,2025-09-01,N/A,54.0,7.5,No,Low,Trkish,CRM,94,Batch 4
+REC-100645,User_0645,Operations,2024-13-45,2025-10-02,132.49,55.0,0.5,Yes,High,Turkish,LinkedIn,95,Batch 5
+REC-100646,User_0646,Finance,2024-11-03,2025-11-03,134.99,56.0,1.0,Yes,Medium,Spanish,Email Campaign,96,Batch 6
+REC-100647,User_0647,Support,2024-12-04,2025-12-04,137.49,57.0,1.5,Yes,Low,German,Webinar,97,Batch 7
+REC-100648,User_0648,SALES,2024-01-05,2025-01-05,139.99,58.0,two,No,High,English,CM,98,Batch 8
+REC-100649,User_0649,Engineering,2024-02-06,2025-02-06,142.49,59.0,2.5,Yes,Medium,Turkish,LinkedIn,99,Batch 9
+REC-100650,User_0650,Marketing,2024-03-07,2025-03-07,144.99,15%,3.0,Yes,HIGH,Spanish,Email Campaign,50,Batch 0
+REC-100651,User_0651,Operations,2024-04-08,2025-04-08,147.49,61.0,3.5,Yes,High,German,Webinar,51,Batch 1
+REC-100652,User_0652,Finance,2024-05-09,2025-05-09,149.99,62.0,4.0,No,Medium,English,CRM,52,Batch 2
+REC-100653,User_0653,Support,2024-06-10,2025-06-10,152.49,63.0,4.5,Yes,Low,Turkish,LinkedIn,53,Batch 3
+REC-100654,User_0654,Sales,2024-07-11,2025-07-11,154.99,64.0,5.0,Yes,High,Spanish,Email Campaign,54,Batch 4
+REC-100655,User_0655,Engineering,2024-08-12,2025-08-12,157.49,65.0,5.5,Yes,Medium,German,Webinar,55,Batch 5
+REC-100656,User_0656,Marketing,2024-09-13,2025-09-13,159.99,66.0,6.0,No,Low,English,CRM,56,Batch 6
+REC-100657,User_0657,Operations,2024-10-14,2025-10-14,162.49,67.0,6.5,Yes,High,Turkish,LinkedIn,57,Batch 7
+REC-100658,User_0658,Finance,2024-11-15,2025-11-15,$49.99,68.0,7.0,Yes,Medium,Spanish,Email Campaign,58,Batch 8
+REC-100659,User_0659,Support,2024-12-16,2025-12-16,167.49,69.0,7.5,Yes,Low,German,Webinar,59,Batch 9
+REC-100660,User_0660,Sales,2024-13-45,,169.99,70.0,0.5,unknown,High,English,CRM,#N/A,Batch 0
+REC-100661,User_0661,Engineering,2024-02-18,2025-02-18,172.49,71.0,1.0,Yes,Medium,Turkish,LinkedIn,61,Batch 1
+REC-100662,User_0662,Marketing,2024-03-19,2025-03-19,174.99,72.0,1.5,Yes,Low,Spanish,Email Campaign,62,Batch 2
+REC-100663,User_0663,Operations,2024-04-20,2025-04-20,177.49,,2.0,Yes,High,German,Webinar,63,Batch 3
+REC-100664,User_0664,Finance,2024-05-21,2025-05-21,179.99,74.0,2.5,No,Medium,English,CRM,64,Batch 4
+q0378,User_0665,Support,2024-06-22,2025-06-22,182.49,75.0,3.0,Yes,Low,Turkish,LinkedIn,65,Batch 5
+REC-100666,User_0666,Sales,2024-07-23,2025-07-23,184.99,76.0,N/A,Yes,High,Spanish,Email Campaign,66,Batch 6
+REC-100667,User_0667,Engineering,2024-08-24,2025-08-24,187.49,77.0,4.0,Yes,Medium,German,Webinar,67,Batch 7
+REC-100668,User_0668,Marketing,2024-09-25,2025-09-25,189.99,78.0,4.5,No,Low,English,CRM,68,Batch 8
+REC-100669,User_0669,Operations,2024-10-26,2025-10-26,192.49,79.0,5.0,Yes,High,Turkish,LinkedIn,69,Batch 9
+REC-100670,User_0670,Finance,2024-11-27,2025-11-27,194.99,80.0,5.5,Yes,Medium,Spanish,Email Campaign,70,Batch 0
+REC-100671,User_0671,Support,2024-12-28,2025-12-28,197.49,81.0,6.0,Yes,Low,German,Webinar,71,Batch 1
+REC-100672,User_0672,,2024-01-01,2025-01-01,free,82.0,6.5,No,High,TURKISH,CRM,72,Batch 2
+REC-100673,User_0673,Engineering,2024-02-02,2025-02-02,202.49,83.0,7.0,Yes,Medium,Turkish,LinkedIn,73,Batch 3
+REC-100674,User_0674,Marketing,2024-03-03,2025-03-03,204.99,84.0,7.5,Yes,Low,Spanish,Email Campaign,74,Batch 4
+REC-100675,User_0675,Operations,2024-13-45,2025-04-04,207.49,85.0,0.5,Yes,High,German,Linkein,75,Batch 5
+REC-100676,User_0676,Finance,2024-05-05,2025-05-05,209.99,20%,1.0,No,Medum,English,CRM,76,Batch 6
+REC-100677,User_0677,Support,2024-06-06,2025-06-06,212.49,87.0,1.5,Yes,Low,Turkish,LinkedIn,77,Batch 7
+REC-100678,User_0678,Sales,2024-07-07,2025-07-07,214.99,88.0,2.0,Yes,High,Spanish,Email Campaign,78,Batch 8
+REC-100679,User_0679,Engineering,2024-08-08,2025-08-08,217.49,89.0,2.5,Yes,Medium,German,Webinar,79,Batch 9
+REC-100680,User_0680,Marketing,2024-09-09,,219.99,5.0,3.0,No,Low,English,CRM,80,Batch 0
+REC-100681,User_0681,Operations,2024-10-10,2025-10-10,222.49,6.0,3.5,Yes,High,Turkish,LinkedIn,81,Batch 1
+REC-100682,User_0682,Finance,2024-11-11,2025-11-11,224.99,7.0,4.0,,Medium,Spanish,Email Campaign,82,Batch 2
+REC-100683,User_0683,Support,2024-12-12,2025-12-12,227.49,8.0,4.5,Yes,Low,German,Webinar,83,Batch 3
+REC-100684,User_0684,Sales,2024-01-13,2025-01-13,229.99,9.0,N/A,No,High,English,CRM,84,Batch 4
+REC-100685,User_0685,Engineering,2024-02-14,2025-02-14,232.49,10.0,5.5,Yes,Medium,Turkish,LinkedIn,85,Batch 5
+REC-100686,User_0686,Marketing,2024-03-15,2025-03-15,$49.99,11.0,6.0,Yes,Low,Spanish,Email Campaign,86,Batch 6
+REC-100687,User_0687,Operations,2024-04-16,2025-04-16,237.49,12.0,6.5,Yes,High,German,Webinar,87,Batch 7
+REC-100688,User_0688,Finance,2024-05-17,2025-05-17,239.99,13.0,7.0,No,Medium,English,CRM,88,Batch 8
+REC-100689,User_0689,Support,2024-06-18,2025-06-18,242.49,15%,7.5,Yes,Low,Turkish,LinkedIn,89,Batch 9
+REC-100690,User_0690,Sales,not-a-date,2025-07-19,244.99,15.0,0.5,Yes,High,Spanish,Email Campaign,high,Batch 0
+REC-100691,User_0691,Engineering,2024-08-20,2025-08-20,247.49,16.0,1.0,Yes,Medium,German,Webinar,91,Batch 1
+REC-100692,User_0692,Marketing,2024-09-21,2025-09-21,249.99,17.0,1.5,No,Low,English,CRM,92,Batch 2
+REC-100693,User_0693,Operations,2024-10-22,2025-10-22,252.49,18.0,2.0,Yes,High,Turkish,LinkedIn,93,Batch 3
+REC-100694,User_0694,Finance,2024-11-23,2025-11-23,254.99,19.0,2.5,Yes,Medium,Spanish,Email Campaign,94,Batch 4
+REC-100695,User_0695,Support,2024-12-24,2025-12-24,257.49,20.0,3.0,Yes,Low,German,Webinar,95,Batch 5
+REC-100696,User_0696,SALES,2024-01-25,2025-01-25,259.99,21.0,3.5,No,High,English,CRM,96,Batch 6
+REC-100697,User_0697,Engineering,2024-02-26,2025-02-26,262.49,22.0,4.0,Yes,Medium,Turkish,LinkedIn,97,Batch 7
+REC-100698,User_0698,Marketing,2024-03-27,2025-03-27,264.99,23.0,4.5,Yes,Low,Spanish,Email Campaign,98,Batch 8
+REC-100699,User_0699,Operations,2024-04-28,2025-04-28,267.49,24.0,5.0,Yes,High,German,Webinar,99,Batch 9
+1000001,User_0700,Finance,2024-05-01,invalid_dt,free,25.0,5.5,No,Medium,urkish,CRM,50,Batch 0
+REC-100701,User_0701,Support,2024-06-02,2025-06-02,22.49,26.0,6.0,Yes,Low,Turkish,LinkedIn,51,Batch 1
+REC-100702,User_0702,Sales,2024-07-03,2025-07-03,24.99,unknown,N/A,Yes,Medum,Spanish,crm,52,Batch 2
+REC-100703,User_0703,Engineering,2024-08-04,2025-08-04,27.49,28.0,7.0,Yes,Medium,German,Webinar,53,Batch 3
+REC-100704,User_0704,Marketing,2024-09-05,2025-09-05,29.99,29.0,7.5,maybe,Low,English,CRM,54,Batch 4
+REC-100705,User_0705,Operations,not-a-date,2025-10-06,32.49,30.0,0.5,Yes,High,Turkish,LinkedIn,55,Batch 5
+REC-100706,User_0706,Finance,2024-11-07,2025-11-07,34.99,31.0,1.0,Yes,Medium,Spanish,Email Campaign,56,Batch 6
+REC-100707,User_0707,Support,2024-12-08,2025-12-08,37.49,32.0,1.5,Yes,Low,German,Webinar,57,Batch 7
+REC-100708,User_0708,Sales,2024-01-09,2025-01-09,39.99,33.0,2.0,No,High,English,CRM,58,Batch 8
+REC-100709,User_0709,Engineering,2024-02-10,2025-02-10,42.49,34.0,2.5,Yes,Medium,Turkish,LinkedIn,59,Batch 9
+REC-100710,User_0710,Marketing,2024-03-11,2025-03-11,44.99,35.0,3.0,Yes,Low,Spanish,Email Campaign,60,Batch 0
+REC-100711,User_0711,Operations,2024-04-12,2025-04-12,47.49,36.0,3.5,Yes,High,German,Webinar,61,Batch 1
+REC-100712,User_0712,Finance,2024-05-13,2025-05-13,49.99,37.0,4.0,No,Medium,English,CRM,62,Batch 2
+REC-100713,User_0713,Support,2024-06-14,2025-06-14,52.49,38.0,4.5,Yes,Low,Turkish,LinkedIn,63,Batch 3
+REC-100714,User_0714,Sales,2024-07-15,2025-07-15,error,39.0,5.0,Yes,High,Spanish,Email Campaign,64,Batch 4
+REC-100715,User_0715,Engineering,2024-08-16,2025-08-16,57.49,15%,5.5,Yes,Medium,German,Webinar,65,Batch 5
+REC-100716,User_0716,Marketing,2024-09-17,2025-09-17,59.99,41.0,6.0,No,Low,English,CRM,66,Batch 6
+REC-100717,User_0717,Operations,2024-10-18,2025-10-18,62.49,42.0,6.5,Yes,High,Turkish,LinkedIn,67,Batch 7
+REC-100718,User_0718,Finance,2024-11-19,2025-11-19,64.99,43.0,7.0,Yes,Medium,Spanish,Email Campaign,68,Batch 8
+REC-100719,User_0719,Support,2024-12-20,2025-12-20,67.49,44.0,7.5,Yes,Low,German,Webinar,69,Batch 9
+REC-100720,User_0720,,unknown,,69.99,45.0,-,No,High,English,CRM,,Batch 0
+REC-100721,User_0721,Engineering,2024-02-22,2025-02-22,72.49,46.0,1.0,Yes,Medium,Turkish,LinkedIn,71,Batch 1
+REC-100722,User_0722,Marketing,2024-03-23,2025-03-23,74.99,47.0,1.5,Yes,Low,Spanish,Email Campaign,72,Batch 2
+REC-100723,User_0723,Operations,2024-04-24,2025-04-24,77.49,48.0,2.0,Yes,High,German,Webinar,73,Batch 3
+REC-100724,User_0724,Finance,2024-05-25,2025-05-25,79.99,49.0,2.5,No,Medium,English,CRM,74,Batch 4
+REC-100725,User_0725,Support,2024-06-26,2025-06-26,82.49,50.0,3.0,Yes,Low,Turkish,LinkedIn,75,Batch 5
+REC-100726,User_0726,Sales,2024-07-27,2025-07-27,84.99,51.0,3.5,maybe,High,Spanish,Email Campaign,76,Batch 6
+REC-100727,User_0727,Engineering,2024-08-28,2025-08-28,87.49,52.0,4.0,Yes,Medium,German,Webinar,77,Batch 7
+REC-100728,User_0728,Marketing,2024-09-01,2025-09-01,error,20%,4.5,No, Low ,TURKISH,CRM,78,Batch 8
+REC-100729,User_0729,Operations,2024-10-02,2025-10-02,92.49,54.0,5.0,Yes,High,Turkish,Linkein,79,Batch 9
+REC-100730,User_0730,Finance,2024-11-03,2025-11-03,94.99,55.0,5.5,Yes,Medium,Spanish,Email Campaign,80,Batch 0
+REC-100731,User_0731,Support,2024-12-04,2025-12-04,97.49,56.0,6.0,Yes,Low,German,Webinar,81,Batch 1
+REC-100732,User_0732,Sales,2024-01-05,2025-01-05,99.99,57.0,6.5,No,High,English,CRM,82,Batch 2
+REC-100733,User_0733,Engineering,2024-02-06,2025-02-06,102.49,58.0,7.0,Yes,Medium,Turkish,LinkedIn,83,Batch 3
+REC-100734,User_0734,Marketing,2024-03-07,2025-03-07,104.99,59.0,7.5,Yes,Low,Spanish,Email Campaign,84,Batch 4
+1000001,User_0735,Operations,2024-13-45,2025-04-08,107.49,60.0,0.5,Yes,High,German,Webinar,85,Batch 5
+REC-100736,User_0736,Finance,2024-05-09,2025-05-09,109.99,61.0,1.0,No,Medium,English,CRM,86,Batch 6
+REC-100737,User_0737,Support,2024-06-10,2025-06-10,112.49,62.0,1.5,Yes,Low,Turkish,LinkedIn,87,Batch 7
+REC-100738,User_0738,Sales,2024-07-11,2025-07-11,114.99,63.0,,Yes,High,Spanish,Email Campaign,88,Batch 8
+REC-100739,User_0739,Engineering,2024-08-12,2025-08-12,117.49,64.0,2.5,Yes,Medium,German,Webinar,89,Batch 9
+REC-100740,User_0740,Marketing,2024-09-13,,119.99,65.0,3.0,No,Low,English,CRM,90,Batch 0
+REC-100741,User_0741,Operations,2024-10-14,2025-10-14,122.49,,3.5,Yes,High,Turkish,LinkedIn,91,Batch 1
+REC-100742,User_0742,Finance,2024-11-15,2025-11-15,N/A,67.0,4.0,Yes,Medium,Spanish,Email Campaign,92,Batch 2
+REC-100743,User_0743,Support,2024-12-16,2025-12-16,127.49,68.0,4.5,Yes,Low,German,Webinar,93,Batch 3
+REC-100744,User_0744,SALES,2024-01-17,2025-01-17,129.99,69.0,5.0,No,High,English,CRM,94,Batch 4
+REC-100745,User_0745,Engineering,2024-02-18,2025-02-18,132.49,70.0,5.5,Yes,Medium,Turkish,LinkedIn,95,Batch 5
+REC-100746,User_0746,Marketing,2024-03-19,2025-03-19,134.99,71.0,6.0,Yes,Low,Spanish,Email Campaign,96,Batch 6
+REC-100747,User_0747,Operations,2024-04-20,2025-04-20,137.49,72.0,6.5,Yes,High,German,Webinar,97,Batch 7
+REC-100748,User_0748,Finance,2024-05-21,2025-05-21,139.99,73.0,7.0,unknown,Medium,English,CRM,98,Batch 8
+REC-100749,User_0749,Support,2024-06-22,2025-06-22,142.49,74.0,7.5,Yes,Low,Turkish,LinkedIn,99,Batch 9
+REC-100750,User_0750,Sales,04/15/2024,2025-07-23,144.99,75.0,0.5,Yes,High,Spanish,Email Campaign,,Batch 0
+REC-100751,User_0751,Engineering,2024-08-24,2025-08-24,147.49,76.0,1.0,Yes,Medium,German,Webinar,51,Batch 1
+REC-100752,User_0752,Marketing,2024-09-25,2025-09-25,149.99,77.0,1.5,No,Low,English,CRM,52,Batch 2
+REC-100753,User_0753,Operations,2024-10-26,2025-10-26,152.49,78.0,2.0,Yes,High,Turkish,LinkedIn,53,Batch 3
+REC-100754,User_0754,Finance,2024-11-27,2025-11-27,154.99,15%,2.5,Yes, Low ,Spanish,Email Campaign,54,Batch 4
+REC-100755,User_0755,Support,2024-12-28,2025-12-28,157.49,80.0,3.0,Yes,Low,German,Webinar,55,Batch 5
+REC-100756,User_0756,Sales,2024-01-01,2025-01-01,N/A,81.0,two,No,High,Englsh,crm,56,Batch 6
+REC-100757,User_0757,Engineering,2024-02-02,2025-02-02,162.49,82.0,4.0,Yes,Medium,Turkish,LinkedIn,57,Batch 7
+REC-100758,User_0758,Marketing,2024-03-03,2025-03-03,164.99,83.0,4.5,Yes,Low,Spanish,Email Campaign,58,Batch 8
+REC-100759,User_0759,Operations,2024-04-04,2025-04-04,167.49,84.0,5.0,Yes,High,German,Webinar,59,Batch 9
+REC-100760,User_0760,Finance,2024-05-05,unknown,169.99,85.0,5.5,No,Medium,English,CRM,60,Batch 0
+REC-100761,User_0761,Support,2024-06-06,2025-06-06,172.49,86.0,6.0,Yes,Low,Turkish,LinkedIn,61,Batch 1
+REC-100762,User_0762,Sales,2024-07-07,2025-07-07,174.99,87.0,6.5,Yes,High,Spanish,Email Campaign,62,Batch 2
+REC-100763,User_0763,Engineering,2024-08-08,2025-08-08,177.49,88.0,7.0,Yes,Medium,German,Webinar,63,Batch 3
+REC-100764,User_0764,Marketing,2024-09-09,2025-09-09,179.99,89.0,7.5,No,Low,English,CRM,64,Batch 4
+REC-100765,User_0765,Operations,not-a-date,2025-10-10,182.49,5.0,0.5,Yes,High,Turkish,LinkedIn,65,Batch 5
+REC-100766,User_0766,Finance,2024-11-11,2025-11-11,184.99,6.0,1.0,Yes,Medium,Spanish,Email Campaign,66,Batch 6
+REC-100767,User_0767,Support,2024-12-12,2025-12-12,187.49,,1.5,Yes,Low,German,Webinar,67,Batch 7
+REC-100768,User_0768,,2024-01-13,2025-01-13,189.99,8.0,2.0,No,High,English,CRM,68,Batch 8
+REC-100769,User_0769,Engineering,2024-02-14,2025-02-14,192.49,9.0,2.5,Yes,Medium,Turkish,LinkedIn,69,Batch 9
+1000001,User_0770,Marketing,2024-03-15,2025-03-15,error,10.0,3.0,no,Low,Spanish,Email Campaign,70,Batch 0
+REC-100771,User_0771,Operations,2024-04-16,2025-04-16,197.49,11.0,3.5,Yes,High,German,Webinar,71,Batch 1
+REC-100772,User_0772,Finance,2024-05-17,2025-05-17,199.99,12.0,4.0,No,Medium,English,CRM,72,Batch 2
+REC-100773,User_0773,Support,2024-06-18,2025-06-18,202.49,13.0,4.5,Yes,Low,Turkish,LinkedIn,73,Batch 3
+REC-100774,User_0774,Sales,2024-07-19,2025-07-19,204.99,14.0,N/A,Yes,High,Spanish,Email Campaign,74,Batch 4
+REC-100775,User_0775,Engineering,2024-08-20,2025-08-20,207.49,15.0,5.5,Yes,Medium,German,Webinar,75,Batch 5
+REC-100776,User_0776,Marketing,2024-09-21,2025-09-21,209.99,16.0,6.0,No,Low,English,CRM,76,Batch 6
+REC-100777,User_0777,Operations,2024-10-22,2025-10-22,212.49,17.0,6.5,Yes,High,Turkish,LinkedIn,77,Batch 7
+REC-100778,User_0778,Finance,2024-11-23,2025-11-23,214.99,18.0,7.0,Yes,Medium,Spanish,Email Campaign,78,Batch 8
+REC-100779,User_0779,Support,2024-12-24,2025-12-24,217.49,19.0,7.5,Yes,Low,German,Webinar,79,Batch 9
+REC-100780,User_0780,Sales,unknown,invalid_dt,219.99,15%,0.5,No,HIGH,English,CRM,high,Batch 0
+REC-100781,User_0781,Engineering,2024-02-26,2025-02-26,222.49,21.0,1.0,Yes,Medium,Turkish,LinkedIn,81,Batch 1
+REC-100782,User_0782,Marketing,2024-03-27,2025-03-27,224.99,22.0,1.5,Yes,Low,Spanish,Email Campaign,82,Batch 2
+REC-100783,User_0783,Operations,2024-04-28,2025-04-28,227.49,23.0,2.0,Yes,High,German,,83,Batch 3
+REC-100784,User_0784,Finance,2024-05-01,2025-05-01,,24.0,2.5,No,Medium,urkish,CRM,84,Batch 4
+REC-100785,User_0785,Support,2024-06-02,2025-06-02,232.49,25.0,3.0,Yes,Low,Turkish,LinkedIn,85,Batch 5
+REC-100786,User_0786,Sales,2024-07-03,2025-07-03,234.99,26.0,3.5,Yes,High,Spanish,Email Campaign,86,Batch 6
+REC-100787,User_0787,Engineering,2024-08-04,2025-08-04,237.49,27.0,4.0,Yes,Medium,German,Webinar,87,Batch 7
+REC-100788,User_0788,Marketing,2024-09-05,2025-09-05,239.99,28.0,4.5,No,Low,English,CRM,88,Batch 8
+REC-100789,User_0789,Operations,2024-10-06,2025-10-06,242.49,29.0,5.0,Yes,High,Turkish,LinkedIn,89,Batch 9
+REC-100790,User_0790,Finance,2024-11-07,2025-11-07,244.99,30.0,5.5,Yes,Medium,Spanish,Email Campaign,90,Batch 0
+REC-100791,User_0791,Support,2024-12-08,2025-12-08,247.49,31.0,6.0,Yes,Low,German,Webinar,91,Batch 1
+REC-100792,User_0792,sales,2024-01-09,2025-01-09,249.99,32.0,N/A,no,High,English,CRM,92,Batch 2
+REC-100793,User_0793,Engineering,2024-02-10,2025-02-10,252.49,15%,7.0,Yes,Medium,Turkish,LinkedIn,93,Batch 3
+REC-100794,User_0794,Marketing,2024-03-11,2025-03-11,254.99,34.0,7.5,Yes,Low,Spanish,Email Campaign,94,Batch 4
+REC-100795,User_0795,Operations,04/15/2024,2025-04-12,257.49,35.0,0.5,Yes,High,German,Webinar,95,Batch 5
+REC-100796,User_0796,Finance,2024-05-13,2025-05-13,259.99,36.0,1.0,No,Medium,English,CRM,96,Batch 6
+REC-100797,User_0797,Support,2024-06-14,2025-06-14,262.49,37.0,1.5,Yes,Low,Turkish,LinkedIn,97,Batch 7
+REC-100798,User_0798,Sales,2024-07-15,2025-07-15,free,38.0,2.0,Yes,High,Spanish,Email Campaign,98,Batch 8
+REC-100799,User_0799,Engineering,2024-08-16,2025-08-16,267.49,39.0,2.5,Yes,Medium,German,Webinar,99,Batch 9
+REC-100800,User_0800,Marketing,2024-09-17,invalid_dt,19.99,40.0,3.0,No,Low,English,CRM,50,Batch 0
+REC-100801,User_0801,Operations,2024-10-18,2025-10-18,22.49,41.0,3.5,Yes,High,Turkish,LinkedIn,51,Batch 1
+REC-100802,User_0802,Finance,2024-11-19,2025-11-19,24.99,42.0,4.0,Yes,Medium,Spanish,Email Campaign,52,Batch 2
+REC-100803,User_0803,Support,2024-12-20,2025-12-20,27.49,43.0,4.5,Yes,Low,German,Webinar,53,Batch 3
+REC-100804,User_0804,Sales,2024-01-21,2025-01-21,29.99,44.0,5.0,No,High,English,CRM,54,Batch 4
+1000001,User_0805,Engineering,2024-02-22,2025-02-22,32.49,45.0,5.5,Yes,Medium,Turkish,LinkedIn,55,Batch 5
+REC-100806,User_0806,Marketing,2024-03-23,2025-03-23,34.99,15%,6.0,Yes,high,Spanish,Email Campaign,56,Batch 6
+REC-100807,User_0807,Operations,2024-04-24,2025-04-24,37.49,47.0,6.5,Yes,High,German,Webinar,57,Batch 7
+REC-100808,User_0808,Finance,2024-05-25,2025-05-25,39.99,48.0,7.0,No,Medium,English,CRM,58,Batch 8
+REC-100809,User_0809,Support,2024-06-26,2025-06-26,42.49,49.0,7.5,Yes,Low,Turkish,LinkedIn,59,Batch 9
+REC-100810,User_0810,Sales,04/15/2024,2025-07-27,44.99,50.0,-,Yes,High,Spanish,Linkein,#N/A,Batch 0
+REC-100811,User_0811,Engineering,2024-08-28,2025-08-28,47.49,51.0,1.0,Yes,Medium,German,Webinar,61,Batch 1
+REC-100812,User_0812,Marketing,2024-09-01,2025-09-01,,52.0,1.5,No,Low,english,CRM,62,Batch 2
+REC-100813,User_0813,Operations,2024-10-02,2025-10-02,52.49,53.0,2.0,Yes,High,Turkish,LinkedIn,63,Batch 3
+REC-100814,User_0814,Finance,2024-11-03,2025-11-03,54.99,54.0,2.5,unknown,Medium,Spanish,Email Campaign,64,Batch 4
+REC-100815,User_0815,Support,2024-12-04,2025-12-04,57.49,55.0,3.0,Yes,Low,German,Webinar,65,Batch 5
+REC-100816,User_0816,,2024-01-05,2025-01-05,59.99,56.0,3.5,No,High,English,CRM,66,Batch 6
+REC-100817,User_0817,Engineering,2024-02-06,2025-02-06,62.49,57.0,4.0,Yes,Medium,Turkish,LinkedIn,67,Batch 7
+REC-100818,User_0818,Marketing,2024-03-07,2025-03-07,64.99,58.0,4.5,Yes,Low,Spanish,Email Campaign,68,Batch 8
+REC-100819,User_0819,Operations,2024-04-08,2025-04-08,67.49,unknown,5.0,Yes,High,German,Webinar,69,Batch 9
+REC-100820,User_0820,Finance,2024-05-09,invalid_dt,69.99,60.0,5.5,No,Medium,English,CRM,70,Batch 0
+REC-100821,User_0821,Support,2024-06-10,2025-06-10,72.49,61.0,6.0,Yes,Low,Turkish,LinkedIn,71,Batch 1
+REC-100822,User_0822,Sales,2024-07-11,2025-07-11,74.99,62.0,6.5,Yes,High,Spanish,Email Campaign,72,Batch 2
+REC-100823,User_0823,Engineering,2024-08-12,2025-08-12,77.49,63.0,7.0,Yes,Medium,German,Webinar,73,Batch 3
+REC-100824,User_0824,Marketing,2024-09-13,2025-09-13,79.99,64.0,7.5,No,Low,English,CRM,74,Batch 4
+REC-100825,User_0825,Operations,unknown,2025-10-14,82.49,65.0,0.5,Yes,High,Turkish,LinkedIn,75,Batch 5
+REC-100826,User_0826,Finance,2024-11-15,2025-11-15,error,66.0,1.0,Yes,Medium,Spanish,Email Campaign,76,Batch 6
+REC-100827,User_0827,Support,2024-12-16,2025-12-16,87.49,67.0,1.5,Yes,Low,German,Webinar,77,Batch 7
+REC-100828,User_0828,Sales,2024-01-17,2025-01-17,89.99,68.0,two,No,High,English,CRM,78,Batch 8
+REC-100829,User_0829,Engineering,2024-02-18,2025-02-18,92.49,69.0,2.5,Yes,Medium,Turkish,LinkedIn,79,Batch 9
+REC-100830,User_0830,Marketing,2024-03-19,2025-03-19,94.99,70.0,3.0,Yes,Low,Spanish,Email Campaign,80,Batch 0
+REC-100831,User_0831,Operations,2024-04-20,2025-04-20,97.49,71.0,3.5,Yes,High,German,Webinar,81,Batch 1
+REC-100832,User_0832,Finance,2024-05-21,2025-05-21,99.99,,4.0,No, Low ,English,CRM,82,Batch 2
+REC-100833,User_0833,Support,2024-06-22,2025-06-22,102.49,73.0,4.5,Yes,Low,Turkish,LinkedIn,83,Batch 3
+REC-100834,User_0834,Sales,2024-07-23,2025-07-23,104.99,74.0,5.0,Yes,High,Spanish,Email Campaign,84,Batch 4
+REC-100835,User_0835,Engineering,2024-08-24,2025-08-24,107.49,75.0,5.5,Yes,Medium,German,Webinar,85,Batch 5
+REC-100836,User_0836,Marketing,2024-09-25,2025-09-25,109.99,76.0,6.0,no,Low,English,CRM,86,Batch 6
+REC-100837,User_0837,Operations,2024-10-26,2025-10-26,112.49,77.0,6.5,Yes,High,Turkish,RM,87,Batch 7
+REC-100838,User_0838,Finance,2024-11-27,2025-11-27,114.99,78.0,7.0,Yes,Medium,Spanish,Email Campaign,88,Batch 8
+REC-100839,User_0839,Support,2024-12-28,2025-12-28,117.49,79.0,7.5,Yes,Low,German,Webinar,89,Batch 9
+BAD,User_0840,SALES,04/15/2024,invalid_dt,,80.0,0.5,No,High,Trkish,CRM,#N/A,Batch 0
+REC-100841,User_0841,Engineering,2024-02-02,2025-02-02,122.49,81.0,1.0,Yes,Medium,Turkish,LinkedIn,91,Batch 1
+REC-100842,User_0842,Marketing,2024-03-03,2025-03-03,124.99,82.0,1.5,Yes,Low,Spanish,Email Campaign,92,Batch 2
+REC-100843,User_0843,Operations,2024-04-04,2025-04-04,127.49,83.0,2.0,Yes,High,German,Webinar,93,Batch 3
+REC-100844,User_0844,Finance,2024-05-05,2025-05-05,129.99,84.0,2.5,No,Medium,English,CRM,94,Batch 4
+REC-100845,User_0845,Support,2024-06-06,2025-06-06,132.49,,3.0,Yes,Low,Turkish,LinkedIn,95,Batch 5
+REC-100846,User_0846,Sales,2024-07-07,2025-07-07,134.99,86.0,two,Yes,High,Spanish,Email Campaign,96,Batch 6
+REC-100847,User_0847,Engineering,2024-08-08,2025-08-08,137.49,87.0,4.0,Yes,Medium,German,Webinar,97,Batch 7
+REC-100848,User_0848,Marketing,2024-09-09,2025-09-09,139.99,88.0,4.5,No,Low,English,CRM,98,Batch 8
+REC-100849,User_0849,Operations,2024-10-10,2025-10-10,142.49,89.0,5.0,Yes,High,Turkish,LinkedIn,99,Batch 9
+REC-100850,User_0850,Finance,2024-11-11,2025-11-11,144.99,5.0,5.5,Yes,Medium,Spanish,Email Campaign,50,Batch 0
+REC-100851,User_0851,Support,2024-12-12,2025-12-12,147.49,6.0,6.0,Yes,Low,German,Webinar,51,Batch 1
+REC-100852,User_0852,Sales,2024-01-13,2025-01-13,149.99,7.0,6.5,No,High,English,CRM,52,Batch 2
+REC-100853,User_0853,Engineering,2024-02-14,2025-02-14,152.49,8.0,7.0,Yes,Medium,Turkish,LinkedIn,53,Batch 3
+REC-100854,User_0854,Marketing,2024-03-15,2025-03-15,$49.99,9.0,7.5,Yes,Low,Spanish,Email Campaign,54,Batch 4
+REC-100855,User_0855,Operations,2024-13-45,2025-04-16,157.49,10.0,0.5,Yes,High,German,Webinar,55,Batch 5
+REC-100856,User_0856,Finance,2024-05-17,2025-05-17,159.99,11.0,1.0,No,Medium,English,CRM,56,Batch 6
+REC-100857,User_0857,Support,2024-06-18,2025-06-18,162.49,12.0,1.5,Yes,Low,Turkish,LinkedIn,57,Batch 7
+REC-100858,User_0858,Sales,2024-07-19,2025-07-19,164.99,unknown,2.0,maybe,HIGH,Spanish,Email Campaign,58,Batch 8
+REC-100859,User_0859,Engineering,2024-08-20,2025-08-20,167.49,14.0,2.5,Yes,Medium,German,Webinar,59,Batch 9
+REC-100860,User_0860,Marketing,2024-09-21,,169.99,15.0,3.0,No,Low,English,CRM,60,Batch 0
+REC-100861,User_0861,Operations,2024-10-22,2025-10-22,172.49,16.0,3.5,Yes,High,Turkish,LinkedIn,61,Batch 1
+REC-100862,User_0862,Finance,2024-11-23,2025-11-23,174.99,17.0,4.0,Yes,Medium,Spanish,Email Campaign,62,Batch 2
+REC-100863,User_0863,Support,2024-12-24,2025-12-24,177.49,18.0,4.5,Yes,Low,German,Webinar,63,Batch 3
+REC-100864,User_0864,,2024-01-25,2025-01-25,179.99,19.0,,No,High,English,,64,Batch 4
+REC-100865,User_0865,Engineering,2024-02-26,2025-02-26,182.49,20.0,5.5,Yes,Medium,Turkish,LinkedIn,65,Batch 5
+REC-100866,User_0866,Marketing,2024-03-27,2025-03-27,184.99,21.0,6.0,Yes,Low,Spanish,Email Campaign,66,Batch 6
+REC-100867,User_0867,Operations,2024-04-28,2025-04-28,187.49,22.0,6.5,Yes,High,German,Webinar,67,Batch 7
+REC-100868,User_0868,Finance,2024-05-01,2025-05-01,$49.99,23.0,7.0,No,Medium,Englsh,CRM,68,Batch 8
+REC-100869,User_0869,Support,2024-06-02,2025-06-02,192.49,24.0,7.5,Yes,Low,Turkish,LinkedIn,69,Batch 9
+REC-100870,User_0870,Sales,TBD,2025-07-03,194.99,25.0,0.5,Yes,High,Spanish,Email Campaign,TBD,Batch 0
+REC-100871,User_0871,Engineering,2024-08-04,2025-08-04,197.49,unknown,1.0,Yes,Medium,German,Webinar,71,Batch 1
+REC-100872,User_0872,Marketing,2024-09-05,2025-09-05,199.99,27.0,1.5,No,Low,English,CRM,72,Batch 2
+REC-100873,User_0873,Operations,2024-10-06,2025-10-06,202.49,28.0,2.0,Yes,High,Turkish,LinkedIn,73,Batch 3
+REC-100874,User_0874,Finance,2024-11-07,2025-11-07,204.99,29.0,2.5,Yes,Medium,Spanish,Email Campaign,74,Batch 4
+BAD,User_0875,Support,2024-12-08,2025-12-08,207.49,30.0,3.0,Yes,Low,German,Webinar,75,Batch 5
+REC-100876,User_0876,Sales,2024-01-09,2025-01-09,209.99,31.0,3.5,No,High,English,CRM,76,Batch 6
+REC-100877,User_0877,Engineering,2024-02-10,2025-02-10,212.49,32.0,4.0,Yes,Medium,Turkish,LinkedIn,77,Batch 7
+REC-100878,User_0878,Marketing,2024-03-11,2025-03-11,214.99,33.0,4.5,Yes,Low,Spanish,Email Campaign,78,Batch 8
+REC-100879,User_0879,Operations,2024-04-12,2025-04-12,217.49,34.0,5.0,Yes,High,German,Webinar,79,Batch 9
+REC-100880,User_0880,Finance,2024-05-13,,219.99,35.0,5.5,,Medium,English,CRM,80,Batch 0
+REC-100881,User_0881,Support,2024-06-14,2025-06-14,222.49,36.0,6.0,Yes,Low,Turkish,LinkedIn,81,Batch 1
+REC-100882,User_0882,Sales,2024-07-15,2025-07-15,free,37.0,two,Yes,High,Spanish,Email Campaign,82,Batch 2
+REC-100883,User_0883,Engineering,2024-08-16,2025-08-16,227.49,38.0,7.0,Yes,Medium,German,Webinar,83,Batch 3
+REC-100884,User_0884,Marketing,2024-09-17,2025-09-17,229.99,,7.5,No,HIGH,English,CRM,84,Batch 4
+REC-100885,User_0885,Operations,2024-13-45,2025-10-18,232.49,40.0,0.5,Yes,High,Turkish,LinkedIn,85,Batch 5
+REC-100886,User_0886,Finance,2024-11-19,2025-11-19,234.99,41.0,1.0,Yes,Medium,Spanish,Email Campaign,86,Batch 6
+REC-100887,User_0887,Support,2024-12-20,2025-12-20,237.49,42.0,1.5,Yes,Low,German,Webinar,87,Batch 7
+REC-100888,User_0888,SALES,2024-01-21,2025-01-21,239.99,43.0,2.0,No,High,English,CRM,88,Batch 8
+REC-100889,User_0889,Engineering,2024-02-22,2025-02-22,242.49,44.0,2.5,Yes,Medium,Turkish,LinkedIn,89,Batch 9
+REC-100890,User_0890,Marketing,2024-03-23,2025-03-23,244.99,45.0,3.0,Yes,Low,Spanish,Email Campaign,90,Batch 0
+REC-100891,User_0891,Operations,2024-04-24,2025-04-24,247.49,46.0,3.5,Yes,High,German,,91,Batch 1
+REC-100892,User_0892,Finance,2024-05-25,2025-05-25,249.99,47.0,4.0,No,Medium,English,CRM,92,Batch 2
+REC-100893,User_0893,Support,2024-06-26,2025-06-26,252.49,48.0,4.5,Yes,Low,Turkish,LinkedIn,93,Batch 3
+REC-100894,User_0894,Sales,2024-07-27,2025-07-27,254.99,49.0,5.0,Yes,High,Spanish,Email Campaign,94,Batch 4
+REC-100895,User_0895,Engineering,2024-08-28,2025-08-28,257.49,50.0,5.5,Yes,Medium,German,Webinar,95,Batch 5
+REC-100896,User_0896,Marketing,2024-09-01,2025-09-01,free,51.0,6.0,No,Low,TURKISH,CRM,96,Batch 6
+REC-100897,User_0897,Operations,2024-10-02,2025-10-02,262.49,15%,6.5,Yes,High,Turkish,LinkedIn,97,Batch 7
+REC-100898,User_0898,Finance,2024-11-03,2025-11-03,264.99,53.0,7.0,Yes,Medium,Spanish,Email Campaign,98,Batch 8
+REC-100899,User_0899,Support,2024-12-04,2025-12-04,267.49,54.0,7.5,Yes,Low,German,Webinar,99,Batch 9
+REC-100900,User_0900,Sales,not-a-date,,19.99,55.0,-,No,High,English,CRM,,Batch 0
+REC-100901,User_0901,Engineering,2024-02-06,2025-02-06,22.49,56.0,1.0,Yes,Medium,Turkish,LinkedIn,51,Batch 1
+REC-100902,User_0902,Marketing,2024-03-07,2025-03-07,24.99,57.0,1.5,no,Low,Spanish,Email Campaign,52,Batch 2
+REC-100903,User_0903,Operations,2024-04-08,2025-04-08,27.49,58.0,2.0,Yes,High,German,Webinar,53,Batch 3
+REC-100904,User_0904,Finance,2024-05-09,2025-05-09,29.99,59.0,2.5,No,Medium,English,CRM,54,Batch 4
+REC-100905,User_0905,Support,2024-06-10,2025-06-10,32.49,60.0,3.0,Yes,Low,Turkish,LinkedIn,55,Batch 5
+REC-100906,User_0906,Sales,2024-07-11,2025-07-11,34.99,61.0,3.5,Yes,High,Spanish,Email Campaign,56,Batch 6
+REC-100907,User_0907,Engineering,2024-08-12,2025-08-12,37.49,62.0,4.0,Yes,Medium,German,Webinar,57,Batch 7
+REC-100908,User_0908,Marketing,2024-09-13,2025-09-13,39.99,63.0,4.5,No,Low,English,CRM,58,Batch 8
+REC-100909,User_0909,Operations,2024-10-14,2025-10-14,42.49,64.0,5.0,Yes,High,Turkish,LinkedIn,59,Batch 9
+q0378,User_0910,Finance,2024-11-15,2025-11-15,error,,5.5,Yes,Medum,Spanish,Email Campaign,60,Batch 0
+REC-100911,User_0911,Support,2024-12-16,2025-12-16,47.49,66.0,6.0,Yes,Low,German,Webinar,61,Batch 1
+REC-100912,User_0912,,2024-01-17,2025-01-17,49.99,67.0,6.5,No,High,English,CRM,62,Batch 2
+REC-100913,User_0913,Engineering,2024-02-18,2025-02-18,52.49,68.0,7.0,Yes,Medium,Turkish,LinkedIn,63,Batch 3
+REC-100914,User_0914,Marketing,2024-03-19,2025-03-19,54.99,69.0,7.5,Yes,Low,Spanish,Email Campaign,64,Batch 4
+REC-100915,User_0915,Operations,04/15/2024,2025-04-20,57.49,70.0,0.5,Yes,High,German,Webinar,65,Batch 5
+REC-100916,User_0916,Finance,2024-05-21,2025-05-21,59.99,71.0,1.0,No,Medium,English,CRM,66,Batch 6
+REC-100917,User_0917,Support,2024-06-22,2025-06-22,62.49,72.0,1.5,Yes,Low,Turkish,LinkedIn,67,Batch 7
+REC-100918,User_0918,Sales,2024-07-23,2025-07-23,64.99,73.0,N/A,Yes,High,Spanish,crm,68,Batch 8
+REC-100919,User_0919,Engineering,2024-08-24,2025-08-24,67.49,74.0,2.5,Yes,Medium,German,Webinar,69,Batch 9
+REC-100920,User_0920,Marketing,2024-09-25,invalid_dt,69.99,75.0,3.0,No,Low,English,CRM,70,Batch 0
+REC-100921,User_0921,Operations,2024-10-26,2025-10-26,72.49,76.0,3.5,Yes,High,Turkish,LinkedIn,71,Batch 1
+REC-100922,User_0922,Finance,2024-11-27,2025-11-27,74.99,77.0,4.0,Yes,Medium,Spanish,Email Campaign,72,Batch 2
+REC-100923,User_0923,Support,2024-12-28,2025-12-28,77.49,20%,4.5,Yes,Low,German,Webinar,73,Batch 3
+REC-100924,User_0924,Sales,2024-01-01,2025-01-01,,79.0,5.0,unknown,High,Trkish,CRM,74,Batch 4
+REC-100925,User_0925,Engineering,2024-02-02,2025-02-02,82.49,80.0,5.5,Yes,Medium,Turkish,LinkedIn,75,Batch 5
+REC-100926,User_0926,Marketing,2024-03-03,2025-03-03,84.99,81.0,6.0,Yes,Low,Spanish,Email Campaign,76,Batch 6
+REC-100927,User_0927,Operations,2024-04-04,2025-04-04,87.49,82.0,6.5,Yes,High,German,Webinar,77,Batch 7
+REC-100928,User_0928,Finance,2024-05-05,2025-05-05,89.99,83.0,7.0,No,Medium,English,CRM,78,Batch 8
+REC-100929,User_0929,Support,2024-06-06,2025-06-06,92.49,84.0,7.5,Yes,Low,Turkish,LinkedIn,79,Batch 9
+REC-100930,User_0930,Sales,2024-13-45,2025-07-07,94.99,85.0,0.5,Yes,High,Spanish,Email Campaign,TBD,Batch 0
+REC-100931,User_0931,Engineering,2024-08-08,2025-08-08,97.49,86.0,1.0,Yes,Medium,German,Webinar,81,Batch 1
+REC-100932,User_0932,Marketing,2024-09-09,2025-09-09,99.99,87.0,1.5,No,Low,English,CRM,82,Batch 2
+REC-100933,User_0933,Operations,2024-10-10,2025-10-10,102.49,88.0,2.0,Yes,High,Turkish,LinkedIn,83,Batch 3
+REC-100934,User_0934,Finance,2024-11-11,2025-11-11,104.99,89.0,2.5,Yes,Medium,Spanish,Email Campaign,84,Batch 4
+REC-100935,User_0935,Support,2024-12-12,2025-12-12,107.49,5.0,3.0,Yes,Low,German,Webinar,85,Batch 5
+REC-100936,User_0936,,2024-01-13,2025-01-13,109.99,unknown,two,No,high,English,CRM,86,Batch 6
+REC-100937,User_0937,Engineering,2024-02-14,2025-02-14,112.49,7.0,4.0,Yes,Medium,Turkish,LinkedIn,87,Batch 7
+REC-100938,User_0938,Marketing,2024-03-15,2025-03-15,N/A,8.0,4.5,Yes,Low,Spanish,Email Campaign,88,Batch 8
+REC-100939,User_0939,Operations,2024-04-16,2025-04-16,117.49,9.0,5.0,Yes,High,German,Webinar,89,Batch 9
+REC-100940,User_0940,Finance,2024-05-17,invalid_dt,119.99,10.0,5.5,No,Medium,English,CRM,90,Batch 0
+REC-100941,User_0941,Support,2024-06-18,2025-06-18,122.49,11.0,6.0,Yes,Low,Turkish,LinkedIn,91,Batch 1
+REC-100942,User_0942,Sales,2024-07-19,2025-07-19,124.99,12.0,6.5,Yes,High,Spanish,Email Campaign,92,Batch 2
+REC-100943,User_0943,Engineering,2024-08-20,2025-08-20,127.49,13.0,7.0,Yes,Medium,German,Webinar,93,Batch 3
+REC-100944,User_0944,Marketing,2024-09-21,2025-09-21,129.99,14.0,7.5,No,Low,English,CRM,94,Batch 4
+BAD,User_0945,Operations,not-a-date,2025-10-22,132.49,15.0,0.5,Yes,High,Turkish,CM,95,Batch 5
+REC-100946,User_0946,Finance,2024-11-23,2025-11-23,134.99,16.0,1.0,,Medium,Spanish,Email Campaign,96,Batch 6
+REC-100947,User_0947,Support,2024-12-24,2025-12-24,137.49,17.0,1.5,Yes,Low,German,Webinar,97,Batch 7
+REC-100948,User_0948,Sales,2024-01-25,2025-01-25,139.99,18.0,2.0,No,High,English,CRM,98,Batch 8
+REC-100949,User_0949,Engineering,2024-02-26,2025-02-26,142.49,20%,2.5,Yes,Medium,Turkish,LinkedIn,99,Batch 9
+REC-100950,User_0950,Marketing,2024-03-27,2025-03-27,144.99,20.0,3.0,Yes,Low,Spanish,Email Campaign,50,Batch 0
+REC-100951,User_0951,Operations,2024-04-28,2025-04-28,147.49,21.0,3.5,Yes,High,German,Webinar,51,Batch 1
+REC-100952,User_0952,Finance,2024-05-01,2025-05-01,N/A,22.0,4.0,No,Medium,english,CRM,52,Batch 2
+REC-100953,User_0953,Support,2024-06-02,2025-06-02,152.49,23.0,4.5,Yes,Low,Turkish,LinkedIn,53,Batch 3
+REC-100954,User_0954,Sales,2024-07-03,2025-07-03,154.99,24.0,,Yes,High,Spanish,Email Campaign,54,Batch 4
+REC-100955,User_0955,Engineering,2024-08-04,2025-08-04,157.49,25.0,5.5,Yes,Medium,German,Webinar,55,Batch 5
+REC-100956,User_0956,Marketing,2024-09-05,2025-09-05,159.99,26.0,6.0,No,Low,English,CRM,56,Batch 6
+REC-100957,User_0957,Operations,2024-10-06,2025-10-06,162.49,27.0,6.5,Yes,High,Turkish,LinkedIn,57,Batch 7
+REC-100958,User_0958,Finance,2024-11-07,2025-11-07,164.99,28.0,7.0,Yes,Medium,Spanish,Email Campaign,58,Batch 8
+REC-100959,User_0959,Support,2024-12-08,2025-12-08,167.49,29.0,7.5,Yes,Low,German,Webinar,59,Batch 9
+REC-100960,User_0960,,2024-13-45,unknown,169.99,30.0,0.5,No,High,English,CRM,high,Batch 0
+REC-100961,User_0961,Engineering,2024-02-10,2025-02-10,172.49,31.0,1.0,Yes,Medium,Turkish,LinkedIn,61,Batch 1
+REC-100962,User_0962,Marketing,2024-03-11,2025-03-11,174.99,,1.5,Yes,Medum,Spanish,Email Campaign,62,Batch 2
+REC-100963,User_0963,Operations,2024-04-12,2025-04-12,177.49,33.0,2.0,Yes,High,German,Webinar,63,Batch 3
+REC-100964,User_0964,Finance,2024-05-13,2025-05-13,179.99,34.0,2.5,No,Medium,English,CRM,64,Batch 4
+REC-100965,User_0965,Support,2024-06-14,2025-06-14,182.49,35.0,3.0,Yes,Low,Turkish,LinkedIn,65,Batch 5
+REC-100966,User_0966,Sales,2024-07-15,2025-07-15,$49.99,36.0,3.5,Yes,High,Spanish,Email Campaign,66,Batch 6
+REC-100967,User_0967,Engineering,2024-08-16,2025-08-16,187.49,37.0,4.0,Yes,Medium,German,Webinar,67,Batch 7
+REC-100968,User_0968,Marketing,2024-09-17,2025-09-17,189.99,38.0,4.5,no,Low,English,CRM,68,Batch 8
+REC-100969,User_0969,Operations,2024-10-18,2025-10-18,192.49,39.0,5.0,Yes,High,Turkish,LinkedIn,69,Batch 9
+REC-100970,User_0970,Finance,2024-11-19,2025-11-19,194.99,40.0,5.5,Yes,Medium,Spanish,Email Campaign,70,Batch 0
+REC-100971,User_0971,Support,2024-12-20,2025-12-20,197.49,41.0,6.0,Yes,Low,German,Webinar,71,Batch 1
+REC-100972,User_0972,Sales,2024-01-21,2025-01-21,199.99,42.0,N/A,No,High,English,CM,72,Batch 2
+REC-100973,User_0973,Engineering,2024-02-22,2025-02-22,202.49,43.0,7.0,Yes,Medium,Turkish,LinkedIn,73,Batch 3
+REC-100974,User_0974,Marketing,2024-03-23,2025-03-23,204.99,44.0,7.5,Yes,Low,Spanish,Email Campaign,74,Batch 4
+REC-100975,User_0975,Operations,unknown,2025-04-24,207.49,unknown,0.5,Yes,High,German,Webinar,75,Batch 5
+REC-100976,User_0976,Finance,2024-05-25,2025-05-25,209.99,46.0,1.0,No,Medium,English,CRM,76,Batch 6
+REC-100977,User_0977,Support,2024-06-26,2025-06-26,212.49,47.0,1.5,Yes,Low,Turkish,LinkedIn,77,Batch 7
+REC-100978,User_0978,Sales,2024-07-27,2025-07-27,214.99,48.0,2.0,Yes,High,Spanish,Email Campaign,78,Batch 8
+REC-100979,User_0979,Engineering,2024-08-28,2025-08-28,217.49,49.0,2.5,Yes,Medium,German,Webinar,79,Batch 9
+q0378,User_0980,Marketing,2024-09-01,unknown,free,50.0,3.0,No,Low,urkish,CRM,80,Batch 0
+REC-100981,User_0981,Operations,2024-10-02,2025-10-02,222.49,51.0,3.5,Yes,High,Turkish,LinkedIn,81,Batch 1
+REC-100982,User_0982,Finance,2024-11-03,2025-11-03,224.99,52.0,4.0,Yes,Medium,Spanish,Email Campaign,82,Batch 2
+REC-100983,User_0983,Support,2024-12-04,2025-12-04,227.49,53.0,4.5,Yes,Low,German,Webinar,83,Batch 3
+REC-100984,User_0984,sales,2024-01-05,2025-01-05,229.99,54.0,5.0,No,High,English,CRM,84,Batch 4
+REC-100985,User_0985,Engineering,2024-02-06,2025-02-06,232.49,55.0,5.5,Yes,Medium,Turkish,LinkedIn,85,Batch 5
+REC-100986,User_0986,Marketing,2024-03-07,2025-03-07,234.99,56.0,6.0,Yes,Low,Spanish,Email Campaign,86,Batch 6
+REC-100987,User_0987,Operations,2024-04-08,2025-04-08,237.49,57.0,6.5,Yes,High,German,Webinar,87,Batch 7
+REC-100988,User_0988,Finance,2024-05-09,2025-05-09,239.99,20%,7.0,No,Medum,English,CRM,88,Batch 8
+REC-100989,User_0989,Support,2024-06-10,2025-06-10,242.49,59.0,7.5,Yes,Low,Turkish,LinkedIn,89,Batch 9
+REC-100990,User_0990,Sales,04/15/2024,2025-07-11,244.99,60.0,two,no,High,Spanish,Email Campaign,TBD,Batch 0
+REC-100991,User_0991,Engineering,2024-08-12,2025-08-12,247.49,61.0,1.0,Yes,Medium,German,Webinar,91,Batch 1
+REC-100992,User_0992,Marketing,2024-09-13,2025-09-13,249.99,62.0,1.5,No,Low,English,CRM,92,Batch 2
+REC-100993,User_0993,Operations,2024-10-14,2025-10-14,252.49,63.0,2.0,Yes,High,Turkish,LinkedIn,93,Batch 3
+REC-100994,User_0994,Finance,2024-11-15,2025-11-15,,64.0,2.5,Yes,Medium,Spanish,Email Campaign,94,Batch 4
+REC-100995,User_0995,Support,2024-12-16,2025-12-16,257.49,65.0,3.0,Yes,Low,German,Webinar,95,Batch 5
+REC-100996,User_0996,Sales,2024-01-17,2025-01-17,259.99,66.0,3.5,No,High,English,CRM,96,Batch 6
+REC-100997,User_0997,Engineering,2024-02-18,2025-02-18,262.49,67.0,4.0,Yes,Medium,Turkish,LinkedIn,97,Batch 7
+REC-100998,User_0998,Marketing,2024-03-19,2025-03-19,264.99,68.0,4.5,Yes,Low,Spanish,Email Campaign,98,Batch 8
+REC-100999,User_0999,Operations,2024-04-20,2025-04-20,267.49,69.0,5.0,Yes,High,German,Linkein,99,Batch 9
+REC-101000,User_1000,Finance,2024-05-21,unknown,19.99,70.0,5.5,No,Medium,English,CRM,50,Batch 0
+REC-101001,User_1001,Support,2024-06-22,2025-06-22,22.49,15%,6.0,Yes,Low,Turkish,LinkedIn,51,Batch 1
+REC-101002,User_1002,Sales,2024-07-23,2025-07-23,24.99,72.0,6.5,Yes,High,Spanish,Email Campaign,52,Batch 2
+REC-101003,User_1003,Engineering,2024-08-24,2025-08-24,27.49,73.0,7.0,Yes,Medium,German,Webinar,53,Batch 3
+REC-101004,User_1004,Marketing,2024-09-25,2025-09-25,29.99,74.0,7.5,No,Low,English,CRM,54,Batch 4
+REC-101005,User_1005,Operations,unknown,2025-10-26,32.49,75.0,0.5,Yes,High,Turkish,LinkedIn,55,Batch 5
+REC-101006,User_1006,Finance,2024-11-27,2025-11-27,34.99,76.0,1.0,Yes,Medium,Spanish,Email Campaign,56,Batch 6
+REC-101007,User_1007,Support,2024-12-28,2025-12-28,37.49,77.0,1.5,Yes,Low,German,Webinar,57,Batch 7
+REC-101008,User_1008,Enginering,2024-01-01,2025-01-01,,78.0,-,No,High,TURKISH,CRM,58,Batch 8
+REC-101009,User_1009,Engineering,2024-02-02,2025-02-02,42.49,79.0,2.5,Yes,Medium,Turkish,LinkedIn,59,Batch 9
+REC-101010,User_1010,Marketing,2024-03-03,2025-03-03,44.99,80.0,3.0,Yes,Low,Spanish,Email Campaign,60,Batch 0
+REC-101011,User_1011,Operations,2024-04-04,2025-04-04,47.49,81.0,3.5,Yes,High,German,Webinar,61,Batch 1
+REC-101012,User_1012,Finance,2024-05-05,2025-05-05,49.99,82.0,4.0,unknown,Medium,English,CRM,62,Batch 2
+REC-101013,User_1013,Support,2024-06-06,2025-06-06,52.49,83.0,4.5,Yes,Low,Turkish,LinkedIn,63,Batch 3
+REC-101014,User_1014,Sales,2024-07-07,2025-07-07,54.99,unknown,5.0,Yes,high,Spanish,Email Campaign,64,Batch 4
+q0378,User_1015,Engineering,2024-08-08,2025-08-08,57.49,85.0,5.5,Yes,Medium,German,Webinar,65,Batch 5
+REC-101016,User_1016,Marketing,2024-09-09,2025-09-09,59.99,86.0,6.0,No,Low,English,CRM,66,Batch 6
+REC-101017,User_1017,Operations,2024-10-10,2025-10-10,62.49,87.0,6.5,Yes,High,Turkish,LinkedIn,67,Batch 7
+REC-101018,User_1018,Finance,2024-11-11,2025-11-11,64.99,88.0,7.0,Yes,Medium,Spanish,Email Campaign,68,Batch 8
+REC-101019,User_1019,Support,2024-12-12,2025-12-12,67.49,89.0,7.5,Yes,Low,German,Webinar,69,Batch 9
+REC-101020,User_1020,Sales,TBD,invalid_dt,69.99,5.0,0.5,No,High,English,CRM,#N/A,Batch 0
+REC-101021,User_1021,Engineering,2024-02-14,2025-02-14,72.49,6.0,1.0,Yes,Medium,Turkish,LinkedIn,71,Batch 1
+REC-101022,User_1022,Marketing,2024-03-15,2025-03-15,free,7.0,1.5,Yes,Low,Spanish,Email Campaign,72,Batch 2
+REC-101023,User_1023,Operations,2024-04-16,2025-04-16,77.49,8.0,2.0,Yes,High,German,Webinar,73,Batch 3
+REC-101024,User_1024,Finance,2024-05-17,2025-05-17,79.99,9.0,2.5,No,Medium,English,CRM,74,Batch 4
+REC-101025,User_1025,Support,2024-06-18,2025-06-18,82.49,10.0,3.0,Yes,Low,Turkish,LinkedIn,75,Batch 5
+REC-101026,User_1026,Sales,2024-07-19,2025-07-19,84.99,11.0,-,Yes,High,Spanish,RM,76,Batch 6
+REC-101027,User_1027,Engineering,2024-08-20,2025-08-20,87.49,,4.0,Yes,Medium,German,Webinar,77,Batch 7
+REC-101028,User_1028,Marketing,2024-09-21,2025-09-21,89.99,13.0,4.5,No,Low,English,CRM,78,Batch 8
+REC-101029,User_1029,Operations,2024-10-22,2025-10-22,92.49,14.0,5.0,Yes,High,Turkish,LinkedIn,79,Batch 9
+REC-101030,User_1030,Finance,2024-11-23,2025-11-23,94.99,15.0,5.5,Yes,Medium,Spanish,Email Campaign,80,Batch 0
+REC-101031,User_1031,Support,2024-12-24,2025-12-24,97.49,16.0,6.0,Yes,Low,German,Webinar,81,Batch 1
+REC-101032,User_1032,sales,2024-01-25,2025-01-25,99.99,17.0,6.5,No,High,English,CRM,82,Batch 2
+REC-101033,User_1033,Engineering,2024-02-26,2025-02-26,102.49,18.0,7.0,Yes,Medium,Turkish,LinkedIn,83,Batch 3
+REC-101034,User_1034,Marketing,2024-03-27,2025-03-27,104.99,19.0,7.5,no,Low,Spanish,Email Campaign,84,Batch 4
+REC-101035,User_1035,Operations,TBD,2025-04-28,107.49,20.0,0.5,Yes,High,German,Webinar,85,Batch 5
+REC-101036,User_1036,Finance,2024-05-01,2025-05-01,error,21.0,1.0,No,Medium,Englsh,CRM,86,Batch 6
+REC-101037,User_1037,Support,2024-06-02,2025-06-02,112.49,22.0,1.5,Yes,Low,Turkish,LinkedIn,87,Batch 7
+REC-101038,User_1038,Sales,2024-07-03,2025-07-03,114.99,23.0,2.0,Yes,High,Spanish,Email Campaign,88,Batch 8
+REC-101039,User_1039,Engineering,2024-08-04,2025-08-04,117.49,24.0,2.5,Yes,Medium,German,Webinar,89,Batch 9
+REC-101040,User_1040,Marketing,2024-09-05,invalid_dt,119.99,,3.0,No, Low ,English,CRM,90,Batch 0
+REC-101041,User_1041,Operations,2024-10-06,2025-10-06,122.49,26.0,3.5,Yes,High,Turkish,LinkedIn,91,Batch 1
+REC-101042,User_1042,Finance,2024-11-07,2025-11-07,124.99,27.0,4.0,Yes,Medium,Spanish,Email Campaign,92,Batch 2
+REC-101043,User_1043,Support,2024-12-08,2025-12-08,127.49,28.0,4.5,Yes,Low,German,Webinar,93,Batch 3
+REC-101044,User_1044,Sales,2024-01-09,2025-01-09,129.99,29.0,-,No,High,English,CRM,94,Batch 4
+REC-101045,User_1045,Engineering,2024-02-10,2025-02-10,132.49,30.0,5.5,Yes,Medium,Turkish,LinkedIn,95,Batch 5
+REC-101046,User_1046,Marketing,2024-03-11,2025-03-11,134.99,31.0,6.0,Yes,Low,Spanish,Email Campaign,96,Batch 6
+REC-101047,User_1047,Operations,2024-04-12,2025-04-12,137.49,32.0,6.5,Yes,High,German,Webinar,97,Batch 7
+REC-101048,User_1048,Finance,2024-05-13,2025-05-13,139.99,33.0,7.0,No,Medium,English,CRM,98,Batch 8
+REC-101049,User_1049,Support,2024-06-14,2025-06-14,142.49,34.0,7.5,Yes,Low,Turkish,LinkedIn,99,Batch 9
+1000001,User_1050,Sales,TBD,2025-07-15,free,35.0,0.5,Yes,High,Spanish,Email Campaign,,Batch 0
+REC-101051,User_1051,Engineering,2024-08-16,2025-08-16,147.49,36.0,1.0,Yes,Medium,German,Webinar,51,Batch 1
+REC-101052,User_1052,Marketing,2024-09-17,2025-09-17,149.99,37.0,1.5,No,Low,English,CRM,52,Batch 2
+REC-101053,User_1053,Operations,2024-10-18,2025-10-18,152.49,20%,2.0,Yes,High,Turkish,Linkein,53,Batch 3
+REC-101054,User_1054,Finance,2024-11-19,2025-11-19,154.99,39.0,2.5,Yes,Medium,Spanish,Email Campaign,54,Batch 4
+REC-101055,User_1055,Support,2024-12-20,2025-12-20,157.49,40.0,3.0,Yes,Low,German,Webinar,55,Batch 5
+REC-101056,User_1056,,2024-01-21,2025-01-21,159.99,41.0,3.5,no,High,English,CRM,56,Batch 6
+REC-101057,User_1057,Engineering,2024-02-22,2025-02-22,162.49,42.0,4.0,Yes,Medium,Turkish,LinkedIn,57,Batch 7
+REC-101058,User_1058,Marketing,2024-03-23,2025-03-23,164.99,43.0,4.5,Yes,Low,Spanish,Email Campaign,58,Batch 8
+REC-101059,User_1059,Operations,2024-04-24,2025-04-24,167.49,44.0,5.0,Yes,High,German,Webinar,59,Batch 9
+REC-101060,User_1060,Finance,2024-05-25,05/20/2025,169.99,45.0,5.5,No,Medium,English,CRM,60,Batch 0
+REC-101061,User_1061,Support,2024-06-26,2025-06-26,172.49,46.0,6.0,Yes,Low,Turkish,LinkedIn,61,Batch 1
+REC-101062,User_1062,Sales,2024-07-27,2025-07-27,174.99,47.0,two,Yes,High,Spanish,Email Campaign,62,Batch 2
+REC-101063,User_1063,Engineering,2024-08-28,2025-08-28,177.49,48.0,7.0,Yes,Medium,German,Webinar,63,Batch 3
+REC-101064,User_1064,Marketing,2024-09-01,2025-09-01,N/A,49.0,7.5,No,Low,TURKISH,CRM,64,Batch 4
+REC-101065,User_1065,Operations,unknown,2025-10-02,182.49,50.0,0.5,Yes,High,Turkish,LinkedIn,65,Batch 5
+REC-101066,User_1066,Finance,2024-11-03,2025-11-03,184.99,unknown,1.0,Yes, Low ,Spanish,Email Campaign,66,Batch 6
+REC-101067,User_1067,Support,2024-12-04,2025-12-04,187.49,52.0,1.5,Yes,Low,German,Webinar,67,Batch 7
+REC-101068,User_1068,Sales,2024-01-05,2025-01-05,189.99,53.0,2.0,No,High,English,CRM,68,Batch 8
+REC-101069,User_1069,Engineering,2024-02-06,2025-02-06,192.49,54.0,2.5,Yes,Medium,Turkish,LinkedIn,69,Batch 9
+REC-101070,User_1070,Marketing,2024-03-07,2025-03-07,194.99,55.0,3.0,Yes,Low,Spanish,Email Campaign,70,Batch 0
+REC-101071,User_1071,Operations,2024-04-08,2025-04-08,197.49,56.0,3.5,Yes,High,German,Webinar,71,Batch 1
+REC-101072,User_1072,Finance,2024-05-09,2025-05-09,199.99,57.0,4.0,No,Medium,English,CRM,72,Batch 2
+REC-101073,User_1073,Support,2024-06-10,2025-06-10,202.49,58.0,4.5,Yes,Low,Turkish,LinkedIn,73,Batch 3
+REC-101074,User_1074,Sales,2024-07-11,2025-07-11,204.99,59.0,5.0,Yes,High,Spanish,Email Campaign,74,Batch 4
+REC-101075,User_1075,Engineering,2024-08-12,2025-08-12,207.49,60.0,5.5,Yes,Medium,German,Webinar,75,Batch 5
+REC-101076,User_1076,Marketing,2024-09-13,2025-09-13,209.99,61.0,6.0,No,Low,English,CRM,76,Batch 6
+REC-101077,User_1077,Operations,2024-10-14,2025-10-14,212.49,62.0,6.5,Yes,High,Turkish,LinkedIn,77,Batch 7
+REC-101078,User_1078,Finance,2024-11-15,2025-11-15,,63.0,7.0,YES,Medium,Spanish,Email Campaign,78,Batch 8
+REC-101079,User_1079,Support,2024-12-16,2025-12-16,217.49,,7.5,Yes,Low,German,Webinar,79,Batch 9
+REC-101080,User_1080,  Marketing ,04/15/2024,unknown,219.99,65.0,,No,High,English,crm,#N/A,Batch 0
+REC-101081,User_1081,Engineering,2024-02-18,2025-02-18,222.49,66.0,1.0,Yes,Medium,Turkish,LinkedIn,81,Batch 1
+REC-101082,User_1082,Marketing,2024-03-19,2025-03-19,224.99,67.0,1.5,Yes,Low,Spanish,Email Campaign,82,Batch 2
+REC-101083,User_1083,Operations,2024-04-20,2025-04-20,227.49,68.0,2.0,Yes,High,German,Webinar,83,Batch 3
+REC-101084,User_1084,Finance,2024-05-21,2025-05-21,229.99,69.0,2.5,No,Medium,English,CRM,84,Batch 4
+1000001,User_1085,Support,2024-06-22,2025-06-22,232.49,70.0,3.0,Yes,Low,Turkish,LinkedIn,85,Batch 5
+REC-101086,User_1086,Sales,2024-07-23,2025-07-23,234.99,71.0,3.5,Yes,High,Spanish,Email Campaign,86,Batch 6
+REC-101087,User_1087,Engineering,2024-08-24,2025-08-24,237.49,72.0,4.0,Yes,Medium,German,Webinar,87,Batch 7
+REC-101088,User_1088,Marketing,2024-09-25,2025-09-25,239.99,73.0,4.5,No,Low,English,CRM,88,Batch 8
+REC-101089,User_1089,Operations,2024-10-26,2025-10-26,242.49,74.0,5.0,Yes,High,Turkish,LinkedIn,89,Batch 9
+REC-101090,User_1090,Finance,2024-11-27,2025-11-27,244.99,75.0,5.5,Yes,Medium,Spanish,Email Campaign,90,Batch 0
+REC-101091,User_1091,Support,2024-12-28,2025-12-28,247.49,76.0,6.0,Yes,Low,German,Webinar,91,Batch 1
+REC-101092,User_1092,Sales,2024-01-01,2025-01-01,error,unknown,6.5,No,high,Englsh,CRM,92,Batch 2
+REC-101093,User_1093,Engineering,2024-02-02,2025-02-02,252.49,78.0,7.0,Yes,Medium,Turkish,LinkedIn,93,Batch 3
+REC-101094,User_1094,Marketing,2024-03-03,2025-03-03,254.99,79.0,7.5,Yes,Low,Spanish,Email Campaign,94,Batch 4
+REC-101095,User_1095,Operations,04/15/2024,2025-04-04,257.49,80.0,0.5,Yes,High,German,Webinar,95,Batch 5
+REC-101096,User_1096,Finance,2024-05-05,2025-05-05,259.99,81.0,1.0,No,Medium,English,CRM,96,Batch 6
+REC-101097,User_1097,Support,2024-06-06,2025-06-06,262.49,82.0,1.5,Yes,Low,Turkish,LinkedIn,97,Batch 7
+REC-101098,User_1098,Sales,2024-07-07,2025-07-07,264.99,83.0,N/A,Yes,High,Spanish,Email Campaign,98,Batch 8
+REC-101099,User_1099,Engineering,2024-08-08,2025-08-08,267.49,84.0,2.5,Yes,Medium,German,Webinar,99,Batch 9
+REC-101100,User_1100,Marketing,2024-09-09,unknown,19.99,85.0,3.0,maybe,Low,English,CRM,50,Batch 0
+REC-101101,User_1101,Operations,2024-10-10,2025-10-10,22.49,86.0,3.5,Yes,High,Turkish,LinkedIn,51,Batch 1
+REC-101102,User_1102,Finance,2024-11-11,2025-11-11,24.99,87.0,4.0,Yes,Medium,Spanish,Email Campaign,52,Batch 2
+REC-101103,User_1103,Support,2024-12-12,2025-12-12,27.49,88.0,4.5,Yes,Low,German,Webinar,53,Batch 3
+REC-101104,User_1104,  Marketing ,2024-01-13,2025-01-13,29.99,89.0,5.0,No,High,English,CRM,54,Batch 4
+REC-101105,User_1105,Engineering,2024-02-14,2025-02-14,32.49,20%,5.5,Yes,Medium,Turkish,LinkedIn,55,Batch 5
+REC-101106,User_1106,Marketing,2024-03-15,2025-03-15,N/A,6.0,6.0,Yes,Low,Spanish,Email Campaign,56,Batch 6
+REC-101107,User_1107,Operations,2024-04-16,2025-04-16,37.49,7.0,6.5,Yes,High,German,CM,57,Batch 7
+REC-101108,User_1108,Finance,2024-05-17,2025-05-17,39.99,8.0,7.0,No,Medium,English,CRM,58,Batch 8
+REC-101109,User_1109,Support,2024-06-18,2025-06-18,42.49,9.0,7.5,Yes,Low,Turkish,LinkedIn,59,Batch 9
+REC-101110,User_1110,Sales,unknown,2025-07-19,44.99,10.0,0.5,Yes,High,Spanish,Email Campaign,high,Batch 0
+REC-101111,User_1111,Engineering,2024-08-20,2025-08-20,47.49,11.0,1.0,Yes,Medium,German,Webinar,61,Batch 1
+REC-101112,User_1112,Marketing,2024-09-21,2025-09-21,49.99,12.0,1.5,No,Low,English,CRM,62,Batch 2
+REC-101113,User_1113,Operations,2024-10-22,2025-10-22,52.49,13.0,2.0,Yes,High,Turkish,LinkedIn,63,Batch 3
+REC-101114,User_1114,Finance,2024-11-23,2025-11-23,54.99,14.0,2.5,Yes,Medium,Spanish,Email Campaign,64,Batch 4
+REC-101115,User_1115,Support,2024-12-24,2025-12-24,57.49,15.0,3.0,Yes,Low,German,Webinar,65,Batch 5
+REC-101116,User_1116,Sales,2024-01-25,2025-01-25,59.99,16.0,N/A,No,High,English,CRM,66,Batch 6
+REC-101117,User_1117,Engineering,2024-02-26,2025-02-26,62.49,17.0,4.0,Yes,Medium,Turkish,LinkedIn,67,Batch 7
+REC-101118,User_1118,Marketing,2024-03-27,2025-03-27,64.99,,4.5,Yes,high,Spanish,Email Campaign,68,Batch 8
+REC-101119,User_1119,Operations,2024-04-28,2025-04-28,67.49,19.0,5.0,Yes,High,German,Webinar,69,Batch 9
+BAD,User_1120,Finance,2024-05-01,,error,20.0,5.5,No,Medium,english,CRM,70,Batch 0
+REC-101121,User_1121,Support,2024-06-02,2025-06-02,72.49,21.0,6.0,Yes,Low,Turkish,LinkedIn,71,Batch 1
+REC-101122,User_1122,Sales,2024-07-03,2025-07-03,74.99,22.0,6.5,maybe,High,Spanish,Email Campaign,72,Batch 2
+REC-101123,User_1123,Engineering,2024-08-04,2025-08-04,77.49,23.0,7.0,Yes,Medium,German,Webinar,73,Batch 3
+REC-101124,User_1124,Marketing,2024-09-05,2025-09-05,79.99,24.0,7.5,No,Low,English,CRM,74,Batch 4
+REC-101125,User_1125,Operations,04/15/2024,2025-10-06,82.49,25.0,0.5,Yes,High,Turkish,LinkedIn,75,Batch 5
+REC-101126,User_1126,Finance,2024-11-07,2025-11-07,84.99,26.0,1.0,Yes,Medium,Spanish,Email Campaign,76,Batch 6
+REC-101127,User_1127,Support,2024-12-08,2025-12-08,87.49,27.0,1.5,Yes,Low,German,Webinar,77,Batch 7
+REC-101128,User_1128,SALES,2024-01-09,2025-01-09,89.99,28.0,2.0,No,High,English,CRM,78,Batch 8
+REC-101129,User_1129,Engineering,2024-02-10,2025-02-10,92.49,29.0,2.5,Yes,Medium,Turkish,LinkedIn,79,Batch 9
+REC-101130,User_1130,Marketing,2024-03-11,2025-03-11,94.99,30.0,3.0,Yes,Low,Spanish,Email Campaign,80,Batch 0
+REC-101131,User_1131,Operations,2024-04-12,2025-04-12,97.49,unknown,3.5,Yes,High,German,Webinar,81,Batch 1
+REC-101132,User_1132,Finance,2024-05-13,2025-05-13,99.99,32.0,4.0,No,Medium,English,CRM,82,Batch 2
+REC-101133,User_1133,Support,2024-06-14,2025-06-14,102.49,33.0,4.5,Yes,Low,Turkish,LinkedIn,83,Batch 3
+REC-101134,User_1134,Sales,2024-07-15,2025-07-15,free,34.0,-,Yes,High,Spanish,,84,Batch 4
+REC-101135,User_1135,Engineering,2024-08-16,2025-08-16,107.49,35.0,5.5,Yes,Medium,German,Webinar,85,Batch 5
+REC-101136,User_1136,Marketing,2024-09-17,2025-09-17,109.99,36.0,6.0,No,Low,English,CRM,86,Batch 6
+REC-101137,User_1137,Operations,2024-10-18,2025-10-18,112.49,37.0,6.5,Yes,High,Turkish,LinkedIn,87,Batch 7
+REC-101138,User_1138,Finance,2024-11-19,2025-11-19,114.99,38.0,7.0,Yes,Medium,Spanish,Email Campaign,88,Batch 8
+REC-101139,User_1139,Support,2024-12-20,2025-12-20,117.49,39.0,7.5,Yes,Low,German,Webinar,89,Batch 9
+REC-101140,User_1140,Sales,TBD,,119.99,40.0,0.5,No,High,English,CRM,high,Batch 0
+REC-101141,User_1141,Engineering,2024-02-22,2025-02-22,122.49,41.0,1.0,Yes,Medium,Turkish,LinkedIn,91,Batch 1
+REC-101142,User_1142,Marketing,2024-03-23,2025-03-23,124.99,42.0,1.5,Yes,Low,Spanish,Email Campaign,92,Batch 2
+REC-101143,User_1143,Operations,2024-04-24,2025-04-24,127.49,43.0,2.0,Yes,High,German,Webinar,93,Batch 3
+REC-101144,User_1144,Finance,2024-05-25,2025-05-25,129.99,unknown,2.5,YES,Medum,English,CRM,94,Batch 4
+REC-101145,User_1145,Support,2024-06-26,2025-06-26,132.49,45.0,3.0,Yes,Low,Turkish,LinkedIn,95,Batch 5
+REC-101146,User_1146,Sales,2024-07-27,2025-07-27,134.99,46.0,3.5,Yes,High,Spanish,Email Campaign,96,Batch 6
+REC-101147,User_1147,Engineering,2024-08-28,2025-08-28,137.49,47.0,4.0,Yes,Medium,German,Webinar,97,Batch 7
+REC-101148,User_1148,Marketing,2024-09-01,2025-09-01,$49.99,48.0,4.5,No,Low,TURKISH,CRM,98,Batch 8
+REC-101149,User_1149,Operations,2024-10-02,2025-10-02,142.49,49.0,5.0,Yes,High,Turkish,LinkedIn,99,Batch 9
+REC-101150,User_1150,Finance,2024-11-03,2025-11-03,144.99,50.0,5.5,Yes,Medium,Spanish,Email Campaign,50,Batch 0
+REC-101151,User_1151,Support,2024-12-04,2025-12-04,147.49,51.0,6.0,Yes,Low,German,Webinar,51,Batch 1
+REC-101152,User_1152,Enginering,2024-01-05,2025-01-05,149.99,52.0,-,No,High,English,CRM,52,Batch 2
+REC-101153,User_1153,Engineering,2024-02-06,2025-02-06,152.49,53.0,7.0,Yes,Medium,Turkish,LinkedIn,53,Batch 3
+REC-101154,User_1154,Marketing,2024-03-07,2025-03-07,154.99,54.0,7.5,Yes,Low,Spanish,Email Campaign,54,Batch 4
+BAD,User_1155,Operations,TBD,2025-04-08,157.49,55.0,0.5,Yes,High,German,Webinar,55,Batch 5
+REC-101156,User_1156,Finance,2024-05-09,2025-05-09,159.99,56.0,1.0,No,Medium,English,CRM,56,Batch 6
+REC-101157,User_1157,Support,2024-06-10,2025-06-10,162.49,,1.5,Yes,Low,Turkish,LinkedIn,57,Batch 7
+REC-101158,User_1158,Sales,2024-07-11,2025-07-11,164.99,58.0,2.0,Yes,High,Spanish,Email Campaign,58,Batch 8
+REC-101159,User_1159,Engineering,2024-08-12,2025-08-12,167.49,59.0,2.5,Yes,Medium,German,Webinar,59,Batch 9
+REC-101160,User_1160,Marketing,2024-09-13,05/20/2025,169.99,60.0,3.0,No,Low,English,CRM,60,Batch 0
+REC-101161,User_1161,Operations,2024-10-14,2025-10-14,172.49,61.0,3.5,Yes,High,Turkish,crm,61,Batch 1
+REC-101162,User_1162,Finance,2024-11-15,2025-11-15,error,62.0,4.0,Yes,Medium,Spanish,Email Campaign,62,Batch 2
+REC-101163,User_1163,Support,2024-12-16,2025-12-16,177.49,63.0,4.5,Yes,Low,German,Webinar,63,Batch 3
+REC-101164,User_1164,Sales,2024-01-17,2025-01-17,179.99,64.0,5.0,No,High,English,CRM,64,Batch 4
+REC-101165,User_1165,Engineering,2024-02-18,2025-02-18,182.49,65.0,5.5,Yes,Medium,Turkish,LinkedIn,65,Batch 5
+REC-101166,User_1166,Marketing,2024-03-19,2025-03-19,184.99,66.0,6.0,,Low,Spanish,Email Campaign,66,Batch 6
+REC-101167,User_1167,Operations,2024-04-20,2025-04-20,187.49,67.0,6.5,Yes,High,German,Webinar,67,Batch 7
+REC-101168,User_1168,Finance,2024-05-21,2025-05-21,189.99,68.0,7.0,No,Medium,English,CRM,68,Batch 8
+REC-101169,User_1169,Support,2024-06-22,2025-06-22,192.49,69.0,7.5,Yes,Low,Turkish,LinkedIn,69,Batch 9
+REC-101170,User_1170,Sales,TBD,2025-07-23,194.99,20%,-,Yes,high,Spanish,Email Campaign,,Batch 0
+REC-101171,User_1171,Engineering,2024-08-24,2025-08-24,197.49,71.0,1.0,Yes,Medium,German,Webinar,71,Batch 1
+REC-101172,User_1172,Marketing,2024-09-25,2025-09-25,199.99,72.0,1.5,No,Low,English,CRM,72,Batch 2
+REC-101173,User_1173,Operations,2024-10-26,2025-10-26,202.49,73.0,2.0,Yes,High,Turkish,LinkedIn,73,Batch 3
+REC-101174,User_1174,Finance,2024-11-27,2025-11-27,204.99,74.0,2.5,Yes,Medium,Spanish,Email Campaign,74,Batch 4
+REC-101175,User_1175,Support,2024-12-28,2025-12-28,207.49,75.0,3.0,Yes,Low,German,Webinar,75,Batch 5
+REC-101176,User_1176,SALES,2024-01-01,2025-01-01,error,76.0,3.5,No,High,english,CRM,76,Batch 6
+REC-101177,User_1177,Engineering,2024-02-02,2025-02-02,212.49,77.0,4.0,Yes,Medium,Turkish,LinkedIn,77,Batch 7
+REC-101178,User_1178,Marketing,2024-03-03,2025-03-03,214.99,78.0,4.5,Yes,Low,Spanish,Email Campaign,78,Batch 8
+REC-101179,User_1179,Operations,2024-04-04,2025-04-04,217.49,79.0,5.0,Yes,High,German,Webinar,79,Batch 9
+REC-101180,User_1180,Finance,2024-05-05,invalid_dt,219.99,80.0,5.5,No,Medium,English,CRM,80,Batch 0
+REC-101181,User_1181,Support,2024-06-06,2025-06-06,222.49,81.0,6.0,Yes,Low,Turkish,LinkedIn,81,Batch 1
+REC-101182,User_1182,Sales,2024-07-07,2025-07-07,224.99,82.0,6.5,Yes,High,Spanish,Email Campaign,82,Batch 2
+REC-101183,User_1183,Engineering,2024-08-08,2025-08-08,227.49,15%,7.0,Yes,Medium,German,Webinar,83,Batch 3
+REC-101184,User_1184,Marketing,2024-09-09,2025-09-09,229.99,84.0,7.5,No,Low,English,CRM,84,Batch 4
+REC-101185,User_1185,Operations,TBD,2025-10-10,232.49,85.0,0.5,Yes,High,Turkish,LinkedIn,85,Batch 5
+REC-101186,User_1186,Finance,2024-11-11,2025-11-11,234.99,86.0,1.0,Yes,Medium,Spanish,Email Campaign,86,Batch 6
+REC-101187,User_1187,Support,2024-12-12,2025-12-12,237.49,87.0,1.5,Yes,Low,German,Webinar,87,Batch 7
+REC-101188,User_1188,Sales,2024-01-13,2025-01-13,239.99,88.0,,YES,High,English,crm,88,Batch 8
+REC-101189,User_1189,Engineering,2024-02-14,2025-02-14,242.49,89.0,2.5,Yes,Medium,Turkish,LinkedIn,89,Batch 9
+BAD,User_1190,Marketing,2024-03-15,2025-03-15,N/A,5.0,3.0,Yes,Low,Spanish,Email Campaign,90,Batch 0
+REC-101191,User_1191,Operations,2024-04-16,2025-04-16,247.49,6.0,3.5,Yes,High,German,Webinar,91,Batch 1
+REC-101192,User_1192,Finance,2024-05-17,2025-05-17,249.99,7.0,4.0,No,Medium,English,CRM,92,Batch 2
+REC-101193,User_1193,Support,2024-06-18,2025-06-18,252.49,8.0,4.5,Yes,Low,Turkish,LinkedIn,93,Batch 3
+REC-101194,User_1194,Sales,2024-07-19,2025-07-19,254.99,9.0,5.0,Yes,High,Spanish,Email Campaign,94,Batch 4
+REC-101195,User_1195,Engineering,2024-08-20,2025-08-20,257.49,10.0,5.5,Yes,Medium,German,Webinar,95,Batch 5
+REC-101196,User_1196,Marketing,2024-09-21,2025-09-21,259.99,20%,6.0,No,HIGH,English,CRM,96,Batch 6
+REC-101197,User_1197,Operations,2024-10-22,2025-10-22,262.49,12.0,6.5,Yes,High,Turkish,LinkedIn,97,Batch 7
+REC-101198,User_1198,Finance,2024-11-23,2025-11-23,264.99,13.0,7.0,Yes,Medium,Spanish,Email Campaign,98,Batch 8
+REC-101199,User_1199,Support,2024-12-24,2025-12-24,267.49,14.0,7.5,Yes,Low,German,Webinar,99,Batch 9
+REC-101200,User_1200,SALES,not-a-date,,19.99,15.0,0.5,No,High,English,CRM,#N/A,Batch 0
+REC-101201,User_1201,Engineering,2024-02-26,2025-02-26,22.49,16.0,1.0,Yes,Medium,Turkish,LinkedIn,51,Batch 1
+REC-101202,User_1202,Marketing,2024-03-27,2025-03-27,24.99,17.0,1.5,Yes,Low,Spanish,Email Campaign,52,Batch 2
+REC-101203,User_1203,Operations,2024-04-28,2025-04-28,27.49,18.0,2.0,Yes,High,German,Webinar,53,Batch 3
+REC-101204,User_1204,Finance,2024-05-01,2025-05-01,N/A,19.0,2.5,No,Medium,Trkish,CRM,54,Batch 4
+REC-101205,User_1205,Support,2024-06-02,2025-06-02,32.49,20.0,3.0,Yes,Low,Turkish,LinkedIn,55,Batch 5
+REC-101206,User_1206,Sales,2024-07-03,2025-07-03,34.99,21.0,two,Yes,High,Spanish,Email Campaign,56,Batch 6
+REC-101207,User_1207,Engineering,2024-08-04,2025-08-04,37.49,22.0,4.0,Yes,Medium,German,Webinar,57,Batch 7
+REC-101208,User_1208,Marketing,2024-09-05,2025-09-05,39.99,23.0,4.5,No,Low,English,CRM,58,Batch 8
+REC-101209,User_1209,Operations,2024-10-06,2025-10-06,42.49,unknown,5.0,Yes,High,Turkish,LinkedIn,59,Batch 9
+REC-101210,User_1210,Finance,2024-11-07,2025-11-07,44.99,25.0,5.5,maybe,Medium,Spanish,Email Campaign,60,Batch 0
+REC-101211,User_1211,Support,2024-12-08,2025-12-08,47.49,26.0,6.0,Yes,Low,German,Webinar,61,Batch 1
+REC-101212,User_1212,Sales,2024-01-09,2025-01-09,49.99,27.0,6.5,No,High,English,CRM,62,Batch 2
+REC-101213,User_1213,Engineering,2024-02-10,2025-02-10,52.49,28.0,7.0,Yes,Medium,Turkish,LinkedIn,63,Batch 3
+REC-101214,User_1214,Marketing,2024-03-11,2025-03-11,54.99,29.0,7.5,Yes,Low,Spanish,Email Campaign,64,Batch 4
+REC-101215,User_1215,Operations,2024-13-45,2025-04-12,57.49,30.0,0.5,Yes,High,German,CM,65,Batch 5
+REC-101216,User_1216,Finance,2024-05-13,2025-05-13,59.99,31.0,1.0,No,Medium,English,CRM,66,Batch 6
+REC-101217,User_1217,Support,2024-06-14,2025-06-14,62.49,32.0,1.5,Yes,Low,Turkish,LinkedIn,67,Batch 7
+REC-101218,User_1218,Sales,2024-07-15,2025-07-15,$49.99,33.0,2.0,Yes,High,Spanish,Email Campaign,68,Batch 8
+REC-101219,User_1219,Engineering,2024-08-16,2025-08-16,67.49,34.0,2.5,Yes,Medium,German,Webinar,69,Batch 9
+REC-101220,User_1220,Marketing,2024-09-17,invalid_dt,69.99,35.0,3.0,No,Low,English,CRM,70,Batch 0
+REC-101221,User_1221,Operations,2024-10-18,2025-10-18,72.49,36.0,3.5,Yes,High,Turkish,LinkedIn,71,Batch 1
+REC-101222,User_1222,Finance,2024-11-19,2025-11-19,74.99,15%,4.0,Yes,HIGH,Spanish,Email Campaign,72,Batch 2
+REC-101223,User_1223,Support,2024-12-20,2025-12-20,77.49,38.0,4.5,Yes,Low,German,Webinar,73,Batch 3
+REC-101224,User_1224,,2024-01-21,2025-01-21,79.99,39.0,N/A,No,High,English,CRM,74,Batch 4
+q0378,User_1225,Engineering,2024-02-22,2025-02-22,82.49,40.0,5.5,Yes,Medium,Turkish,LinkedIn,75,Batch 5
+REC-101226,User_1226,Marketing,2024-03-23,2025-03-23,84.99,41.0,6.0,Yes,Low,Spanish,Email Campaign,76,Batch 6
+REC-101227,User_1227,Operations,2024-04-24,2025-04-24,87.49,42.0,6.5,Yes,High,German,Webinar,77,Batch 7
+REC-101228,User_1228,Finance,2024-05-25,2025-05-25,89.99,43.0,7.0,No,Medium,English,CRM,78,Batch 8
+REC-101229,User_1229,Support,2024-06-26,2025-06-26,92.49,44.0,7.5,Yes,Low,Turkish,LinkedIn,79,Batch 9
+REC-101230,User_1230,Sales,unknown,2025-07-27,94.99,45.0,0.5,Yes,High,Spanish,Email Campaign,#N/A,Batch 0
+REC-101231,User_1231,Engineering,2024-08-28,2025-08-28,97.49,46.0,1.0,Yes,Medium,German,Webinar,81,Batch 1
+REC-101232,User_1232,Marketing,2024-09-01,2025-09-01,error,47.0,1.5,YES,Low,urkish,CRM,82,Batch 2
+REC-101233,User_1233,Operations,2024-10-02,2025-10-02,102.49,48.0,2.0,Yes,High,Turkish,LinkedIn,83,Batch 3
+REC-101234,User_1234,Finance,2024-11-03,2025-11-03,104.99,49.0,2.5,Yes,Medium,Spanish,Email Campaign,84,Batch 4
+REC-101235,User_1235,Support,2024-12-04,2025-12-04,107.49,20%,3.0,Yes,Low,German,Webinar,85,Batch 5
+REC-101236,User_1236,Sales,2024-01-05,2025-01-05,109.99,51.0,3.5,No,High,English,CRM,86,Batch 6
+REC-101237,User_1237,Engineering,2024-02-06,2025-02-06,112.49,52.0,4.0,Yes,Medium,Turkish,LinkedIn,87,Batch 7
+REC-101238,User_1238,Marketing,2024-03-07,2025-03-07,114.99,53.0,4.5,Yes,Low,Spanish,Email Campaign,88,Batch 8
+REC-101239,User_1239,Operations,2024-04-08,2025-04-08,117.49,54.0,5.0,Yes,High,German,Webinar,89,Batch 9
+REC-101240,User_1240,Finance,2024-05-09,,119.99,55.0,5.5,No,Medium,English,CRM,90,Batch 0
+REC-101241,User_1241,Support,2024-06-10,2025-06-10,122.49,56.0,6.0,Yes,Low,Turkish,LinkedIn,91,Batch 1
+REC-101242,User_1242,Sales,2024-07-11,2025-07-11,124.99,57.0,two,Yes,High,Spanish,RM,92,Batch 2
+REC-101243,User_1243,Engineering,2024-08-12,2025-08-12,127.49,58.0,7.0,Yes,Medium,German,Webinar,93,Batch 3
+REC-101244,User_1244,Marketing,2024-09-13,2025-09-13,129.99,59.0,7.5,No,Low,English,CRM,94,Batch 4
+REC-101245,User_1245,Operations,unknown,2025-10-14,132.49,60.0,0.5,Yes,High,Turkish,LinkedIn,95,Batch 5
+REC-101246,User_1246,Finance,2024-11-15,2025-11-15,$49.99,61.0,1.0,Yes,Medium,Spanish,Email Campaign,96,Batch 6
+REC-101247,User_1247,Support,2024-12-16,2025-12-16,137.49,62.0,1.5,Yes,Low,German,Webinar,97,Batch 7
+REC-101248,User_1248,SALES,2024-01-17,2025-01-17,139.99,15%,2.0,No,Medum,English,CRM,98,Batch 8
+REC-101249,User_1249,Engineering,2024-02-18,2025-02-18,142.49,64.0,2.5,Yes,Medium,Turkish,LinkedIn,99,Batch 9
+REC-101250,User_1250,Marketing,2024-03-19,2025-03-19,144.99,65.0,3.0,Yes,Low,Spanish,Email Campaign,50,Batch 0
+REC-101251,User_1251,Operations,2024-04-20,2025-04-20,147.49,66.0,3.5,Yes,High,German,Webinar,51,Batch 1
+REC-101252,User_1252,Finance,2024-05-21,2025-05-21,149.99,67.0,4.0,No,Medium,English,CRM,52,Batch 2
+REC-101253,User_1253,Support,2024-06-22,2025-06-22,152.49,68.0,4.5,Yes,Low,Turkish,LinkedIn,53,Batch 3
+REC-101254,User_1254,Sales,2024-07-23,2025-07-23,154.99,69.0,5.0,no,High,Spanish,Email Campaign,54,Batch 4
+REC-101255,User_1255,Engineering,2024-08-24,2025-08-24,157.49,70.0,5.5,Yes,Medium,German,Webinar,55,Batch 5
+REC-101256,User_1256,Marketing,2024-09-25,2025-09-25,159.99,71.0,6.0,No,Low,English,CRM,56,Batch 6
+REC-101257,User_1257,Operations,2024-10-26,2025-10-26,162.49,72.0,6.5,Yes,High,Turkish,LinkedIn,57,Batch 7
+REC-101258,User_1258,Finance,2024-11-27,2025-11-27,164.99,73.0,7.0,Yes,Medium,Spanish,Email Campaign,58,Batch 8
+REC-101259,User_1259,Support,2024-12-28,2025-12-28,167.49,74.0,7.5,Yes,Low,German,Webinar,59,Batch 9
+BAD,User_1260,Sales,not-a-date,,N/A,75.0,two,No,High,,CRM,TBD,Batch 0
+REC-101261,User_1261,Engineering,2024-02-02,2025-02-02,172.49,unknown,1.0,Yes,Medium,Turkish,LinkedIn,61,Batch 1
+REC-101262,User_1262,Marketing,2024-03-03,2025-03-03,174.99,77.0,1.5,Yes,Low,Spanish,Email Campaign,62,Batch 2
+REC-101263,User_1263,Operations,2024-04-04,2025-04-04,177.49,78.0,2.0,Yes,High,German,Webinar,63,Batch 3
+REC-101264,User_1264,Finance,2024-05-05,2025-05-05,179.99,79.0,2.5,No,Medium,English,CRM,64,Batch 4
+REC-101265,User_1265,Support,2024-06-06,2025-06-06,182.49,80.0,3.0,Yes,Low,Turkish,LinkedIn,65,Batch 5
+REC-101266,User_1266,Sales,2024-07-07,2025-07-07,184.99,81.0,3.5,Yes,High,Spanish,Email Campaign,66,Batch 6
+REC-101267,User_1267,Engineering,2024-08-08,2025-08-08,187.49,82.0,4.0,Yes,Medium,German,Webinar,67,Batch 7
+REC-101268,User_1268,Marketing,2024-09-09,2025-09-09,189.99,83.0,4.5,No,Low,English,CRM,68,Batch 8
+REC-101269,User_1269,Operations,2024-10-10,2025-10-10,192.49,84.0,5.0,Yes,High,Turkish,RM,69,Batch 9
+REC-101270,User_1270,Finance,2024-11-11,2025-11-11,194.99,85.0,5.5,Yes,Medium,Spanish,Email Campaign,70,Batch 0
+REC-101271,User_1271,Support,2024-12-12,2025-12-12,197.49,86.0,6.0,Yes,Low,German,Webinar,71,Batch 1
+REC-101272,User_1272,SALES,2024-01-13,2025-01-13,199.99,87.0,6.5,No,High,English,CRM,72,Batch 2
+REC-101273,User_1273,Engineering,2024-02-14,2025-02-14,202.49,88.0,7.0,Yes,Medium,Turkish,LinkedIn,73,Batch 3
+REC-101274,User_1274,Marketing,2024-03-15,2025-03-15,N/A,unknown,7.5,Yes,HIGH,Spanish,Email Campaign,74,Batch 4
+REC-101275,User_1275,Operations,2024-13-45,2025-04-16,207.49,5.0,0.5,Yes,High,German,Webinar,75,Batch 5
+REC-101276,User_1276,Finance,2024-05-17,2025-05-17,209.99,6.0,1.0,unknown,Medium,English,CRM,76,Batch 6
+REC-101277,User_1277,Support,2024-06-18,2025-06-18,212.49,7.0,1.5,Yes,Low,Turkish,LinkedIn,77,Batch 7
+REC-101278,User_1278,Sales,2024-07-19,2025-07-19,214.99,8.0,,Yes,High,Spanish,Email Campaign,78,Batch 8
+REC-101279,User_1279,Engineering,2024-08-20,2025-08-20,217.49,9.0,2.5,Yes,Medium,German,Webinar,79,Batch 9
+REC-101280,User_1280,Marketing,2024-09-21,,219.99,10.0,3.0,No,Low,English,CRM,80,Batch 0
+REC-101281,User_1281,Operations,2024-10-22,2025-10-22,222.49,11.0,3.5,Yes,High,Turkish,LinkedIn,81,Batch 1
+REC-101282,User_1282,Finance,2024-11-23,2025-11-23,224.99,12.0,4.0,Yes,Medium,Spanish,Email Campaign,82,Batch 2
+REC-101283,User_1283,Support,2024-12-24,2025-12-24,227.49,13.0,4.5,Yes,Low,German,Webinar,83,Batch 3
+REC-101284,User_1284,Sales,2024-01-25,2025-01-25,229.99,14.0,5.0,No,High,English,CRM,84,Batch 4
+REC-101285,User_1285,Engineering,2024-02-26,2025-02-26,232.49,15.0,5.5,Yes,Medium,Turkish,LinkedIn,85,Batch 5
+REC-101286,User_1286,Marketing,2024-03-27,2025-03-27,234.99,16.0,6.0,Yes,Low,Spanish,Email Campaign,86,Batch 6
+REC-101287,User_1287,Operations,2024-04-28,2025-04-28,237.49,,6.5,Yes,High,German,Webinar,87,Batch 7
+REC-101288,User_1288,Finance,2024-05-01,2025-05-01,N/A,18.0,7.0,No,Medium,urkish,CRM,88,Batch 8
+REC-101289,User_1289,Support,2024-06-02,2025-06-02,242.49,19.0,7.5,Yes,Low,Turkish,LinkedIn,89,Batch 9
+REC-101290,User_1290,Sales,not-a-date,2025-07-03,244.99,20.0,0.5,Yes,High,Spanish,Email Campaign,#N/A,Batch 0
+REC-101291,User_1291,Engineering,2024-08-04,2025-08-04,247.49,21.0,1.0,Yes,Medium,German,Webinar,91,Batch 1
+REC-101292,User_1292,Marketing,2024-09-05,2025-09-05,249.99,22.0,1.5,No,Low,English,CRM,92,Batch 2
+REC-101293,User_1293,Operations,2024-10-06,2025-10-06,252.49,23.0,2.0,Yes,High,Turkish,LinkedIn,93,Batch 3
+REC-101294,User_1294,Finance,2024-11-07,2025-11-07,254.99,24.0,2.5,Yes,Medium,Spanish,Email Campaign,94,Batch 4
+q0378,User_1295,Support,2024-12-08,2025-12-08,257.49,25.0,3.0,Yes,Low,German,Webinar,95,Batch 5
+REC-101296,User_1296,SALES,2024-01-09,2025-01-09,259.99,26.0,N/A,No,High,English,Linkein,96,Batch 6
+REC-101297,User_1297,Engineering,2024-02-10,2025-02-10,262.49,27.0,4.0,Yes,Medium,Turkish,LinkedIn,97,Batch 7
+REC-101298,User_1298,Marketing,2024-03-11,2025-03-11,264.99,28.0,4.5,maybe,Low,Spanish,Email Campaign,98,Batch 8
+REC-101299,User_1299,Operations,2024-04-12,2025-04-12,267.49,29.0,5.0,Yes,High,German,Webinar,99,Batch 9
+REC-101300,User_1300,Finance,2024-05-13,,19.99,15%,5.5,No,Medum,English,CRM,50,Batch 0
+REC-101301,User_1301,Support,2024-06-14,2025-06-14,22.49,31.0,6.0,Yes,Low,Turkish,LinkedIn,51,Batch 1
+REC-101302,User_1302,Sales,2024-07-15,2025-07-15,N/A,32.0,6.5,Yes,High,Spanish,Email Campaign,52,Batch 2
+REC-101303,User_1303,Engineering,2024-08-16,2025-08-16,27.49,33.0,7.0,Yes,Medium,German,Webinar,53,Batch 3
+REC-101304,User_1304,Marketing,2024-09-17,2025-09-17,29.99,34.0,7.5,No,Low,English,CRM,54,Batch 4
+REC-101305,User_1305,Operations,04/15/2024,2025-10-18,32.49,35.0,0.5,Yes,High,Turkish,LinkedIn,55,Batch 5
+REC-101306,User_1306,Finance,2024-11-19,2025-11-19,34.99,36.0,1.0,Yes,Medium,Spanish,Email Campaign,56,Batch 6
+REC-101307,User_1307,Support,2024-12-20,2025-12-20,37.49,37.0,1.5,Yes,Low,German,Webinar,57,Batch 7
+REC-101308,User_1308,Sales,2024-01-21,2025-01-21,39.99,38.0,2.0,No,High,English,CRM,58,Batch 8
+REC-101309,User_1309,Engineering,2024-02-22,2025-02-22,42.49,39.0,2.5,Yes,Medium,Turkish,LinkedIn,59,Batch 9
+REC-101310,User_1310,Marketing,2024-03-23,2025-03-23,44.99,40.0,3.0,Yes,Low,Spanish,Email Campaign,60,Batch 0
+REC-101311,User_1311,Operations,2024-04-24,2025-04-24,47.49,41.0,3.5,Yes,High,German,Webinar,61,Batch 1
+REC-101312,User_1312,Finance,2024-05-25,2025-05-25,49.99,42.0,4.0,No,Medium,English,CRM,62,Batch 2
+REC-101313,User_1313,Support,2024-06-26,2025-06-26,52.49,20%,4.5,Yes,Low,Turkish,LinkedIn,63,Batch 3
+REC-101314,User_1314,Sales,2024-07-27,2025-07-27,54.99,44.0,N/A,Yes,High,Spanish,Email Campaign,64,Batch 4
+REC-101315,User_1315,Engineering,2024-08-28,2025-08-28,57.49,45.0,5.5,Yes,Medium,German,Webinar,65,Batch 5
+REC-101316,User_1316,Marketing,2024-09-01,2025-09-01,N/A,46.0,6.0,No,Low,Trkish,CRM,66,Batch 6
+REC-101317,User_1317,Operations,2024-10-02,2025-10-02,62.49,47.0,6.5,Yes,High,Turkish,LinkedIn,67,Batch 7
+REC-101318,User_1318,Finance,2024-11-03,2025-11-03,64.99,48.0,7.0,Yes,Medium,Spanish,Email Campaign,68,Batch 8
+REC-101319,User_1319,Support,2024-12-04,2025-12-04,67.49,49.0,7.5,Yes,Low,German,Webinar,69,Batch 9
+REC-101320,User_1320,Enginering,not-a-date,,69.99,50.0,0.5,YES,High,English,CRM,,Batch 0
+REC-101321,User_1321,Engineering,2024-02-06,2025-02-06,72.49,51.0,1.0,Yes,Medium,Turkish,LinkedIn,71,Batch 1
+REC-101322,User_1322,Marketing,2024-03-07,2025-03-07,74.99,52.0,1.5,Yes,Low,Spanish,Email Campaign,72,Batch 2
+REC-101323,User_1323,Operations,2024-04-08,2025-04-08,77.49,53.0,2.0,Yes,High,German,Linkein,73,Batch 3
+REC-101324,User_1324,Finance,2024-05-09,2025-05-09,79.99,54.0,2.5,No,Medium,English,CRM,74,Batch 4
+REC-101325,User_1325,Support,2024-06-10,2025-06-10,82.49,55.0,3.0,Yes,Low,Turkish,LinkedIn,75,Batch 5
+REC-101326,User_1326,Sales,2024-07-11,2025-07-11,84.99,20%,3.5,Yes,Medum,Spanish,Email Campaign,76,Batch 6
+REC-101327,User_1327,Engineering,2024-08-12,2025-08-12,87.49,57.0,4.0,Yes,Medium,German,Webinar,77,Batch 7
+REC-101328,User_1328,Marketing,2024-09-13,2025-09-13,89.99,58.0,4.5,No,Low,English,CRM,78,Batch 8
+REC-101329,User_1329,Operations,2024-10-14,2025-10-14,92.49,59.0,5.0,Yes,High,Turkish,LinkedIn,79,Batch 9
+BAD,User_1330,Finance,2024-11-15,2025-11-15,error,60.0,5.5,Yes,Medium,Spanish,Email Campaign,80,Batch 0
+REC-101331,User_1331,Support,2024-12-16,2025-12-16,97.49,61.0,6.0,Yes,Low,German,Webinar,81,Batch 1
+REC-101332,User_1332,Sales,2024-01-17,2025-01-17,99.99,62.0,N/A,No,High,English,CRM,82,Batch 2
+REC-101333,User_1333,Engineering,2024-02-18,2025-02-18,102.49,63.0,7.0,Yes,Medium,Turkish,LinkedIn,83,Batch 3
+REC-101334,User_1334,Marketing,2024-03-19,2025-03-19,104.99,64.0,7.5,Yes,Low,Spanish,Email Campaign,84,Batch 4
+REC-101335,User_1335,Operations,04/15/2024,2025-04-20,107.49,65.0,0.5,Yes,High,German,Webinar,85,Batch 5
+REC-101336,User_1336,Finance,2024-05-21,2025-05-21,109.99,66.0,1.0,No,Medium,English,CRM,86,Batch 6
+REC-101337,User_1337,Support,2024-06-22,2025-06-22,112.49,67.0,1.5,Yes,Low,Turkish,LinkedIn,87,Batch 7
+REC-101338,User_1338,Sales,2024-07-23,2025-07-23,114.99,68.0,2.0,Yes,High,Spanish,Email Campaign,88,Batch 8
+REC-101339,User_1339,Engineering,2024-08-24,2025-08-24,117.49,20%,2.5,Yes,Medium,German,Webinar,89,Batch 9
+REC-101340,User_1340,Marketing,2024-09-25,,119.99,70.0,3.0,No,Low,English,CRM,90,Batch 0
+REC-101341,User_1341,Operations,2024-10-26,2025-10-26,122.49,71.0,3.5,Yes,High,Turkish,LinkedIn,91,Batch 1
+REC-101342,User_1342,Finance,2024-11-27,2025-11-27,124.99,72.0,4.0,no,Medium,Spanish,Email Campaign,92,Batch 2
+REC-101343,User_1343,Support,2024-12-28,2025-12-28,127.49,73.0,4.5,Yes,Low,German,Webinar,93,Batch 3
+REC-101344,User_1344,sales,2024-01-01,2025-01-01,,74.0,5.0,No,High,TURKISH,CRM,94,Batch 4
+REC-101345,User_1345,Engineering,2024-02-02,2025-02-02,132.49,75.0,5.5,Yes,Medium,Turkish,LinkedIn,95,Batch 5
+REC-101346,User_1346,Marketing,2024-03-03,2025-03-03,134.99,76.0,6.0,Yes,Low,Spanish,Email Campaign,96,Batch 6
+REC-101347,User_1347,Operations,2024-04-04,2025-04-04,137.49,77.0,6.5,Yes,High,German,Webinar,97,Batch 7
+REC-101348,User_1348,Finance,2024-05-05,2025-05-05,139.99,78.0,7.0,No,Medium,English,CRM,98,Batch 8
+REC-101349,User_1349,Support,2024-06-06,2025-06-06,142.49,79.0,7.5,Yes,Low,Turkish,LinkedIn,99,Batch 9
+REC-101350,User_1350,Sales,unknown,2025-07-07,144.99,80.0,,Yes,High,Spanish,crm,TBD,Batch 0
+REC-101351,User_1351,Engineering,2024-08-08,2025-08-08,147.49,81.0,1.0,Yes,Medium,German,Webinar,51,Batch 1
+REC-101352,User_1352,Marketing,2024-09-09,2025-09-09,149.99,20%,1.5,No,high,English,CRM,52,Batch 2
+REC-101353,User_1353,Operations,2024-10-10,2025-10-10,152.49,83.0,2.0,Yes,High,Turkish,LinkedIn,53,Batch 3
+REC-101354,User_1354,Finance,2024-11-11,2025-11-11,154.99,84.0,2.5,Yes,Medium,Spanish,Email Campaign,54,Batch 4
+REC-101355,User_1355,Support,2024-12-12,2025-12-12,157.49,85.0,3.0,Yes,Low,German,Webinar,55,Batch 5
+REC-101356,User_1356,Sales,2024-01-13,2025-01-13,159.99,86.0,3.5,No,High,English,CRM,56,Batch 6
+REC-101357,User_1357,Engineering,2024-02-14,2025-02-14,162.49,87.0,4.0,Yes,Medium,Turkish,LinkedIn,57,Batch 7
+REC-101358,User_1358,Marketing,2024-03-15,2025-03-15,N/A,88.0,4.5,Yes,Low,Spanish,Email Campaign,58,Batch 8
+REC-101359,User_1359,Operations,2024-04-16,2025-04-16,167.49,89.0,5.0,Yes,High,German,Webinar,59,Batch 9
+REC-101360,User_1360,Finance,2024-05-17,invalid_dt,169.99,5.0,5.5,No,Medium,English,CRM,60,Batch 0
+REC-101361,User_1361,Support,2024-06-18,2025-06-18,172.49,6.0,6.0,Yes,Low,Turkish,LinkedIn,61,Batch 1
+REC-101362,User_1362,Sales,2024-07-19,2025-07-19,174.99,7.0,6.5,Yes,High,Spanish,Email Campaign,62,Batch 2
+REC-101363,User_1363,Engineering,2024-08-20,2025-08-20,177.49,8.0,7.0,Yes,Medium,German,Webinar,63,Batch 3
+REC-101364,User_1364,Marketing,2024-09-21,2025-09-21,179.99,9.0,7.5,unknown,Low,English,CRM,64,Batch 4
+BAD,User_1365,Operations,04/15/2024,2025-10-22,182.49,15%,0.5,Yes,High,Turkish,LinkedIn,65,Batch 5
+REC-101366,User_1366,Finance,2024-11-23,2025-11-23,184.99,11.0,1.0,Yes,Medium,Spanish,Email Campaign,66,Batch 6
+REC-101367,User_1367,Support,2024-12-24,2025-12-24,187.49,12.0,1.5,Yes,Low,German,Webinar,67,Batch 7
+REC-101368,User_1368,  Marketing ,2024-01-25,2025-01-25,189.99,13.0,,No,High,English,CRM,68,Batch 8
+REC-101369,User_1369,Engineering,2024-02-26,2025-02-26,192.49,14.0,2.5,Yes,Medium,Turkish,LinkedIn,69,Batch 9
+REC-101370,User_1370,Marketing,2024-03-27,2025-03-27,194.99,15.0,3.0,Yes,Low,Spanish,Email Campaign,70,Batch 0
+REC-101371,User_1371,Operations,2024-04-28,2025-04-28,197.49,16.0,3.5,Yes,High,German,Webinar,71,Batch 1
+REC-101372,User_1372,Finance,2024-05-01,2025-05-01,N/A,17.0,4.0,No,Medium,Englsh,CRM,72,Batch 2
+REC-101373,User_1373,Support,2024-06-02,2025-06-02,202.49,18.0,4.5,Yes,Low,Turkish,LinkedIn,73,Batch 3
+REC-101374,User_1374,Sales,2024-07-03,2025-07-03,204.99,19.0,5.0,Yes,High,Spanish,Email Campaign,74,Batch 4
+REC-101375,User_1375,Engineering,2024-08-04,2025-08-04,207.49,20.0,5.5,Yes,Medium,German,Webinar,75,Batch 5
+REC-101376,User_1376,Marketing,2024-09-05,2025-09-05,209.99,21.0,6.0,No,Low,English,CRM,76,Batch 6
+REC-101377,User_1377,Operations,2024-10-06,2025-10-06,212.49,22.0,6.5,Yes,High,Turkish,crm,77,Batch 7
+REC-101378,User_1378,Finance,2024-11-07,2025-11-07,214.99,15%,7.0,Yes,Medum,Spanish,Email Campaign,78,Batch 8
+REC-101379,User_1379,Support,2024-12-08,2025-12-08,217.49,24.0,7.5,Yes,Low,German,Webinar,79,Batch 9
+REC-101380,User_1380,Sales,not-a-date,invalid_dt,219.99,25.0,0.5,No,High,English,CRM,,Batch 0
+REC-101381,User_1381,Engineering,2024-02-10,2025-02-10,222.49,26.0,1.0,Yes,Medium,Turkish,LinkedIn,81,Batch 1
+REC-101382,User_1382,Marketing,2024-03-11,2025-03-11,224.99,27.0,1.5,Yes,Low,Spanish,Email Campaign,82,Batch 2
+REC-101383,User_1383,Operations,2024-04-12,2025-04-12,227.49,28.0,2.0,Yes,High,German,Webinar,83,Batch 3
+REC-101384,User_1384,Finance,2024-05-13,2025-05-13,229.99,29.0,2.5,No,Medium,English,CRM,84,Batch 4
+REC-101385,User_1385,Support,2024-06-14,2025-06-14,232.49,30.0,3.0,Yes,Low,Turkish,LinkedIn,85,Batch 5
+REC-101386,User_1386,Sales,2024-07-15,2025-07-15,free,31.0,two,maybe,High,Spanish,Email Campaign,86,Batch 6
+REC-101387,User_1387,Engineering,2024-08-16,2025-08-16,237.49,32.0,4.0,Yes,Medium,German,Webinar,87,Batch 7
+REC-101388,User_1388,Marketing,2024-09-17,2025-09-17,239.99,33.0,4.5,No,Low,English,CRM,88,Batch 8
+REC-101389,User_1389,Operations,2024-10-18,2025-10-18,242.49,34.0,5.0,Yes,High,Turkish,LinkedIn,89,Batch 9
+REC-101390,User_1390,Finance,2024-11-19,2025-11-19,244.99,35.0,5.5,Yes,Medium,Spanish,Email Campaign,90,Batch 0
+REC-101391,User_1391,Support,2024-12-20,2025-12-20,247.49,15%,6.0,Yes,Low,German,Webinar,91,Batch 1
+REC-101392,User_1392,Enginering,2024-01-21,2025-01-21,249.99,37.0,6.5,No,High,English,CRM,92,Batch 2
+REC-101393,User_1393,Engineering,2024-02-22,2025-02-22,252.49,38.0,7.0,Yes,Medium,Turkish,LinkedIn,93,Batch 3
+REC-101394,User_1394,Marketing,2024-03-23,2025-03-23,254.99,39.0,7.5,Yes,Low,Spanish,Email Campaign,94,Batch 4
+REC-101395,User_1395,Operations,TBD,2025-04-24,257.49,40.0,0.5,Yes,High,German,Webinar,95,Batch 5
+REC-101396,User_1396,Finance,2024-05-25,2025-05-25,259.99,41.0,1.0,No,Medium,English,CRM,96,Batch 6
+REC-101397,User_1397,Support,2024-06-26,2025-06-26,262.49,42.0,1.5,Yes,Low,Turkish,LinkedIn,97,Batch 7
+REC-101398,User_1398,Sales,2024-07-27,2025-07-27,264.99,43.0,2.0,Yes,High,Spanish,Email Campaign,98,Batch 8
+REC-101399,User_1399,Engineering,2024-08-28,2025-08-28,267.49,44.0,2.5,Yes,Medium,German,Webinar,99,Batch 9
+q0378,User_0000,  Marketing ,TBD,,N/A,unknown,,unknown,high,,CM,#N/A,Batch 0
+REC-100001,User_0001,Engineering,2024-02-02,2025-02-02,22.49,6.0,1.0,Yes,Medium,Turkish,LinkedIn,51,Batch 1
+REC-100002,User_0002,Marketing,2024-03-03,2025-03-03,24.99,7.0,1.5,Yes,Low,Spanish,Email Campaign,52,Batch 2
+REC-100003,User_0003,Operations,2024-04-04,2025-04-04,27.49,8.0,2.0,Yes,High,German,Webinar,53,Batch 3
+REC-100004,User_0004,Finance,2024-05-05,2025-05-05,29.99,9.0,2.5,No,Medium,English,CRM,54,Batch 4
+REC-100005,User_0005,Support,2024-06-06,2025-06-06,32.49,10.0,3.0,Yes,Low,Turkish,LinkedIn,55,Batch 5
+REC-100006,User_0006,Sales,2024-07-07,2025-07-07,34.99,11.0,3.5,Yes,High,Spanish,Email Campaign,56,Batch 6
+REC-100007,User_0007,Engineering,2024-08-08,2025-08-08,37.49,12.0,4.0,Yes,Medium,German,Webinar,57,Batch 7
+REC-100008,User_0008,Marketing,2024-09-09,2025-09-09,39.99,13.0,4.5,No,Low,English,CRM,58,Batch 8
+REC-100009,User_0009,Operations,2024-10-10,2025-10-10,42.49,14.0,5.0,Yes,High,Turkish,LinkedIn,59,Batch 9
+REC-100010,User_0010,Finance,2024-11-11,2025-11-11,44.99,15.0,5.5,Yes,Medium,Spanish,Email Campaign,60,Batch 0
+REC-100011,User_0011,Support,2024-12-12,2025-12-12,47.49,16.0,6.0,Yes,Low,German,Webinar,61,Batch 1
+REC-100012,User_0012,Sales,2024-01-13,2025-01-13,49.99,17.0,6.5,No,High,English,CRM,62,Batch 2
+REC-100013,User_0013,Engineering,2024-02-14,2025-02-14,52.49,15%,7.0,Yes,Medium,Turkish,LinkedIn,63,Batch 3
+REC-100014,User_0014,Marketing,2024-03-15,2025-03-15,error,19.0,7.5,Yes,Low,Spanish,Email Campaign,64,Batch 4
+REC-100015,User_0015,Operations,04/15/2024,2025-04-16,57.49,20.0,0.5,Yes,High,German,Webinar,65,Batch 5
+REC-100016,User_0016,Finance,2024-05-17,2025-05-17,59.99,21.0,1.0,No,Medium,English,CRM,66,Batch 6
+REC-100017,User_0017,Support,2024-06-18,2025-06-18,62.49,22.0,1.5,Yes,Low,Turkish,LinkedIn,67,Batch 7
+REC-100018,User_0018,Sales,2024-07-19,2025-07-19,64.99,23.0,N/A,Yes,High,Spanish,Email Campaign,68,Batch 8
+REC-100019,User_0019,Engineering,2024-08-20,2025-08-20,67.49,24.0,2.5,Yes,Medium,German,Webinar,69,Batch 9
+REC-100020,User_0020,Marketing,2024-09-21,,69.99,25.0,3.0,No,Low,English,CRM,70,Batch 0
+REC-100021,User_0021,Operations,2024-10-22,2025-10-22,72.49,26.0,3.5,Yes,High,Turkish,LinkedIn,71,Batch 1
+REC-100022,User_0022,Finance,2024-11-23,2025-11-23,74.99,27.0,4.0,unknown,Medium,Spanish,Email Campaign,72,Batch 2
+REC-100023,User_0023,Support,2024-12-24,2025-12-24,77.49,28.0,4.5,Yes,Low,German,Webinar,73,Batch 3
+REC-100024,User_0024,Enginering,2024-01-25,2025-01-25,79.99,29.0,5.0,No,High,English,CRM,74,Batch 4
+REC-100025,User_0025,Engineering,2024-02-26,2025-02-26,82.49,30.0,5.5,Yes,Medium,Turkish,LinkedIn,75,Batch 5
+REC-100026,User_0026,Marketing,2024-03-27,2025-03-27,84.99,15%,6.0,Yes, Low ,Spanish,Email Campaign,76,Batch 6
+REC-100027,User_0027,Operations,2024-04-28,2025-04-28,87.49,32.0,6.5,Yes,High,German,crm,77,Batch 7
+REC-100028,User_0028,Finance,2024-05-01,2025-05-01,free,33.0,7.0,No,Medium,english,CRM,78,Batch 8
+REC-100029,User_0029,Support,2024-06-02,2025-06-02,92.49,34.0,7.5,Yes,Low,Turkish,LinkedIn,79,Batch 9
+REC-100030,User_0030,Sales,TBD,2025-07-03,94.99,35.0,0.5,Yes,High,Spanish,Email Campaign,,Batch 0
+REC-100031,User_0031,Engineering,2024-08-04,2025-08-04,97.49,36.0,1.0,Yes,Medium,German,Webinar,81,Batch 1
+REC-100032,User_0032,Marketing,2024-09-05,2025-09-05,99.99,37.0,1.5,No,Low,English,CRM,82,Batch 2
+REC-100033,User_0033,Operations,2024-10-06,2025-10-06,102.49,38.0,2.0,Yes,High,Turkish,LinkedIn,83,Batch 3
+REC-100034,User_0034,Finance,2024-11-07,2025-11-07,104.99,39.0,2.5,Yes,Medium,Spanish,Email Campaign,84,Batch 4
+1000001,User_0035,Support,2024-12-08,2025-12-08,107.49,40.0,3.0,Yes,Low,German,Webinar,85,Batch 5
+REC-100036,User_0036,Sales,2024-01-09,2025-01-09,109.99,41.0,,No,High,English,CRM,86,Batch 6
+REC-100037,User_0037,Engineering,2024-02-10,2025-02-10,112.49,42.0,4.0,Yes,Medium,Turkish,LinkedIn,87,Batch 7
+REC-100038,User_0038,Marketing,2024-03-11,2025-03-11,114.99,43.0,4.5,Yes,Low,Spanish,Email Campaign,88,Batch 8
+REC-100039,User_0039,Operations,2024-04-12,2025-04-12,117.49,20%,5.0,Yes,High,German,Webinar,89,Batch 9
+REC-100040,User_0040,Finance,2024-05-13,,119.99,45.0,5.5,No,Medium,English,CRM,90,Batch 0
+REC-100041,User_0041,Support,2024-06-14,2025-06-14,122.49,46.0,6.0,Yes,Low,Turkish,LinkedIn,91,Batch 1
+REC-100042,User_0042,Sales,2024-07-15,2025-07-15,$49.99,47.0,6.5,Yes,High,Spanish,Email Campaign,92,Batch 2
+REC-100043,User_0043,Engineering,2024-08-16,2025-08-16,127.49,48.0,7.0,Yes,Medium,German,Webinar,93,Batch 3
+REC-100044,User_0044,Marketing,2024-09-17,2025-09-17,129.99,49.0,7.5,YES,Low,English,CRM,94,Batch 4
+REC-100045,User_0045,Operations,not-a-date,2025-10-18,132.49,50.0,0.5,Yes,High,Turkish,LinkedIn,95,Batch 5
+REC-100046,User_0046,Finance,2024-11-19,2025-11-19,134.99,51.0,1.0,Yes,Medium,Spanish,Email Campaign,96,Batch 6
+REC-100047,User_0047,Support,2024-12-20,2025-12-20,137.49,52.0,1.5,Yes,Low,German,Webinar,97,Batch 7
+REC-100048,User_0048,sales,2024-01-21,2025-01-21,139.99,53.0,2.0,No,High,English,CRM,98,Batch 8
+REC-100049,User_0049,Engineering,2024-02-22,2025-02-22,142.49,54.0,2.5,Yes,Medium,Turkish,LinkedIn,99,Batch 9
+REC-100050,User_0050,Marketing,2024-03-23,2025-03-23,144.99,55.0,3.0,Yes,Low,Spanish,Email Campaign,50,Batch 0
+REC-100051,User_0051,Operations,2024-04-24,2025-04-24,147.49,56.0,3.5,Yes,High,German,Webinar,51,Batch 1
+REC-100052,User_0052,Finance,2024-05-25,2025-05-25,149.99,20%,4.0,No, Low ,English,CRM,52,Batch 2
+REC-100053,User_0053,Support,2024-06-26,2025-06-26,152.49,58.0,4.5,Yes,Low,Turkish,LinkedIn,53,Batch 3
+REC-100054,User_0054,Sales,2024-07-27,2025-07-27,154.99,59.0,N/A,Yes,High,Spanish,RM,54,Batch 4
+REC-100055,User_0055,Engineering,2024-08-28,2025-08-28,157.49,60.0,5.5,Yes,Medium,German,Webinar,55,Batch 5
+REC-100056,User_0056,Marketing,2024-09-01,2025-09-01,,61.0,6.0,No,Low,,CRM,56,Batch 6
+REC-100057,User_0057,Operations,2024-10-02,2025-10-02,162.49,62.0,6.5,Yes,High,Turkish,LinkedIn,57,Batch 7
+REC-100058,User_0058,Finance,2024-11-03,2025-11-03,164.99,63.0,7.0,Yes,Medium,Spanish,Email Campaign,58,Batch 8
+REC-100059,User_0059,Support,2024-12-04,2025-12-04,167.49,64.0,7.5,Yes,Low,German,Webinar,59,Batch 9
+REC-100060,User_0060,Sales,not-a-date,05/20/2025,169.99,65.0,0.5,No,High,English,CRM,,Batch 0
+REC-100061,User_0061,Engineering,2024-02-06,2025-02-06,172.49,66.0,1.0,Yes,Medium,Turkish,LinkedIn,61,Batch 1
+REC-100062,User_0062,Marketing,2024-03-07,2025-03-07,174.99,67.0,1.5,Yes,Low,Spanish,Email Campaign,62,Batch 2
+REC-100063,User_0063,Operations,2024-04-08,2025-04-08,177.49,68.0,2.0,Yes,High,German,Webinar,63,Batch 3
+REC-100064,User_0064,Finance,2024-05-09,2025-05-09,179.99,69.0,2.5,No,Medium,English,CRM,64,Batch 4
+REC-100065,User_0065,Support,2024-06-10,2025-06-10,182.49,,3.0,Yes,Low,Turkish,LinkedIn,65,Batch 5
+REC-100066,User_0066,Sales,2024-07-11,2025-07-11,184.99,71.0,3.5,no,High,Spanish,Email Campaign,66,Batch 6
+REC-100067,User_0067,Engineering,2024-08-12,2025-08-12,187.49,72.0,4.0,Yes,Medium,German,Webinar,67,Batch 7
+REC-100068,User_0068,Marketing,2024-09-13,2025-09-13,189.99,73.0,4.5,No,Low,English,CRM,68,Batch 8
+REC-100069,User_0069,Operations,2024-10-14,2025-10-14,192.49,74.0,5.0,Yes,High,Turkish,LinkedIn,69,Batch 9
+BAD,User_0070,Finance,2024-11-15,2025-11-15,error,75.0,5.5,Yes,Medium,Spanish,Email Campaign,70,Batch 0
+REC-100071,User_0071,Support,2024-12-16,2025-12-16,197.49,76.0,6.0,Yes,Low,German,Webinar,71,Batch 1
+REC-100072,User_0072,,2024-01-17,2025-01-17,199.99,77.0,two,No,High,English,CRM,72,Batch 2
+REC-100073,User_0073,Engineering,2024-02-18,2025-02-18,202.49,78.0,7.0,Yes,Medium,Turkish,LinkedIn,73,Batch 3
+REC-100074,User_0074,Marketing,2024-03-19,2025-03-19,204.99,79.0,7.5,Yes,Low,Spanish,Email Campaign,74,Batch 4
+REC-101475,User_1475,Support,2024-12-20,2025-12-20,207.49,35.0,3.0,Yes,Low,German,Webinar,75,Batch 5
+REC-101476,User_1476,Sales,2024-01-21,2025-01-21,209.99,36.0,two,No,High,English,CRM,76,Batch 6
+REC-101477,User_1477,Engineering,2024-02-22,2025-02-22,212.49,37.0,4.0,Yes,Medium,Turkish,LinkedIn,77,Batch 7
+REC-101478,User_1478,Marketing,2024-03-23,2025-03-23,214.99,38.0,4.5,Yes,Low,Spanish,Email Campaign,78,Batch 8
+REC-101479,User_1479,Operations,2024-04-24,2025-04-24,217.49,39.0,5.0,Yes,High,German,Webinar,79,Batch 9
+REC-101480,User_1480,Finance,2024-05-25,unknown,219.99,40.0,5.5,No,Medium,English,CRM,80,Batch 0
+REC-101481,User_1481,Support,2024-06-26,2025-06-26,222.49,41.0,6.0,Yes,Low,Turkish,LinkedIn,81,Batch 1
+REC-101482,User_1482,Sales,2024-07-27,2025-07-27,224.99,unknown,6.5,Yes,HIGH,Spanish,Email Campaign,82,Batch 2
+REC-101483,User_1483,Engineering,2024-08-28,2025-08-28,227.49,43.0,7.0,Yes,Medium,German,Webinar,83,Batch 3
+REC-101484,User_1484,Marketing,2024-09-01,2025-09-01,error,44.0,7.5,No,Low,Englsh,CRM,84,Batch 4
+REC-101485,User_1485,Operations,TBD,2025-10-02,232.49,45.0,0.5,Yes,High,Turkish,RM,85,Batch 5
+REC-101486,User_1486,Finance,2024-11-03,2025-11-03,234.99,46.0,1.0,Yes,Medium,Spanish,Email Campaign,86,Batch 6
+REC-101487,User_1487,Support,2024-12-04,2025-12-04,237.49,47.0,1.5,Yes,Low,German,Webinar,87,Batch 7
+REC-101488,User_1488,sales,2024-01-05,2025-01-05,239.99,48.0,2.0,No,High,English,CRM,88,Batch 8
+REC-101489,User_1489,Engineering,2024-02-06,2025-02-06,242.49,49.0,2.5,Yes,Medium,Turkish,LinkedIn,89,Batch 9
+REC-101490,User_1490,Marketing,2024-03-07,2025-03-07,244.99,50.0,3.0,Yes,Low,Spanish,Email Campaign,90,Batch 0
+REC-101491,User_1491,Operations,2024-04-08,2025-04-08,247.49,51.0,3.5,Yes,High,German,Webinar,91,Batch 1
+REC-101492,User_1492,Finance,2024-05-09,2025-05-09,249.99,52.0,4.0,No,Medium,English,CRM,92,Batch 2
+REC-101493,User_1493,Support,2024-06-10,2025-06-10,252.49,53.0,4.5,Yes,Low,Turkish,LinkedIn,93,Batch 3
+REC-101494,User_1494,Sales,2024-07-11,2025-07-11,254.99,54.0,-,Yes,High,Spanish,Email Campaign,94,Batch 4
+REC-101495,User_1495,Engineering,2024-08-12,2025-08-12,257.49,15%,5.5,Yes,Medium,German,Webinar,95,Batch 5
+REC-101496,User_1496,Marketing,2024-09-13,2025-09-13,259.99,56.0,6.0,unknown,Low,English,CRM,96,Batch 6
+REC-101497,User_1497,Operations,2024-10-14,2025-10-14,262.49,57.0,6.5,Yes,High,Turkish,LinkedIn,97,Batch 7
+REC-101498,User_1498,Finance,2024-11-15,2025-11-15,,58.0,7.0,Yes,Medium,Spanish,Email Campaign,98,Batch 8
+REC-101499,User_1499,Support,2024-12-16,2025-12-16,267.49,59.0,7.5,Yes,Low,German,Webinar,99,Batch 9

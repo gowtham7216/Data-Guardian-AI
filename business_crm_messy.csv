@@ -1,0 +1,126 @@
+company,title,email,phone,domain,website,country
+ZOHO CORPORATION,HR Manager,invalid-email,,,,INDIA
+Amazon Inc,Software Engineer,priya.sharma@amazon.com,+91 8536146025,amazon.com,https://www.amazon.com,United States
+Google LLC,HR Manager,sneha.rao@google.com,+91 8170484433,google.com,https://www.google.com,USA
+oracle corporation,Software Engineer,david.rao@oracle.com,+91 7929338154,oracle.com,https://www.oracle.com,USA
+AMAZON INC,Business Analyst,david.joseph@amazon.com,+91 7193448329,amazon.com,https://www.amazon.com,IN
+google llc,Sales Executive,priya.wilson@google.com,+91 6415393687,google.com,https://www.google.com,INDIA
+Microsoft Corporation,Sales Executive,john.sharma@microsoft.com,+91 9961228449,microsoft.com,https://www.microsoft.com,United States
+Zoho Corporation,HR Manager,anita.rao@zoho.com,+91 9026113008,zoho.com,https://www.zoho.com,India
+Infosys Limited,Sales Executive,priya.rao@infosys.com,+91 9721519026,infosys.com,https://www.infosys.com,India
+IBM CORPORATION,Sales Executive,anita.patel@ibm.com,+91 7589915144,ibm.com,https://www.ibm.com,INDIA
+ORACLE CORPORATION,Team Lead,priya.patel@oracle.com,+91 8294113287,oracle.com,https://www.oracle.com,IN
+Accenture,HR Manager,karthik.rao@accenture.com,+91 8940395823,accenture.com,https://www.accenture.com,INDIA
+MICROSOFT CORPORATION,Business Analyst,anita.wilson@microsoft.com,+91 7149938334,microsoft.com,https://www.microsoft.com,India
+APPLE INC,Sales Executive,john.wilson@apple.com,+91 9799685197,apple.com,https://www.apple.com,United States
+Amazon Inc,Developer,sneha.singh@amazon.com,+91 9208399878,amazon.com,https://www.amazon.com,USA
+Tata Consultancy Services,Software Engineer,sneha.patel@tcs.com,+91 8188398760,tcs.com,https://www.tcs.com,United States
+Google LLC,Data Analyst,rahul.patel@google.com,+91 9401954956,google.com,https://www.google.com,United States
+Accenture,Software Engineer,invalid-email,+91 8272528809,accenture.com,https://www.accenture.com,INDIA
+Zoho Corporation,Sales Executive,priya.singh@zoho.com,+91 9301106403,zoho.com,https://www.zoho.com,INDIA
+Accenture,Project Manager,rahul.thomas@accenture.com,+91 6013938521,accenture.com,https://www.accenture.com,INDIA
+Deloitte,HR Manager,priya.singh@deloitte.com,+91 9614942327,deloitte.com,https://www.deloitte.com,USA
+Amazon Inc,Business Analyst,anita.patel@amazon.com,+91 8316615266,amazon.com,https://www.amazon.com,USA
+ibm corporation,HR Manager,arun.sharma@ibm.com,+91 9990448177,ibm.com,https://www.ibm.com,INDIA
+Microsoft Corporation,Project Manager,sneha.sharma@microsoft.com,,microsoft.com,https://www.microsoft.com,United States
+Amazon Inc,Developer,john.patel@amazon.com,+91 7138409539,amazon.com,https://www.amazon.com,USA
+Apple Inc,Team Lead,sneha.singh@apple.com,+91 7713658874,apple.com,https://www.apple.com,INDIA
+Google LLC,HR Manager,sneha.rao@google.com,+91 6274989148,google.com,https://www.google.com,INDIA
+WIPRO LIMITED,Data Analyst,sneha.kumar@wipro.com,+91 6304912982,wipro.com,https://www.wipro.com,India
+microsoft corporation,Team Lead,anita.sharma@microsoft.com,+91 8208283728,microsoft.com,https://www.microsoft.com,IN
+Apple Inc,HR Manager,rahul.thomas@apple.com,+91 7043665192,,,United States
+Google LLC,Team Lead,priya.wilson@google.com,+91 7521696479,google.com,https://www.google.com,United States
+Oracle  Corporation,Business Analyst,arun.sharma@oracle.com,+91 6260329455,oracle.com,https://www.oracle.com,United States
+Google LLC,Project Manager,sneha.rao@google.com,+91 6816941039,google.com,https://www.google.com,USA
+Accenture,Team Lead,rahul.singh@accenture.com,+91 7986972437,accenture.com,https://www.accenture.com,IN
+Deloitte,Data Analyst,invalid-email,+91 8800940984,deloitte.com,https://www.deloitte.com,USA
+APPLE INC,Developer,rahul.wilson@apple.com,+91 8085812759,apple.com,https://www.apple.com,United States
+microsoft corporation,Team Lead,rahul.wilson@microsoft.com,+91 6009257255,microsoft.com,https://www.microsoft.com,United States
+infosys limited,HR Manager,david.thomas@infosys.com,+91 6664847319,infosys.com,https://www.infosys.com,IN
+Microsoft Corporation,Team Lead,arun.joseph@microsoft.com,+91 6245522987,microsoft.com,https://www.microsoft.com,India
+DELOITTE,Data Analyst,rahul.kumar@deloitte.com,+91 8181106786,deloitte.com,https://www.deloitte.com,India
+Wipro Ltd,HR Manager,priya.rao@wipro.com,+91 7734202799,wipro.com,https://www.wipro.com,India
+Wipro Ltd,Business Analyst,arun.sharma@wipro.com,+91 7800557283,wipro.com,https://www.wipro.com,USA
+Infosys Limited,Project Manager,sneha.joseph@infosys.com,+91 7025148381,infosys.com,https://www.infosys.com,INDIA
+Zoho Corporation,Team Lead,karthik.thomas@zoho.com,+91 7357970698,zoho.com,https://www.zoho.com,India
+Wipro Ltd,Sales Executive,priya.sharma@wipro.com,+91 8309122187,wipro.com,https://www.wipro.com,IN
+amazon inc,Sales Executive,anita.sharma@amazon.com,+91 9776436931,amazon.com,https://www.amazon.com,IN
+Amazon Inc,Sales Executive,john.singh@amazon.com,,amazon.com,https://www.amazon.com,USA
+Zoho Corporation,Project Manager,priya.patel@zoho.com,+91 7135872495,zoho.com,https://www.zoho.com,India
+INFOSYS LIMITED,Sales Executive,karthik.rao@infosys.com,+91 9082120871,infosys.com,https://www.infosys.com,INDIA
+Deloitte,Developer,john.singh@deloitte.com,+91 9888390599,deloitte.com,https://www.deloitte.com,India
+Infosys  Limited,Sales Executive,arun.kumar@infosys.com,+91 7432614422,infosys.com,https://www.infosys.com,IN
+Amazon Inc,Data Analyst,invalid-email,+91 8409076656,amazon.com,https://www.amazon.com,India
+Oracle Corporation,Project Manager,rahul.kumar@oracle.com,+91 9584558315,oracle.com,https://www.oracle.com,INDIA
+Accenture,Business Analyst,rahul.kumar@accenture.com,+91 7323959527,accenture.com,https://www.accenture.com,INDIA
+Apple Inc,Project Manager,sneha.sharma@apple.com,+91 7519038154,apple.com,https://www.apple.com,USA
+Apple Inc,Project Manager,rahul.patel@apple.com,+91 9785653776,apple.com,https://www.apple.com,United States
+oracle corporation,Project Manager,anita.wilson@oracle.com,+91 9445573666,oracle.com,https://www.oracle.com,IN
+Oracle Corp,HR Manager,priya.wilson@oracle.com,+91 9745927824,oracle.com,https://www.oracle.com,India
+APPLE INC,Software Engineer,john.joseph@apple.com,+91 7310784794,,,IN
+Zoho Corporation,Sales Executive,sneha.wilson@zoho.com,+91 7409874348,zoho.com,https://www.zoho.com,INDIA
+tata consultancy services,Project Manager,david.joseph@tcs.com,+91 6118543408,tcs.com,https://www.tcs.com,India
+Wipro Limited,Business Analyst,karthik.kumar@wipro.com,+91 6465585404,wipro.com,https://www.wipro.com,USA
+Oracle Corporation,Developer,anita.wilson@oracle.com,+91 8603647189,oracle.com,https://www.oracle.com,USA
+Wipro Limited,HR Manager,sneha.singh@wipro.com,+91 6190638698,wipro.com,https://www.wipro.com,United States
+Tata Consultancy Services,Business Analyst,david.sharma@tcs.com,+91 8852879124,tcs.com,https://www.tcs.com,INDIA
+Zoho  Corporation,Developer,priya.singh@zoho.com,+91 8178074590,zoho.com,https://www.zoho.com,INDIA
+TATA CONSULTANCY SERVICES,Developer,david.singh@tcs.com,+91 8381183483,tcs.com,https://www.tcs.com,IN
+zoho corporation,Developer,david.patel@zoho.com,+91 8643616431,zoho.com,https://www.zoho.com,USA
+Deloitte,Business Analyst,invalid-email,+91 7232285036,deloitte.com,https://www.deloitte.com,IN
+IBM Corporation,Team Lead,john.thomas@ibm.com,,ibm.com,https://www.ibm.com,IN
+Oracle  Corporation,Business Analyst,rahul.sharma@oracle.com,+91 7218853328,oracle.com,https://www.oracle.com,USA
+GOOGLE LLC,Software Engineer,sneha.singh@google.com,+91 6964824319,google.com,https://www.google.com,IN
+Microsoft Corp,Developer,sneha.thomas@microsoft.com,+91 8625401719,microsoft.com,https://www.microsoft.com,India
+ZOHO CORPORATION,Project Manager,sneha.wilson@zoho.com,+91 8123333781,zoho.com,https://www.zoho.com,United States
+ZOHO CORPORATION,Project Manager,arun.sharma@zoho.com,+91 9343290201,zoho.com,https://www.zoho.com,United States
+Oracle Corporation,Team Lead,john.kumar@oracle.com,+91 8394039673,oracle.com,https://www.oracle.com,IN
+Amazon Inc,Developer,john.joseph@amazon.com,+91 9243774098,amazon.com,https://www.amazon.com,United States
+Deloitte,Sales Executive,john.patel@deloitte.com,+91 9193975799,deloitte.com,https://www.deloitte.com,United States
+apple inc,Team Lead,karthik.thomas@apple.com,+91 8691864041,apple.com,https://www.apple.com,IN
+google llc,Data Analyst,karthik.rao@google.com,+91 7167007513,google.com,https://www.google.com,INDIA
+Amazon  Inc,HR Manager,rahul.rao@amazon.com,+91 7645124051,amazon.com,https://www.amazon.com,IN
+Google LLC,Developer,david.wilson@google.com,+91 7421124738,google.com,https://www.google.com,USA
+Microsoft  Corporation,Software Engineer,sneha.wilson@microsoft.com,+91 7672790155,microsoft.com,https://www.microsoft.com,USA
+wipro limited,Developer,david.thomas@wipro.com,+91 6025323460,wipro.com,https://www.wipro.com,INDIA
+Accenture,Team Lead,sneha.thomas@accenture.com,+91 6942408767,accenture.com,https://www.accenture.com,INDIA
+Microsoft  Corporation,Project Manager,invalid-email,+91 8872790327,microsoft.com,https://www.microsoft.com,United States
+IBM Corporation,Software Engineer,rahul.kumar@ibm.com,+91 9895229819,ibm.com,https://www.ibm.com,United States
+GOOGLE LLC,Software Engineer,david.patel@google.com,+91 9723098211,,,United States
+infosys limited,Business Analyst,david.joseph@infosys.com,+91 6909074012,infosys.com,https://www.infosys.com,United States
+Accenture,Software Engineer,karthik.wilson@accenture.com,+91 7083497965,accenture.com,https://www.accenture.com,India
+Oracle  Corporation,Software Engineer,arun.joseph@oracle.com,+91 6963026855,oracle.com,https://www.oracle.com,India
+Microsoft Corporation,Project Manager,sneha.rao@microsoft.com,+91 9604460472,microsoft.com,https://www.microsoft.com,India
+Apple Inc,HR Manager,rahul.thomas@apple.com,,apple.com,https://www.apple.com,India
+IBM Corporation,Data Analyst,karthik.joseph@ibm.com,+91 6720648887,ibm.com,https://www.ibm.com,USA
+amazon inc,Developer,karthik.sharma@amazon.com,+91 8485432021,amazon.com,https://www.amazon.com,India
+Accenture,Sales Executive,sneha.sharma@accenture.com,+91 8543040948,accenture.com,https://www.accenture.com,IN
+Zoho Corp,Business Analyst,priya.kumar@zoho.com,+91 7491228808,zoho.com,https://www.zoho.com,USA
+Google LLC,Data Analyst,anita.kumar@google.com,+91 9648899533,google.com,https://www.google.com,United States
+Accenture,Project Manager,anita.thomas@accenture.com,+91 9037867512,accenture.com,https://www.accenture.com,IN
+Oracle  Corporation,Sales Executive,karthik.thomas@oracle.com,+91 7996617659,oracle.com,https://www.oracle.com,United States
+TATA CONSULTANCY SERVICES,Team Lead,sneha.sharma@tcs.com,+91 7197987692,tcs.com,https://www.tcs.com,United States
+wipro limited,Project Manager,david.joseph@wipro.com,+91 6123265537,wipro.com,https://www.wipro.com,United States
+ibm corporation,Sales Executive,invalid-email,+91 9426663902,ibm.com,https://www.ibm.com,INDIA
+Wipro Limited,HR Manager,karthik.kumar@wipro.com,+91 8218897149,wipro.com,https://www.wipro.com,IN
+Oracle  Corporation,Team Lead,david.thomas@oracle.com,+91 8384463652,oracle.com,https://www.oracle.com,IN
+Zoho Corporation,Sales Executive,john.thomas@zoho.com,+91 9405620755,zoho.com,https://www.zoho.com,India
+apple inc,Team Lead,david.rao@apple.com,+91 7315144891,apple.com,https://www.apple.com,USA
+deloitte,Business Analyst,anita.wilson@deloitte.com,+91 9203768294,deloitte.com,https://www.deloitte.com,USA
+ORACLE CORPORATION,Data Analyst,john.singh@oracle.com,+91 7316935719,oracle.com,https://www.oracle.com,INDIA
+Oracle  Corporation,Project Manager,sneha.joseph@oracle.com,+91 6513483708,oracle.com,https://www.oracle.com,USA
+Apple Inc,Sales Executive,sneha.thomas@apple.com,+91 7187556862,apple.com,https://www.apple.com,USA
+GOOGLE LLC,Sales Executive,sneha.singh@google.com,+91 6977032766,google.com,https://www.google.com,INDIA
+Microsoft Corporation,Sales Executive,rahul.singh@microsoft.com,+91 6195488441,microsoft.com,https://www.microsoft.com,India
+Oracle Corporation,Sales Executive,rahul.thomas@oracle.com,+91 6440610570,oracle.com,https://www.oracle.com,India
+IBM Corporation,Sales Executive,john.thomas@ibm.com,+91 7463320861,ibm.com,https://www.ibm.com,IN
+IBM Corporation,Software Engineer,priya.sharma@ibm.com,,ibm.com,https://www.ibm.com,United States
+Amazon Inc,Developer,rahul.singh@amazon.com,+91 6365849190,,,IN
+wipro limited,Developer,sneha.wilson@wipro.com,+91 7934944879,wipro.com,https://www.wipro.com,United States
+Infosys  Limited,HR Manager,arun.sharma@infosys.com,+91 9275930923,infosys.com,https://www.infosys.com,IN
+Infosys Ltd,Data Analyst,invalid-email,+91 7030213097,infosys.com,https://www.infosys.com,IN
+google llc,Sales Executive,priya.wilson@google.com,+91 6415393687,google.com,https://www.google.com,INDIA
+Zoho Corporation,Sales Executive,priya.singh@zoho.com,+91 9301106403,zoho.com,https://www.zoho.com,INDIA
+infosys limited,HR Manager,david.thomas@infosys.com,+91 6664847319,infosys.com,https://www.infosys.com,IN
+google llc,Sales Executive,priya.wilson@google.com,+91 6415393687,google.com,https://www.google.com,INDIA
+Microsoft Corp,Sales Executive,priya.wilson@google.com,+91 6415393687,microsoft.com,https://microsoft.com,IN

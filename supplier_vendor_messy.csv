@@ -1,0 +1,12 @@
+company,supplier_name,email,phone,domain,country
+Tata Steel Limited,Tata Steel Ltd,vendor@tatasteel.com,+91-9876543210,tatasteel.com,India
+Infosys Limited,Infosys Ltd,supplier@infosys.com,+91-9876543211,infosys.com,IN
+Wipro Limited,Wipro Ltd,contact@wipro.com,,wipro.com,INDIA
+HCL Technologies,HCL Tech,procurement@hcltech.com,+91-9876543213,hcltech.com,India
+Accenture,Accenture India,vendor@accenture.com,+91-9876543214,accenture.com,India
+Deloitte Touche Tohmatsu,Deloitte,partner@deloitte.com,+1-2125550100,deloitte.com,USA
+Oracle Corporation,Oracle Corp,supplier@oracle,+91-9876543216,oracle.com,India
+Amazon Web Services,AWS,vendor@amazon.com,+91-9876543217,amazon.com,India
+Tata Steel Limited,Tata Steel Ltd,wrong-format,+91-9876543210,tatasteel.com,India
+Wipro Limited,Wipro Ltd,contact@wipro.com,,unknown_domain,INDIA
+Oracle Corporation,Oracle Corp,supplier@oracle,+91-9876543216,oracle.com,
